@@ -78,7 +78,7 @@ def tv_exchange(raw):
         return "NASDAQ"
     if "NYSE ARCA" in s or "ARCA" in s or s in ("PCX", "ASE", "AMEX", "NYSE AMERICAN", "NYSEARCA"):
         return "AMEX"
-    if "NYSE" in s or s in ("NYQ", "NYS"):
+    if "NYSE" in s or "NEW YORK STOCK EXCHANGE" in s or s in ("NYQ", "NYS"):
         return "NYSE"
     if "CBOE" in s or s == "BATS":
         return "CBOE"
