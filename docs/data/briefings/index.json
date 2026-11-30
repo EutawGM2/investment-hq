@@ -264,9 +264,89 @@
     }
    ],
    "generated_at": "2026-11-30T13:51:47+00:00"
+  },
+  "close": {
+   "type": "close",
+   "title": "Close \u00b7 Mon Nov 30",
+   "date": "2026-11-30",
+   "headline": "Tech and AI stocks led a month-end bounce, with the Nasdaq up 1.45%, but defensive sectors the engine has favored slipped, and the S&P 500 still finished November down about 3%.",
+   "bullets": [
+    "The S&P 500 rose 0.65% to 7,344.73, the Nasdaq 1.45% to 24,479.21 and the Dow 0.10%. Drivers: a rebound in AI and chip stocks (Fox ties part of it to relief over Nvidia's board reinstating Jensen Huang as CEO), a cybersecurity rally, and Tesla on reported SpaceX merger talks.",
+    "Follow-through check (day 5 of the rally attempt): the Nasdaq's 1.45% cleared O'Neil's 1.25% bar, but the S&P's 0.65% did not, and sources didn't report volume against Friday's holiday-shortened session. The engine scores this on SPY, so its call comes with its next run.",
+    "Sectors: communication services (+1.7%), tech (+1.1%) and energy (+0.9%) led; consumer staples (-1.6%), real estate (-1.0%) and materials (-0.6%) lagged. That is the reverse of the engine's sector map, which has tech lagging and staples and real estate leading.",
+    "Fear eased: the VIX (expected-volatility gauge) fell to about 22 from a 35.89 peak on Nov 20. The 2-year Treasury yield rose to about 4.74% as markets price a Fed rate hike on Dec 9; the 10-year was about 4.93%.",
+    "Engine data was late: today's evening run had not posted by 6:30 PM ET, so the model lists below are still from Friday's close."
+   ],
+   "sections": [
+    {
+     "title": "New signals today",
+     "bullets": [
+      "No new signals were scored today because the engine's evening run had not posted. Friday's lists stand: Momentum (VTRS, TGT, NUE), Value (10 names, half of them insurers), CAN SLIM (22 names) and Sector rotation (XLV health care, XLP staples, XLF financials).",
+      "Today worked against Sector rotation's defensive tilt: staples were the S&P's weakest sector, while tech, which the map rates as lagging, was among the leaders. One day is noise, but watch whether the rotation back into tech holds.",
+      "Okta (OKTA, CAN SLIM, research list) rose about 7% with the cybersecurity group heading into its Tuesday earnings report. A run-up into a report raises the bar the results must clear.",
+      "Materials (-0.6%) slipped, a soft day for the sector of Nucor (NUE), one of only two names on two model lists (Momentum and CAN SLIM)."
+     ]
+    },
+    {
+     "title": "Signal ledger",
+     "bullets": [
+      "The live ledger opened Nov 27 at Friday's closes (for example TGT 171.97, NUE 256.75, LLY 1,392.38, OKTA 207.46). The first 1-day results will be scored on the engine's next run; no horizons resolved today.",
+      "Every model is still 'collecting data'. A track record needs weeks of scored signals before it means anything."
+     ]
+    },
+    {
+     "title": "After hours",
+     "bullets": [
+      "No engine research names reported tonight.",
+      "Tuesday after the close: Okta (research list), Marvell and NetApp; CrowdStrike also reports Tuesday (time not confirmed). Copart reports before the open. Marvell rose about 7% today ahead of its numbers."
+     ]
+    },
+    {
+     "title": "Tomorrow",
+     "bullets": [
+      "Data: ISM manufacturing (forecast about 55 vs 55.5 last month) and JOLTS job openings (forecast about 7.45 million).",
+      "Jensen Huang briefs House committees behind closed doors, with a public appearance later in the week. AI stocks have been swinging on Nvidia leadership news.",
+      "Later this week: ADP payrolls Wednesday, Salesforce earnings Wednesday after the close, jobless claims Thursday, and the November jobs report Friday (forecasts around 80,000-90,000 vs 165,000 in October). The Fed decides Dec 9."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fox Business: Stocks end final trading session of November higher",
+     "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+    },
+    {
+     "title": "The Company Chronicle: Stocks close, S&P 500 gains 0.65% and Nasdaq 1.45% as VIX falls to 22",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026"
+    },
+    {
+     "title": "Vista Partners: Stocks rally into month end, Nov 30, 2026",
+     "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+    },
+    {
+     "title": "NBC Palm Springs: Wall Street closes higher as Nasdaq leads Monday gains",
+     "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/11/30/wall-street-closes-higher-as-nasdaq-leads-monday-market-gains"
+    },
+    {
+     "title": "24/7 Wall St: US stocks closed higher, communication services leading and staples lagging",
+     "url": "https://247wallst.com/cards/us-stocks-closed-higher-with-communication-services-leading-and-staples-lagging-spy-market-explainer-01m8q7x18e6s8ghtbtn91rwfc0"
+    },
+    {
+     "title": "StockTitan: Stock market today live, November 30, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+    }
+   ],
+   "generated_at": "2026-11-30T23:31:28+00:00"
   }
  },
  "history": [
+  {
+   "date": "2026-11-30",
+   "type": "close",
+   "title": "Close \u00b7 Mon Nov 30",
+   "headline": "Tech and AI stocks led a month-end bounce, with the Nasdaq up 1.45%, but defensive sectors the engine has favored slipped, and the S&P 500 still finished November down about 3%.",
+   "file": "2026-11-30-close.json"
+  },
   {
    "date": "2026-11-30",
    "type": "premarket",
@@ -282,5 +362,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-11-30T13:51:47+00:00"
+ "generated_at": "2026-11-30T23:31:28+00:00"
 }
