@@ -178,6 +178,22 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
 .fa .f b{color:var(--up)}.fa .a b{color:var(--dn)}
 .cand .cr{font-size:12px;color:var(--mute);margin-top:5px}
 .srcl{font-size:11px;color:var(--mute);margin-top:12px}
+.bandrow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.bandrow span{font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;border:1px solid var(--line)}
+.op{display:grid;grid-template-columns:34px 64px 58px minmax(0,1fr);gap:4px 10px;align-items:center;background:var(--row);border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-bottom:6px;cursor:pointer}
+.op .rk{color:var(--mute);font-size:12px;font-weight:800}
+.op .tk2{font-size:18px;font-weight:800}
+.op .sc{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;text-align:center;border-radius:8px;padding:2px 0}
+.sc.b90{background:#ff5d8f;color:#0d1117}.sc.b85{background:var(--y);color:#0d1117}.sc.b75{background:var(--teal);color:#04201d}.sc.b60{background:var(--line)}.sc.b0{background:transparent;color:var(--mute)}
+.fbars{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.fb{font-size:10px;color:var(--mute);font-weight:700}.fb i{display:block;height:6px;border-radius:3px;background:var(--line);margin-top:2px;overflow:hidden}.fb i b{display:block;height:100%;background:var(--acc)}
+.op .wr{grid-column:2/-1;font-size:12px;color:var(--mute);line-height:1.35}.op .wr b{color:var(--ink);font-weight:700}
+#rtitle{display:none}.rtabs{display:flex;gap:4px}.rtabs button{min-height:30px;font-size:12px;padding:0 9px}
+.rbox{flex:1;position:relative}.rbox>div{position:absolute;inset:0}
+#alist{overflow-y:auto;padding:6px 8px;visibility:hidden}#alist.show{visibility:visible}#w-cal.hide{visibility:hidden}
+.al{border-left:3px solid var(--ak,#888);background:var(--row);border-radius:6px;padding:5px 8px;margin-bottom:5px;font-size:12px;cursor:pointer}
+.al b{display:block;font-size:13px;line-height:1.25}.al span{color:var(--mute)}
+.al.hi{--ak:#ff5d8f}.al.k-market,.al.k-macro,.al.k-system{--ak:var(--amb)}.al.k-breakout,.al.k-score{--ak:var(--y)}.al.k-insider{--ak:var(--teal)}.al.k-risk,.al.k-overreaction{--ak:var(--dn)}
 @media (max-width:700px),(orientation:portrait){
  body{overflow:auto}.app{height:auto;min-height:100dvh}
  .main{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.stage{min-height:70vh}.rail{grid-template-rows:none;grid-auto-rows:480px}
@@ -235,8 +251,8 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
     <div class="list" id="list"></div>
    </section>
    <section class="card">
-    <div class="head"><h2 style="--dc:var(--sky)">Economic calendar</h2></div>
-    <div class="box" style="flex:1"><div id="w-cal"></div></div>
+    <div class="head"><h2 style="--dc:var(--sky)" id="rtitle">Alerts</h2><div class="rtabs"><button id="rt-a">Alerts</button><button id="rt-c">Calendar</button></div></div>
+    <div class="rbox"><div id="w-cal"></div><div id="alist"></div></div>
    </section>
   </aside>
  </main>
@@ -347,6 +363,8 @@ const SCREENS=[
   build:(b,o,c)=>{b.classList.add('scroll');renderEarn(b)}},
  {id:'ins',c:'#fda4af',name:'Insider buying',cap:'Open-market purchases (SEC Form 4, code P) in the last 90 days among screen candidates. Several insiders buying together is the strongest version of this signal.',
   build:(b,o,c)=>{b.classList.add('scroll');renderIns(b)}},
+ {id:'opps',c:'#ff5d8f',name:'Opportunity board',cap:'Blueprint scoring: fundamentals 25%, technical 20%, catalysts 20%, relative strength 15%, market 10%, risk/reward 10%. Research rankings, not probabilities of profit.',
+  build:(b,o,c)=>{b.classList.add('scroll');renderOpps(b)}},
  {id:'models',c:'#e2e8f0',name:'Model scorecard',cap:'Live = signals recorded as they happen, scored against the S&P 500. Backtest = the same rules replayed over 2 years (optimistic: today\u2019s index members, no costs). Research rankings, not buy signals.',
   groups:[{k:'h',d:'20',choices:[{l:'1 day',v:'1'},{l:'5 days',v:'5'},{l:'20 days',v:'20'},{l:'60 days',v:'60'}]}],
   build:(b,o,c)=>{b.classList.add('scroll');renderModels(b,o.h)}},
@@ -375,8 +393,8 @@ const SCREENS=[
 function box(b){b.innerHTML='<div class="box"><div></div></div>';return b.querySelector('.box>div')}
 
 /* Session schedule (blueprint section 07, all Eastern) */
-const PL={overnight:['brief','glob','alt','news','econ'],pre:['brief','glob','news','econ','earn','heat'],open:['heat','scan','trend','news'],hunt:['scan','sect','heat','ins','theme','trend','news'],
- power:['heat','trend','scan','sect'],post:['brief','earn','models','news','heat','sect','macro'],research:['brief','models','theme','econ','ins','sect','trend','glob'],weekend:['brief','models','econ','earn','theme','sect','ins','trend','glob','alt']};
+const PL={overnight:['brief','glob','alt','news','econ'],pre:['brief','opps','glob','news','econ','earn','heat'],open:['heat','scan','trend','news'],hunt:['opps','scan','sect','heat','ins','theme','trend','news'],
+ power:['heat','trend','scan','sect'],post:['brief','opps','earn','models','news','heat','sect','macro'],research:['brief','opps','models','theme','econ','ins','sect','trend','glob'],weekend:['brief','opps','models','econ','earn','theme','sect','ins','trend','glob','alt']};
 const SN={overnight:'Overnight',pre:'Premarket',open:'Opening bell',hunt:'Opportunity hunting',power:'Power hour',post:'Postmarket',research:'Research',weekend:'Weekend research'};
 const SC={overnight:'#a78bfa',pre:'#38bdf8',open:'#3ecf8e',hunt:'#ffd84a',power:'#ff9f43',post:'#ff6b8a',research:'#a78bfa',weekend:'#2ec4b6'};
 const HOL=new Set(['2026-12-25','2027-01-01','2027-01-18','2027-02-15','2027-03-26','2027-05-31','2027-06-18','2027-07-05','2027-09-06','2027-11-25','2027-12-24']);
@@ -393,8 +411,8 @@ function session(t){if(!isTrade(dayAt(t,0)))return'weekend';const m=t.min;return
 const DATA=location.protocol==='file:'?'https://eutawgm2.github.io/investment-hq/data/':'data/';
 const D={};
 async function load(n){try{const r=await fetch(DATA+n+'?t='+Math.floor(Date.now()/3e5),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();D[n]=j;store.set('hq.d.'+n,j)}catch(e){const j=store.get('hq.d.'+n,null);if(j&&!D[n])D[n]=j}}
-async function loadAll(){await Promise.all(['status.json','macro.json','canslim.json','earnings.json','insiders.json','scorecard.json','briefings/index.json'].map(load));onData()}
-function onData(){paintStatus();renderList();const s=SCREENS.find(x=>x.id===cur);if(s&&['econ','earn','ins','models','brief'].includes(s.id)&&built[s.id])render(s)}
+async function loadAll(){await Promise.all(['status.json','macro.json','canslim.json','earnings.json','insiders.json','scorecard.json','briefings/index.json','scores.json','alerts.json'].map(load));onData()}
+function onData(){paintStatus();renderList();renderAlerts();const s=SCREENS.find(x=>x.id===cur);if(s&&['econ','earn','ins','models','brief','opps'].includes(s.id)&&built[s.id])render(s)}
 const ago=iso=>{const h=(Date.now()-Date.parse(iso))/36e5;return h<1?Math.max(1,Math.round(h*60))+' min ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'};
 function paintStatus(){const el=$('dstat'),s=D['status.json'];el.className='dstat';
  if(!s){el.textContent='Data: waiting for first engine run';el.classList.add('warn');return}
@@ -458,6 +476,24 @@ function renderBrief(b,t){const idx=D['briefings/index.json'];const L=(idx&&idx.
  b.innerHTML=`<div class="bmeta">${esc(br.title)} · ${esc(ago(br.generated_at))}</div><div class="bh">${esc(br.headline)}</div><ul class="blist">${li(br.bullets)}</ul>
   ${cands?`<div class="bsec"><h4>Research candidates</h4>${cands}</div>`:''}${secs}
   ${doms.length?`<div class="srcl">Sources: ${esc(doms.join(', '))}</div>`:''}<div class="srcl">Research, not personalized financial advice.</div>`}
+const FL={fundamental:'Fund.',technical:'Tech.',catalyst:'Catal.',relative:'RS',market:'Mkt',riskreward:'R/R'};
+const bcls=s=>s>=90?'b90':s>=85?'b85':s>=75?'b75':s>=60?'b60':'b0';
+function renderOpps(b){const d=D['scores.json'];if(!d||!d.top){b.innerHTML=wait('opportunity score');return}
+ const c=d.counts||{};
+ b.innerHTML=`<div class="bandrow"><span class="sc b90" style="font-size:12px">90+ alert: ${c['Immediate research alert']||0}</span><span class="sc b85" style="font-size:12px">85+ high priority: ${c['High-priority candidate']||0}</span><span class="sc b75" style="font-size:12px">75+ watchlist: ${c['Add to research watchlist']||0}</span><span>60+ monitor: ${c['Continue monitoring']||0}</span><span>Market factor: ${esc(d.market||'?')}</span></div>`+
+ d.top.slice(0,25).map((r,i)=>`<div class="op" data-t="${esc(r.ticker)}"><span class="rk">#${i+1}</span><span class="tk2">${esc(r.ticker)}</span><span class="sc ${bcls(r.score)}">${Math.round(r.score)}</span>
+  <div class="fbars">${Object.entries(r.factors).map(([k,v])=>`<span class="fb">${FL[k]||k} ${Math.round(v)}<i><b style="width:${Math.max(0,Math.min(100,v))}%"></b></i></span>`).join('')}</div>
+  <div class="wr"><b>${esc(r.band)}.</b> ${esc(r.why)}. Key risk: ${esc(r.risk)}.</div></div>`).join('')}
+let RT=store.get('hq.rtab','alerts');
+function renderAlerts(){const a=D['alerts.json'],el=$('alist');if(!el)return;
+ const items=(a&&a.items)||[];
+ el.innerHTML=items.length?items.slice(0,40).map(x=>`<div class="al k-${esc(x.kind)}${x.priority==='high'?' hi':''}" ${x.ticker?`data-t="${esc(x.ticker)}"`:''}><b>${esc(x.title)}</b><span>${esc((x.lines||[])[0]||'')}</span><br><span>${esc(ago(x.ts))}${x.phone?' · sent to Telegram':''}</span></div>`).join(''):'<div class="empty">No alerts yet. They arrive with the evening engine run and the intraday scans.</div>';
+ const recent=items.some(x=>Date.now()-Date.parse(x.ts)<864e5);$('rt-a').textContent=recent?`Alerts (${items.filter(x=>Date.now()-Date.parse(x.ts)<864e5).length})`:'Alerts'}
+function paintRT(){$('rt-a').setAttribute('aria-pressed',RT==='alerts');$('rt-c').setAttribute('aria-pressed',RT!=='alerts');$('alist').classList.toggle('show',RT==='alerts');$('w-cal').classList.toggle('hide',RT==='alerts');$('rtitle').textContent=RT==='alerts'?'Alerts':'Economic calendar'}
+$('rt-a').addEventListener('click',()=>{RT='alerts';store.set('hq.rtab',RT);paintRT()});
+$('rt-c').addEventListener('click',()=>{RT='cal';store.set('hq.rtab',RT);paintRT()});
+$('alist').addEventListener('click',e=>{const r=e.target.closest('[data-t]');if(r)openSheet(r.dataset.t)});
+paintRT();
 $('stage').addEventListener('click',e=>{const r=e.target.closest('[data-t]');if(r)openSheet(r.dataset.t)});
 
 /* Stage + rotation */

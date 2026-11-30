@@ -1,9 +1,10 @@
 """Run the Investment HQ engine. Usage: python engine/run_all.py [evening|morning]"""
 import sys, traceback, time
 from common import write_json, read_json, now_iso
-import macro, canslim, models, earnings, insiders
+import macro, canslim, models, earnings, insiders, scoring, alerts
 
-STEPS = {"evening": [("macro", macro.run), ("canslim", canslim.run), ("models", models.run), ("earnings", earnings.run), ("insiders", insiders.run)],
+STEPS = {"evening": [("macro", macro.run), ("canslim", canslim.run), ("earnings", earnings.run), ("insiders", insiders.run),
+                     ("scores", scoring.run), ("models", models.run)],
          "morning": [("macro", macro.run), ("earnings", earnings.run)]}
 
 
@@ -26,6 +27,10 @@ def main():
     status["mode"] = mode
     status["generated_at"] = now_iso()
     write_json("status.json", status)
+    try:  # alerts last, so they can see every step's output (and any failures)
+        alerts.run(mode)
+    except Exception:
+        traceback.print_exc()
     print(f"\nfinished {mode}: {failed} step(s) failed")
 
 

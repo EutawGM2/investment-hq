@@ -28,6 +28,8 @@ MODELS = {
                "desc": "Top 3 sector ETFs by strength relative to the S&P 500 over 1, 3 and 6 months."},
     "canslim": {"name": "CAN SLIM", "horizon": "Weeks to months", "color": "#ffd84a",
                 "desc": "A- and B-tier names from the nightly CAN SLIM screen."},
+    "oppscore": {"name": "Opportunity score 85+", "horizon": "Weeks to months", "color": "#ff5d8f",
+                 "desc": "Stocks scoring 85+ on the blueprint's six-factor opportunity score (high-priority candidates and above)."},
 }
 
 
@@ -163,6 +165,7 @@ def run():
     except Exception as e:
         print("value model failed:", e); active["value"] = {}
     active["canslim"] = canslim_active()
+    active["oppscore"] = {t: {"score": s} for t, s in ((read_json("scores.json", {}) or {}).get("all", {})).items() if s >= 85}
 
     # ---- new signals ----
     new = {}
@@ -170,7 +173,7 @@ def run():
         A = mats[m][0].fillna(False).astype(bool)
         e = A.iloc[-1] & ~A.iloc[-2]
         new[m] = list(e[e].index)
-    for m in ("value", "canslim"):
+    for m in ("value", "canslim", "oppscore"):
         new[m] = sorted(stateful_entries(m, today, set(active[m])))
 
     # ---- ledger: append (idempotent per date/model/ticker) ----

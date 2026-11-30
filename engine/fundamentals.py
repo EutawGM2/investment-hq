@@ -4,7 +4,7 @@ from common import ROOT, Finnhub, now_iso
 import universe
 
 CACHE = ROOT / "engine" / "cache" / "fundamentals.json"
-FIELDS = ["peTTM", "pfcfShareTTM", "roeTTM", "epsGrowth3Y", "epsGrowthQuarterlyYoy", "revenueGrowthQuarterlyYoy",
+FIELDS = ["peTTM", "pfcfShareTTM", "roeTTM", "epsGrowth3Y", "epsGrowthQuarterlyYoy", "epsGrowthTTMYoy", "revenueGrowthQuarterlyYoy",
           "totalDebt/totalEquityQuarterly", "netProfitMarginTTM", "dividendYieldIndicatedAnnual", "marketCapitalization"]
 
 
