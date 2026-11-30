@@ -10,23 +10,14 @@ import pandas as pd
 import yfinance as yf
 from common import write_json, now_iso, Finnhub, tv_exchange
 import universe
+import prices
 
 WEIGHTS = {"C": 20, "A": 15, "N": 15, "S": 10, "L": 20, "I": 10, "M": 10}
 MAX_CANDIDATES = 70
 
 
 def download(tickers):
-    frames = []
-    for i in range(0, len(tickers), 100):
-        chunk = tickers[i:i + 100]
-        for attempt in range(3):
-            try:
-                df = yf.download(chunk, period="14mo", interval="1d", group_by="ticker", auto_adjust=True,
-                                 threads=True, progress=False)
-                frames.append(df); break
-            except Exception as e:
-                print("yfinance chunk failed:", e); time.sleep(10)
-    return pd.concat(frames, axis=1) if frames else pd.DataFrame()
+    return prices.raw()
 
 
 def series(df, t):

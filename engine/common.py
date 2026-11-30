@@ -13,10 +13,28 @@ def now_iso():
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
 
+def _clean(o):
+    """Replace NaN/inf (invalid in JSON) with null, recursively."""
+    import math
+    if isinstance(o, float):
+        return None if (math.isnan(o) or math.isinf(o)) else o
+    if isinstance(o, dict):
+        return {k: _clean(v) for k, v in o.items()}
+    if isinstance(o, (list, tuple)):
+        return [_clean(v) for v in o]
+    if hasattr(o, "item"):  # numpy scalars
+        try:
+            return _clean(o.item())
+        except Exception:
+            return o
+    return o
+
+
 def write_json(name, obj):
+    obj = _clean(obj)
     path = DATA / name
     tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(obj, separators=(",", ":"), default=str))
+    tmp.write_text(json.dumps(obj, separators=(",", ":"), default=str, allow_nan=False))
     tmp.replace(path)
     print(f"wrote {path.name} ({path.stat().st_size:,} bytes)")
 

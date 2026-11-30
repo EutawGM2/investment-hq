@@ -146,6 +146,26 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
 .toast{pointer-events:auto;background:#000;border:2px solid var(--tc,var(--y));border-radius:12px;padding:10px 14px;box-shadow:0 10px 30px rgba(0,0,0,.6);display:flex;gap:12px;align-items:center;cursor:pointer}
 .toast b{font-size:20px;color:var(--tc,var(--y))}.toast span{font-size:14px;color:var(--ink)}.toast small{display:block;color:var(--mute);font-size:12px}
 @media (prefers-reduced-motion:reduce){.lvtrack{animation:none}.lv{overflow-x:auto}}
+.mcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px}
+.mc{background:var(--row);border:1px solid var(--line);border-top:3px solid var(--mcol);border-radius:10px;padding:10px 12px}
+.mc h4{margin:0;font-size:17px;color:var(--mcol);display:flex;justify-content:space-between;gap:8px;align-items:center}
+.mc .hz{font-size:12px;color:var(--mute);margin:1px 0 6px}
+.mc .ds{font-size:12px;color:var(--mute);margin:0 0 8px;line-height:1.35}
+.st{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--line);color:var(--ink);white-space:nowrap}
+.st.good{background:var(--up);color:#06140d}.st.bad{background:var(--dn);color:#fff}.st.wait{background:#2a3340;color:var(--mute)}
+.sts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.sb{border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.sb .l{font-size:11px;color:var(--mute);font-weight:700}
+.sb .x{font-size:19px;font-weight:800;font-variant-numeric:tabular-nums}
+.sb .s{font-size:11px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:12px;font-weight:800;padding:3px 8px;border-radius:6px;border:1px solid var(--line);cursor:pointer;background:#000}
+.chip.new{border-color:var(--mcol,var(--y));color:var(--mcol,var(--y))}
+.chip small{color:var(--mute);font-weight:700;margin-left:4px}
+.secq{display:grid;grid-template-columns:1fr auto;gap:3px 10px;font-size:13px}
+.q-Leading{color:var(--up)}.q-Improving{color:var(--sky)}.q-Weakening{color:var(--amb)}.q-Lagging{color:var(--dn)}
+.sigs .er{grid-template-columns:62px 16px 60px minmax(0,1fr) auto}
+.mdot{width:10px;height:10px;border-radius:50%;background:var(--mcol)}
 @media (max-width:700px),(orientation:portrait){
  body{overflow:auto}.app{height:auto;min-height:100dvh}
  .main{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.stage{min-height:70vh}.rail{grid-template-rows:none;grid-auto-rows:480px}
@@ -312,6 +332,9 @@ const SCREENS=[
   build:(b,o,c)=>{b.classList.add('scroll');renderEarn(b)}},
  {id:'ins',c:'#fda4af',name:'Insider buying',cap:'Open-market purchases (SEC Form 4, code P) in the last 90 days among screen candidates. Several insiders buying together is the strongest version of this signal.',
   build:(b,o,c)=>{b.classList.add('scroll');renderIns(b)}},
+ {id:'models',c:'#e2e8f0',name:'Model scorecard',cap:'Live = signals recorded as they happen, scored against the S&P 500. Backtest = the same rules replayed over 2 years (optimistic: today\u2019s index members, no costs). Research rankings, not buy signals.',
+  groups:[{k:'h',d:'20',choices:[{l:'1 day',v:'1'},{l:'5 days',v:'5'},{l:'20 days',v:'20'},{l:'60 days',v:'60'}]}],
+  build:(b,o,c)=>{b.classList.add('scroll');renderModels(b,o.h)}},
  {id:'alt',c:'#f4c542',name:'Commodities & crypto',cap:'Metals, energy, grains and digital assets.',
   groups:[{k:'p',choices:PER}],
   build:(b,o,c)=>tv(box(b),'market-overview',ov([
@@ -338,7 +361,7 @@ function box(b){b.innerHTML='<div class="box"><div></div></div>';return b.queryS
 
 /* Session schedule (blueprint section 07, all Eastern) */
 const PL={overnight:['glob','alt','news','econ'],pre:['glob','news','econ','earn','heat'],open:['heat','scan','trend','news'],hunt:['scan','sect','heat','ins','theme','trend','news'],
- power:['heat','trend','scan','sect'],post:['earn','news','heat','sect','macro'],research:['theme','econ','ins','sect','trend','glob'],weekend:['econ','earn','theme','sect','ins','trend','glob','alt']};
+ power:['heat','trend','scan','sect'],post:['earn','models','news','heat','sect','macro'],research:['models','theme','econ','ins','sect','trend','glob'],weekend:['models','econ','earn','theme','sect','ins','trend','glob','alt']};
 const SN={overnight:'Overnight',pre:'Premarket',open:'Opening bell',hunt:'Opportunity hunting',power:'Power hour',post:'Postmarket',research:'Research',weekend:'Weekend research'};
 const SC={overnight:'#a78bfa',pre:'#38bdf8',open:'#3ecf8e',hunt:'#ffd84a',power:'#ff9f43',post:'#ff6b8a',research:'#a78bfa',weekend:'#2ec4b6'};
 const HOL=new Set(['2026-12-25','2027-01-01','2027-01-18','2027-02-15','2027-03-26','2027-05-31','2027-06-18','2027-07-05','2027-09-06','2027-11-25','2027-12-24']);
@@ -355,8 +378,8 @@ function session(t){if(!isTrade(dayAt(t,0)))return'weekend';const m=t.min;return
 const DATA=location.protocol==='file:'?'https://eutawgm2.github.io/investment-hq/data/':'data/';
 const D={};
 async function load(n){try{const r=await fetch(DATA+n+'?t='+Math.floor(Date.now()/3e5),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();D[n]=j;store.set('hq.d.'+n,j)}catch(e){const j=store.get('hq.d.'+n,null);if(j&&!D[n])D[n]=j}}
-async function loadAll(){await Promise.all(['status.json','macro.json','canslim.json','earnings.json','insiders.json'].map(load));onData()}
-function onData(){paintStatus();renderList();const s=SCREENS.find(x=>x.id===cur);if(s&&['econ','earn','ins'].includes(s.id)&&built[s.id])render(s)}
+async function loadAll(){await Promise.all(['status.json','macro.json','canslim.json','earnings.json','insiders.json','scorecard.json'].map(load));onData()}
+function onData(){paintStatus();renderList();const s=SCREENS.find(x=>x.id===cur);if(s&&['econ','earn','ins','models'].includes(s.id)&&built[s.id])render(s)}
 const ago=iso=>{const h=(Date.now()-Date.parse(iso))/36e5;return h<1?Math.max(1,Math.round(h*60))+' min ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'};
 function paintStatus(){const el=$('dstat'),s=D['status.json'];el.className='dstat';
  if(!s){el.textContent='Data: waiting for first engine run';el.classList.add('warn');return}
@@ -388,6 +411,24 @@ function renderEarn(b){const e=D['earnings.json'];if(!e){b.innerHTML=wait('earni
 function renderIns(b){const d=D['insiders.json'];if(!d){b.innerHTML=wait('insider');return}
  const rows=(d.items||[]).map(r=>`<div class="er ir" data-t="${esc(r.ticker)}"><b>${esc(r.ticker)}</b><span class="x">${esc(r.names.join(', '))}${r.buyers>r.names.length?' +'+(r.buyers-r.names.length):''}</span><span>${r.cluster?'<span class="badge">'+r.buyers+' insiders</span>':''}</span><span class="num">${money(r.value)} · ${esc(dayName(r.latest))}</span></div>`).join('');
  b.innerHTML=rows||`<div class="wait">No open-market insider purchases among the ${d.checked||0} names checked in the last ${d.window_days||90} days.${d.errors&&d.errors.length?' ('+esc(d.errors[0])+')':''}</div>`}
+const pct=(v,d=2)=>v==null?'—':(v>0?'+':'')+(+v).toFixed(d)+'%';
+function statBox(label,s,sub){if(!s||!s.n)return`<div class="sb"><div class="l">${label}</div><div class="x" style="color:var(--mute)">—</div><div class="s">${esc(sub||'no scored signals yet')}</div></div>`;
+ return`<div class="sb"><div class="l">${label}</div><div class="x ${s.excess>0?'g':s.excess<0?'r':''}">${pct(s.excess)}</div><div class="s">vs S&amp;P · beat it ${s.hit}% · n=${s.n}</div></div>`}
+function renderModels(b,h){const d=D['scorecard.json'];if(!d||!d.models){b.innerHTML=wait('model scorecard');return}
+ const since=dayName(d.live_since);
+ const cards=d.models.map(m=>{const cls=m.status.startsWith('Beating')?'good':m.status.startsWith('Lagging')?'bad':m.status.startsWith('Collecting')?'wait':'';
+  const lv=m.live&&m.live['h'+h],bt=m.backtest&&m.backtest['h'+h];const nw=new Set(m.new_today||[]);
+  return`<div class="mc" style="--mcol:${m.color}"><h4>${esc(m.name)}<span class="st ${cls}">${esc(m.status)}</span></h4><div class="hz">${esc(m.horizon)} · ${m.live_signals} live signals since ${esc(since)}</div>
+  <p class="ds">${esc(m.desc)}</p><div class="sts">${statBox('Live, '+h+'-day',lv,m.live_signals?'waiting for '+h+' trading days to pass':'no signals yet')}${m.backtest?statBox('Backtest, '+h+'-day',bt):'<div class="sb"><div class="l">Backtest</div><div class="x" style="color:var(--mute)">n/a</div><div class="s">needs past fundamentals</div></div>'}</div>
+  <div class="chips">${(m.today||[]).slice(0,10).map(t=>`<span class="chip${nw.has(t.ticker)?' new':''}" data-t="${esc(t.ticker)}">${esc(t.ticker)}</span>`).join('')||'<span class="s" style="font-size:12px;color:var(--mute)">Nothing qualifies today.</span>'}</div></div>`}).join('');
+ const conf=(d.confluence||[]).map(x=>`<span class="chip new" style="--mcol:var(--y)" data-t="${esc(x.ticker)}">${esc(x.ticker)}<small>${x.models.length} models</small></span>`).join('');
+ const sec=(d.sectors||[]).map(s=>`<span>${esc(s.name)} <small style="color:var(--mute)">${esc(s.etf)}</small></span><b class="q-${esc(s.quadrant)}">${esc(s.quadrant)}</b>`).join('');
+ const MC=Object.fromEntries(d.models.map(m=>[m.id,m]));
+ const rec=(d.recent||[]).slice(0,25).map(r=>`<div class="er" data-t="${esc(r.ticker)}" style="--mcol:${MC[r.model]?MC[r.model].color:'#888'}"><span class="x">${esc(dayName(r.date))}</span><span class="mdot"></span><b>${esc(r.ticker)}</b><span class="x">${esc(MC[r.model]?MC[r.model].name:r.model)} · in at $${(+r.entry).toFixed(2)}</span><span class="num ${r.ex_since>0?'g':r.ex_since<0?'r':''}">${pct(r.since,1)} · ${pct(r.ex_since,1)} vs S&amp;P</span></div>`).join('');
+ b.innerHTML=`<div class="mcards">${cards}
+  <div class="mc" style="--mcol:var(--y)"><h4>On 2+ model lists today</h4><div class="hz">Where independent models agree</div><div class="chips">${conf||'<span style="font-size:12px;color:var(--mute)">No overlap today.</span>'}</div>
+   <h4 style="margin-top:12px;--mcol:var(--teal);color:var(--teal)">Sector rotation map</h4><div class="hz">Strength vs the S&amp;P and its direction</div><div class="secq">${sec}</div></div></div>
+  <div class="cols" style="grid-template-columns:minmax(0,1fr);margin-top:10px"><div class="sigs"><h4>Signal ledger (newest first)</h4>${rec||'<div class="wait">No signals recorded yet.</div>'}</div></div>`}
 $('stage').addEventListener('click',e=>{const r=e.target.closest('[data-t]');if(r)openSheet(r.dataset.t)});
 
 /* Stage + rotation */
@@ -395,7 +436,7 @@ const st=store.get('hq.ui',{mode:'session',ivl:45,opts:{}});st.opts=st.opts||{};
 const built={};let cur=null,playing=true,pausedUntil=0,shownAt=Date.now(),sess='';
 $('mode').value=st.mode;$('ivl').value=String(st.ivl);
 const save=()=>store.set('hq.ui',st);
-const optsFor=s=>{const o=Object.assign({},st.opts[s.id]||{});(s.groups||[]).forEach(g=>{if(!g.choices.some(c=>c.v===o[g.k]))o[g.k]=g.choices[0].v});return o};
+const optsFor=s=>{const o=Object.assign({},st.opts[s.id]||{});(s.groups||[]).forEach(g=>{if(!g.choices.some(c=>c.v===o[g.k]))o[g.k]=g.d||g.choices[0].v});return o};
 function build(s){
  const pane=document.createElement('div');pane.className='pane';pane.id='p-'+s.id;$('stage').appendChild(pane);built[s.id]=pane;render(s)}
 function render(s){

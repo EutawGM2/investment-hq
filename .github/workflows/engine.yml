@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "hq-engine"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data engine/universe.csv
+          git add docs/data engine/universe.csv engine/ledger.csv engine/cache
           git diff --cached --quiet && exit 0
           git commit -m "data: ${{ github.event.inputs.mode || 'scheduled' }} update $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase --autostash origin main || true
