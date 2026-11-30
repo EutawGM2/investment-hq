@@ -166,6 +166,18 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
 .q-Leading{color:var(--up)}.q-Improving{color:var(--sky)}.q-Weakening{color:var(--amb)}.q-Lagging{color:var(--dn)}
 .sigs .er{grid-template-columns:62px 16px 60px minmax(0,1fr) auto}
 .mdot{width:10px;height:10px;border-radius:50%;background:var(--mcol)}
+.bh{font-size:24px;font-weight:800;line-height:1.2;margin:2px 0 8px;color:var(--ink)}
+.bmeta{font-size:12px;color:var(--mute);margin-bottom:6px}
+.blist{margin:0 0 10px;padding-left:18px}.blist li{margin:3px 0;font-size:15px;line-height:1.4}
+.bsec h4{margin:12px 0 4px;font-size:14px;color:var(--acc)}
+.cand{background:var(--row);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:10px;padding:9px 11px;margin-bottom:8px;cursor:pointer}
+.cand .top{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}.cand .top b{font-size:18px}
+.cand .why{font-size:14px;margin:3px 0 6px}
+.fa{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;line-height:1.35}
+.fa div{border-radius:8px;padding:6px 8px;background:#000;border:1px solid var(--line)}
+.fa .f b{color:var(--up)}.fa .a b{color:var(--dn)}
+.cand .cr{font-size:12px;color:var(--mute);margin-top:5px}
+.srcl{font-size:11px;color:var(--mute);margin-top:12px}
 @media (max-width:700px),(orientation:portrait){
  body{overflow:auto}.app{height:auto;min-height:100dvh}
  .main{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.stage{min-height:70vh}.rail{grid-template-rows:none;grid-auto-rows:480px}
@@ -299,6 +311,9 @@ tv($('w-cal'),'events',{width:'100%',height:'100%',importanceFilter:'0,1',countr
 
 /* Rotating screens: each has option groups (sub-chips) and a build(state) */
 const SCREENS=[
+ {id:'brief',c:'#67e8f9',name:'Briefing',cap:'Written by Claude from the engine\u2019s data and today\u2019s research. Every candidate carries the case against it. Tap a candidate for its chart.',
+  groups:[{k:'t',choices:[{l:'Latest',v:'auto'},{l:'Premarket',v:'premarket'},{l:'Close',v:'close'},{l:'Model review',v:'weekly'},{l:'Week ahead',v:'outlook'},{l:'Monthly',v:'monthly'}]}],
+  build:(b,o,c)=>{b.classList.add('scroll');renderBrief(b,o.t)}},
  {id:'heat',c:'#ff9f43',name:'Market heatmap',cap:'Sized by market cap, coloured by return. Pinch to zoom; tap a block for details.',
   groups:[{k:'ds',choices:[{l:'S&P 500',v:'SPX500'},{l:'Nasdaq 100',v:'NASDAQ100'},{l:'All US',v:'AllUSA'}]},{k:'p',choices:[{l:'Day',v:'change'},{l:'Week',v:'Perf.W'},{l:'Month',v:'Perf.1M'},{l:'YTD',v:'Perf.YTD'}]}],
   build:(b,o,c)=>tv(box(b),'stock-heatmap',{dataSource:o.ds,grouping:'sector',blockSize:'market_cap_basic',blockColor:o.p,exchanges:[],hasTopBar:false,isDataSetEnabled:false,isZoomEnabled:true,hasSymbolTooltip:true,isMonoSize:false,width:'100%',height:'100%'})},
@@ -360,8 +375,8 @@ const SCREENS=[
 function box(b){b.innerHTML='<div class="box"><div></div></div>';return b.querySelector('.box>div')}
 
 /* Session schedule (blueprint section 07, all Eastern) */
-const PL={overnight:['glob','alt','news','econ'],pre:['glob','news','econ','earn','heat'],open:['heat','scan','trend','news'],hunt:['scan','sect','heat','ins','theme','trend','news'],
- power:['heat','trend','scan','sect'],post:['earn','models','news','heat','sect','macro'],research:['models','theme','econ','ins','sect','trend','glob'],weekend:['models','econ','earn','theme','sect','ins','trend','glob','alt']};
+const PL={overnight:['brief','glob','alt','news','econ'],pre:['brief','glob','news','econ','earn','heat'],open:['heat','scan','trend','news'],hunt:['scan','sect','heat','ins','theme','trend','news'],
+ power:['heat','trend','scan','sect'],post:['brief','earn','models','news','heat','sect','macro'],research:['brief','models','theme','econ','ins','sect','trend','glob'],weekend:['brief','models','econ','earn','theme','sect','ins','trend','glob','alt']};
 const SN={overnight:'Overnight',pre:'Premarket',open:'Opening bell',hunt:'Opportunity hunting',power:'Power hour',post:'Postmarket',research:'Research',weekend:'Weekend research'};
 const SC={overnight:'#a78bfa',pre:'#38bdf8',open:'#3ecf8e',hunt:'#ffd84a',power:'#ff9f43',post:'#ff6b8a',research:'#a78bfa',weekend:'#2ec4b6'};
 const HOL=new Set(['2026-12-25','2027-01-01','2027-01-18','2027-02-15','2027-03-26','2027-05-31','2027-06-18','2027-07-05','2027-09-06','2027-11-25','2027-12-24']);
@@ -378,8 +393,8 @@ function session(t){if(!isTrade(dayAt(t,0)))return'weekend';const m=t.min;return
 const DATA=location.protocol==='file:'?'https://eutawgm2.github.io/investment-hq/data/':'data/';
 const D={};
 async function load(n){try{const r=await fetch(DATA+n+'?t='+Math.floor(Date.now()/3e5),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();D[n]=j;store.set('hq.d.'+n,j)}catch(e){const j=store.get('hq.d.'+n,null);if(j&&!D[n])D[n]=j}}
-async function loadAll(){await Promise.all(['status.json','macro.json','canslim.json','earnings.json','insiders.json','scorecard.json'].map(load));onData()}
-function onData(){paintStatus();renderList();const s=SCREENS.find(x=>x.id===cur);if(s&&['econ','earn','ins','models'].includes(s.id)&&built[s.id])render(s)}
+async function loadAll(){await Promise.all(['status.json','macro.json','canslim.json','earnings.json','insiders.json','scorecard.json','briefings/index.json'].map(load));onData()}
+function onData(){paintStatus();renderList();const s=SCREENS.find(x=>x.id===cur);if(s&&['econ','earn','ins','models','brief'].includes(s.id)&&built[s.id])render(s)}
 const ago=iso=>{const h=(Date.now()-Date.parse(iso))/36e5;return h<1?Math.max(1,Math.round(h*60))+' min ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'};
 function paintStatus(){const el=$('dstat'),s=D['status.json'];el.className='dstat';
  if(!s){el.textContent='Data: waiting for first engine run';el.classList.add('warn');return}
@@ -429,6 +444,20 @@ function renderModels(b,h){const d=D['scorecard.json'];if(!d||!d.models){b.inner
   <div class="mc" style="--mcol:var(--y)"><h4>On 2+ model lists today</h4><div class="hz">Where independent models agree</div><div class="chips">${conf||'<span style="font-size:12px;color:var(--mute)">No overlap today.</span>'}</div>
    <h4 style="margin-top:12px;--mcol:var(--teal);color:var(--teal)">Sector rotation map</h4><div class="hz">Strength vs the S&amp;P and its direction</div><div class="secq">${sec}</div></div></div>
   <div class="cols" style="grid-template-columns:minmax(0,1fr);margin-top:10px"><div class="sigs"><h4>Signal ledger (newest first)</h4>${rec||'<div class="wait">No signals recorded yet.</div>'}</div></div>`}
+const BT={premarket:'Premarket',close:'Close',weekly:'Weekly model review',outlook:'Week ahead',monthly:'Monthly research'};
+const NEXT={premarket:'weekdays 8:47 am',close:'weekdays 6:12 pm',weekly:'Fridays 7:17 pm',outlook:'Sundays 5:43 pm',monthly:'the 1st of each month'};
+function renderBrief(b,t){const idx=D['briefings/index.json'];const L=(idx&&idx.latest)||{};
+ let br=t==='auto'?Object.values(L).sort((a,c)=>String(c.generated_at).localeCompare(String(a.generated_at)))[0]:L[t];
+ if(!br){b.innerHTML=`<div class="wait">No ${t==='auto'?'':esc(BT[t]||t)+' '}briefing yet.${t!=='auto'?' It runs '+esc(NEXT[t]||'')+'.':' The first one arrives with the next scheduled report.'}</div>`;return}
+ const li=a=>(a||[]).map(x=>`<li>${esc(x)}</li>`).join('');
+ const cands=(br.candidates||[]).map(c=>`<div class="cand" data-t="${esc(c.ticker)}"><div class="top"><b>${esc(c.ticker)}</b>${(c.models||[]).map(m=>`<span class="badge">${esc(m)}</span>`).join(' ')}</div>
+  <div class="why">${esc(c.why)}</div><div class="fa"><div class="f"><b>For:</b> ${esc(c.case_for)}</div><div class="a"><b>Against:</b> ${esc(c.case_against)}</div></div>
+  ${c.catalyst||c.risk?`<div class="cr">${c.catalyst?'Catalyst: '+esc(c.catalyst):''}${c.catalyst&&c.risk?' · ':''}${c.risk?'Risk: '+esc(c.risk):''}</div>`:''}</div>`).join('');
+ const secs=(br.sections||[]).map(s=>`<div class="bsec"><h4>${esc(s.title)}</h4><ul class="blist">${li(s.bullets)}</ul></div>`).join('');
+ const doms=[...new Set((br.sources||[]).map(s=>{try{return new URL(s.url).hostname.replace(/^www\./,'')}catch(e){return''}}).filter(Boolean))];
+ b.innerHTML=`<div class="bmeta">${esc(br.title)} · ${esc(ago(br.generated_at))}</div><div class="bh">${esc(br.headline)}</div><ul class="blist">${li(br.bullets)}</ul>
+  ${cands?`<div class="bsec"><h4>Research candidates</h4>${cands}</div>`:''}${secs}
+  ${doms.length?`<div class="srcl">Sources: ${esc(doms.join(', '))}</div>`:''}<div class="srcl">Research, not personalized financial advice.</div>`}
 $('stage').addEventListener('click',e=>{const r=e.target.closest('[data-t]');if(r)openSheet(r.dataset.t)});
 
 /* Stage + rotation */
