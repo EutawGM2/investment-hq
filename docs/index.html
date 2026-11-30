@@ -122,6 +122,30 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
 .srcs{display:flex;gap:4px}.srcs button{min-height:32px;font-size:12px;padding:0 9px}
 .dstat{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--line);color:var(--mute);white-space:nowrap}
 .dstat.bad{background:var(--dn);color:#fff}.dstat.warn{background:var(--amb);color:#1d1203}
+.tape{position:relative}
+.lv{position:absolute;inset:0;overflow:hidden;display:none;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+.lv.show{display:flex}
+.lvtrack{display:flex;gap:26px;white-space:nowrap;width:max-content;flex:none;animation:lvscroll 75s linear infinite;padding-left:20px}
+.lv:active .lvtrack{animation-play-state:paused}
+@keyframes lvscroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.q{flex:none;display:inline-flex;align-items:baseline;gap:6px;font-size:15px;font-variant-numeric:tabular-nums}
+.q b{font-weight:800}.q small{color:var(--mute);font-size:11px;font-weight:700}
+.q .p,.lq .p{font-style:normal;font-weight:700;border-radius:4px;padding:0 2px;transition:background .6s}
+.q .c,.lq .c{font-style:normal;font-weight:800}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.fu{background:rgba(62,207,142,.35)!important;transition:none!important}.fd{background:rgba(255,97,97,.35)!important;transition:none!important}
+.lq{display:flex;flex-direction:column;align-items:flex-end;font-size:12px;font-variant-numeric:tabular-nums;line-height:1.2}
+.row{grid-template-columns:auto minmax(0,1fr) auto}
+.nh{font-size:10px;font-weight:800;padding:1px 6px;border-radius:5px;background:var(--y);color:#0d1117;margin-left:5px;vertical-align:3px}
+.lstat{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--line);color:var(--mute);white-space:nowrap;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.lstat::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.lstat.live{background:rgba(62,207,142,.15);color:var(--up)}.lstat.live::before{animation:pulse 1.6s infinite}
+.lstat.need{background:var(--amb);color:#1d1203}
+@keyframes pulse{50%{opacity:.25}}
+.toasts{position:fixed;top:10px;left:50%;transform:translateX(-50%);z-index:20;display:grid;gap:8px;width:min(560px,92vw);pointer-events:none}
+.toast{pointer-events:auto;background:#000;border:2px solid var(--tc,var(--y));border-radius:12px;padding:10px 14px;box-shadow:0 10px 30px rgba(0,0,0,.6);display:flex;gap:12px;align-items:center;cursor:pointer}
+.toast b{font-size:20px;color:var(--tc,var(--y))}.toast span{font-size:14px;color:var(--ink)}.toast small{display:block;color:var(--mute);font-size:12px}
+@media (prefers-reduced-motion:reduce){.lvtrack{animation:none}.lv{overflow-x:auto}}
 @media (max-width:700px),(orientation:portrait){
  body{overflow:auto}.app{height:auto;min-height:100dvh}
  .main{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.stage{min-height:70vh}.rail{grid-template-rows:none;grid-auto-rows:480px}
@@ -147,13 +171,14 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
   <span class="sess" id="sess">Session</span>
   <span class="warn" id="warn">Offline: prices may be stale</span>
   <span class="dstat" id="dstat">Data: loading</span>
+  <span class="lstat" id="lstat" role="button" tabindex="0">Live: off</span>
   <div class="status">
    <span class="pill" id="mkt">Market status</span>
    <span class="clock" id="clock">--:--</span>
    <button id="fs">Full screen</button>
   </div>
  </header>
- <div class="tape" id="tape"></div>
+ <div class="tape"><div id="tape" style="height:100%"></div><div class="lv" id="lv"><div class="lvtrack" id="lvtrack"></div></div></div>
  <main class="main">
   <section class="card stagecard">
    <div class="head">
@@ -197,6 +222,15 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
  </div>
 </div>
 
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="modal" id="kmodal" role="dialog" aria-modal="true" aria-labelledby="kt">
+ <div class="mbox">
+  <h3 id="kt">Live prices</h3>
+  <p>Live prices stream from Finnhub straight to this tablet. Your key is stored only on this device; it is never put in the public dashboard code.</p>
+  <input id="kin" type="password" autocomplete="off" placeholder="Finnhub API key" style="width:100%;min-height:44px;font-size:16px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:0 12px">
+  <div class="acts"><button id="kdel">Remove key</button><button id="kx">Cancel</button><button id="ksave" class="go">Save</button></div>
+ </div>
+</div>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
  <div class="mbox">
   <h3 id="mt">Update the research list</h3>
@@ -216,6 +250,8 @@ print(out.to_csv(index=False))</pre>
 <script>
 {
 const TV='https://s3.tradingview.com/external-embedding/embed-widget-';
+(()=>{const m=location.hash.match(/fh=([A-Za-z0-9]+)/);if(m){try{localStorage.setItem('hq.fhkey',m[1])}catch(e){}history.replaceState(null,'',location.pathname+location.search)}})();
+const FHKEY=()=>{try{return localStorage.getItem('hq.fhkey')||''}catch(e){return''}};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -235,7 +271,7 @@ const CH={theme:'dark',backgroundColor:'#000000',gridColor:'rgba(255,255,255,0.0
 const PER=[{l:'1 day',v:'1D'},{l:'1 month',v:'1M'},{l:'3 months',v:'3M'},{l:'1 year',v:'12M'}];
 
 /* Permanent strip + calendar */
-tv($('tape'),'ticker-tape',{displayMode:'adaptive',showSymbolLogo:true,symbols:[
+if(!FHKEY())tv($('tape'),'ticker-tape',{displayMode:'adaptive',showSymbolLogo:true,symbols:[
  {proName:'FOREXCOM:SPXUSD',title:'S&P 500'},{proName:'FOREXCOM:NSXUSD',title:'Nasdaq 100'},{proName:'FOREXCOM:DJI',title:'Dow'},{proName:'AMEX:IWM',title:'Russell 2000 (IWM)'},
  {proName:'AMEX:VIXY',title:'Volatility (VIXY)'},{proName:'NASDAQ:TLT',title:'20+ yr Treasuries (TLT)'},{proName:'AMEX:UUP',title:'Dollar (UUP)'},
  {proName:'OANDA:XAUUSD',title:'Gold'},{proName:'OANDA:WTICOUSD',title:'WTI crude'},{proName:'BITSTAMP:BTCUSD',title:'Bitcoin'}]});
@@ -399,6 +435,63 @@ function tick(){
  if(t.h===4&&t.mi>=5&&store.get('hq.reload','')!==t.date){store.set('hq.reload',t.date);location.reload()}
 }
 
+/* Live prices: Finnhub WebSocket (free plan) straight to the tablet */
+const CORE=[['SPY','S&P 500'],['QQQ','Nasdaq 100'],['DIA','Dow'],['IWM','Russell 2000'],['VIXY','VIX futures'],['TLT','20y Treasuries'],['UUP','Dollar'],['GLD','Gold'],['USO','Oil'],
+ ['XLK','Tech'],['XLF','Financials'],['XLV','Health'],['XLY','Discretionary'],['XLI','Industrials'],['XLC','Comm.'],['XLE','Energy'],['XLP','Staples'],['XLU','Utilities'],['XLB','Materials'],['XLRE','Real estate']];
+const LIVE_LIST=10;
+const Q={};let ws=null,subs=new Set(),lastTrade=0,wsState='off',retry=0;const dirty=new Set();
+const fsym=t=>t.replace('-','.');
+const fmtp=p=>p==null?'—':p>=1000?p.toFixed(0):p.toFixed(2);
+function wanted(){const l=LIST().items.slice().sort((a,b)=>rank(a.tier)-rank(b.tier)||(parseFloat(b.score)||0)-(parseFloat(a.score)||0)).slice(0,LIVE_LIST).map(i=>fsym(i.ticker));
+ return [...new Set(CORE.map(c=>c[0]).concat(l))]}
+async function quote(s){const k=FHKEY();if(!k)return;try{const r=await fetch(`https://finnhub.io/api/v1/quote?symbol=${encodeURIComponent(s)}&token=${k}`);if(!r.ok)return;const j=await r.json();
+ if(j&&j.c){const q=Q[s]||(Q[s]={});if(!q.live)q.p=j.c;q.pc=j.pc;dirty.add(s)}}catch(e){}}
+async function quotes(list){for(let i=0;i<list.length;i++){quote(list[i]);if(i%10===9)await new Promise(r=>setTimeout(r,1500))}}
+function connect(){const k=FHKEY();paintLive();if(!k)return;try{if(ws){ws.onclose=null;ws.close()}}catch(e){}
+ wsState='connecting';paintLive();ws=new WebSocket('wss://ws.finnhub.io?token='+k);subs=new Set();
+ ws.onopen=()=>{wsState='open';retry=0;resub();paintLive()};
+ ws.onmessage=ev=>{let m;try{m=JSON.parse(ev.data)}catch(e){return}
+  if(m.type==='trade'&&m.data){for(const t of m.data){const q=Q[t.s]||(Q[t.s]={});if(!q.t||t.t>=q.t){q.prev=q.p;q.p=t.p;q.t=t.t;q.live=1;dirty.add(t.s)}}lastTrade=Date.now()}
+  else if(m.type==='error'){wsState='error:'+(m.msg||'');paintLive()}};
+ ws.onclose=()=>{wsState='closed';paintLive();setTimeout(connect,Math.min(60000,2000*2**retry++))};
+ ws.onerror=()=>{}}
+function resub(){if(!ws||ws.readyState!==1)return;const w=new Set(wanted());
+ for(const s of subs)if(!w.has(s))ws.send(JSON.stringify({type:'unsubscribe',symbol:s}));
+ const added=[...w].filter(s=>!subs.has(s));added.forEach(s=>ws.send(JSON.stringify({type:'subscribe',symbol:s})));subs=w;quotes(added.filter(s=>!Q[s]||Q[s].pc==null))}
+function paintLive(){const el=$('lstat');el.className='lstat';const k=FHKEY();
+ if(!k){el.textContent='Live: add key';el.classList.add('need');return}
+ if(wsState.startsWith('error')){el.textContent='Live: '+(wsState.slice(6)||'error');el.classList.add('need');return}
+ if(wsState!=='open'){el.textContent='Live: connecting';return}
+ const t=et(new Date()),open=isTrade(dayAt(t,0))&&t.min>=240&&t.min<1200;
+ if(Date.now()-lastTrade<90000){el.textContent='LIVE';el.classList.add('live')}else el.textContent=open?'Live: waiting for trades':'Live: market closed'}
+function chg(q){return q&&q.p!=null&&q.pc?(q.p/q.pc-1)*100:null}
+function paintQ(s){const q=Q[s];const c=chg(q);document.querySelectorAll(`[data-q="${CSS.escape(s)}"]`).forEach(el=>{
+ const p=el.querySelector('.p'),cc=el.querySelector('.c');if(p){p.textContent=fmtp(q&&q.p);if(q&&q.prev!=null&&q.p!==q.prev){p.classList.remove('fu','fd');void p.offsetWidth;p.classList.add(q.p>q.prev?'fu':'fd');setTimeout(()=>p.classList.remove('fu','fd'),500)}}
+ if(cc){cc.textContent=c==null?'':(c>=0?'+':'')+c.toFixed(2)+'%';cc.className='c '+(c==null?'':c>=0?'up':'dn')}})}
+function buildStrip(){if(!FHKEY())return;$('tape').style.display='none';$('lv').classList.add('show');
+ const one=CORE.map(([s,n])=>`<span class="q" data-q="${s}"><b>${esc(n)}</b><small>${s}</small><i class="p">—</i><i class="c"></i></span>`).join('');
+ $('lvtrack').innerHTML=one+one}
+$('lstat').addEventListener('click',()=>{$('kin').value='';$('kmodal').classList.add('show');$('kin').focus()});
+$('kx').addEventListener('click',()=>$('kmodal').classList.remove('show'));
+$('ksave').addEventListener('click',()=>{const v=$('kin').value.trim();if(!/^[A-Za-z0-9]{10,}$/.test(v))return;try{localStorage.setItem('hq.fhkey',v)}catch(e){}$('kmodal').classList.remove('show');location.reload()});
+$('kdel').addEventListener('click',()=>{try{localStorage.removeItem('hq.fhkey')}catch(e){}location.reload()});
+
+/* On-screen alerts (blueprint sections 05-06): new 52-week highs and big moves, once per name per day */
+function seenToday(){const day=et(new Date()).date,s=store.get('hq.alerts',{});return s.day===day?s:{day,k:{}}}
+const isNH=it=>!!seenToday().k[fsym(it.ticker)+':hi'];
+function toast(title,body,sub,color,t){const el=document.createElement('div');el.className='toast';el.style.setProperty('--tc',color);
+ el.innerHTML=`<b>${esc(title)}</b><span>${esc(body)}<small>${esc(sub)}</small></span>`;el.addEventListener('click',()=>{el.remove();if(t)openSheet(t)});
+ $('toasts').prepend(el);while($('toasts').children.length>3)$('toasts').lastChild.remove();setTimeout(()=>el.remove(),30000)}
+function checkAlerts(syms){const seen=seenToday(),items=LIST().items;let changed=false;
+ for(const s of syms){const it=items.find(i=>fsym(i.ticker)===s);const q=Q[s];if(!it||!q||!q.live||q.p==null)continue;const c=chg(q);
+  if(it.high52&&q.p>it.high52&&!seen.k[s+':hi']){seen.k[s+':hi']=1;changed=true;
+   toast(it.ticker,`New 52-week high at $${fmtp(q.p)}${c==null?'':' ('+(c>=0?'+':'')+c.toFixed(1)+'% today)'}`,`${it.tier?it.tier+'-tier · ':''}research list · tap for chart`,'#ffd84a',it.ticker)}
+  if(c!=null&&Math.abs(c)>=5&&!seen.k[s+':mv']){seen.k[s+':mv']=1;changed=true;
+   toast(it.ticker,`${c>0?'Up':'Down'} ${Math.abs(c).toFixed(1)}% today at $${fmtp(q.p)}`,'Big move on a research-list name · tap for chart',c>0?'#3ecf8e':'#ff6161',it.ticker)}}
+ if(changed){store.set('hq.alerts',seen);renderList()}}
+setInterval(()=>{if(dirty.size){const d=[...dirty];dirty.clear();d.forEach(paintQ);checkAlerts(d)}paintLive()},1000);
+setInterval(()=>{if(FHKEY())quotes(wanted().filter(s=>!Q[s]||!Q[s].live))},15*60000);
+
 /* Research list (CAN SLIM) */
 const L='CANSLIM'.split('');
 const SAMPLE={sample:true,asOf:null,items:['NVDA','ANET','AXON','CRWD','APP','PLTR','CAVA','DECK'].map(ticker=>({ticker}))};
@@ -423,15 +516,17 @@ const rank=t=>({A:0,B:1,WATCH:2}[t]??3);
 const dotsHTML=it=>it.L&&Object.keys(it.L).length?`<span class="dots">${L.map(k=>`<span class="dot ${esc(it.L[k]||'')}">${k}</span>`).join('')}</span>`:'';
 function renderList(){
  const Lst=LIST(),eng=ENG(),mk=D['canslim.json']&&D['canslim.json'].market;
- $('src-screen').setAttribute('aria-pressed',SRC==='screen');$('src-mine').setAttribute('aria-pressed',SRC!=='screen');
+ $('upd').style.display=SRC==='screen'?'none':'';$('src-screen').setAttribute('aria-pressed',SRC==='screen');$('src-mine').setAttribute('aria-pressed',SRC!=='screen');
  $('mline').innerHTML=mk?`Market (M): <b style="color:${mk.pass?(mk.state.startsWith('Confirmed')?'var(--up)':'var(--amb)'):'var(--dn)'}">${esc(mk.state)}</b> · ${mk.distribution_days_25} distribution days`:'';
  const items=[...Lst.items].sort((a,b)=>rank(a.tier)-rank(b.tier)||(parseFloat(b.score)||0)-(parseFloat(a.score)||0));
  const age=Lst.asOf?Math.floor((Date.now()-Lst.asOf)/864e5):0;
  $('asof').textContent=Lst.engine?`Nightly CAN SLIM screen · ${items.length} names · ${ago(D['canslim.json'].generated_at)}`:
   SRC==='screen'?'Waiting for the first nightly screen. Showing your list.':
   W.sample?'Sample tickers, not screener results. Tap Paste to add yours.':`My list · ${W.items.length} names · pasted ${new Date(W.asOf).toLocaleDateString('en-US',{month:'short',day:'numeric'})}${age>7?` · ${age} days old`:''}`;
- $('list').innerHTML=items.length?items.map(it=>`<div class="row" role="button" tabindex="0" data-t="${esc(it.ticker)}"><span class="tk">${esc(it.ticker)}</span>
-  <span class="meta">${it.tier?`<span class="tier ${esc(it.tier)}">${esc(it.tier)}</span>`:''}${it.score!==''&&it.score!=null?`<span>Score <b>${esc(it.score)}</b></span>`:''}${it.rs?`<span>RS <b>${esc(it.rs)}</b></span>`:''}</span>${dotsHTML(it)}</div>`).join(''):'<div class="empty">No names passed tonight’s screen.</div>'}
+ $('list').innerHTML=items.length?items.map(it=>`<div class="row" role="button" tabindex="0" data-t="${esc(it.ticker)}"><span class="tk">${esc(it.ticker)}${isNH(it)?'<span class="nh">NEW HIGH</span>':''}</span>
+  <span class="meta">${it.tier?`<span class="tier ${esc(it.tier)}">${esc(it.tier)}</span>`:''}${it.score!==''&&it.score!=null?`<b>${esc(it.score)}</b>`:''}${it.rs?`<span>RS ${esc(it.rs)}</span>`:''}</span>${dotsHTML(it)}</div>`).join(''):'<div class="empty">No names passed tonight’s screen.</div>';
+ document.querySelectorAll('#list .row').forEach(r=>{const s=fsym(r.dataset.t);if(!r.querySelector('.lq')){const d=document.createElement('span');d.className='lq';d.dataset.q=s;d.innerHTML='<i class="p"></i><i class="c"></i>';r.querySelector('.meta').after(d)}if(Q[s])paintQ(s)});
+ resub()}
 $('src-screen').addEventListener('click',()=>{SRC='screen';store.set('hq.src',SRC);renderList()});
 $('src-mine').addEventListener('click',()=>{SRC='mine';store.set('hq.src',SRC);renderList()});
 $('list').addEventListener('click',e=>{const r=e.target.closest('.row');if(r)openSheet(r.dataset.t)});
@@ -460,7 +555,7 @@ $('cpsnip').addEventListener('click',e=>copy($('snip').textContent,e.currentTarg
 $('cplist').addEventListener('click',e=>copy(['ticker,tier,score,rs,'+L.join(',').toLowerCase()+',note',...W.items.map(it=>[it.ticker,it.tier||'',it.score||'',it.rs||'',...L.map(k=>({p:'Y',f:'N'}[it.L?.[k]]||'')),`"${(it.note||'').replace(/"/g,'')}"`].join(','))].join('\n'),e.currentTarget,'Copy current list'));
 addEventListener('keydown',e=>{if(e.key==='Escape'){if(modal.classList.contains('show'))modal.classList.remove('show');else if($('sheet').classList.contains('show'))closeSheet()}});
 
-renderList();net();tick();setInterval(tick,1000);loadAll();setInterval(loadAll,6e5);
+buildStrip();renderList();net();tick();setInterval(tick,1000);loadAll();setInterval(loadAll,6e5);connect();quotes(wanted());
 }
 </script>
 </body>

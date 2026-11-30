@@ -76,7 +76,7 @@ def run():
         up = c.diff() > 0
         last50 = slice(-50, None)
         upv, dnv = float(v[up].iloc[-50:].sum()), float(v[~up].iloc[-50:].sum())
-        rows.append({"ticker": t, "price": round(p, 2), "rs_raw": rs_raw, "off_high": round((1 - p / hi) * 100, 1),
+        rows.append({"ticker": t, "price": round(p, 2), "high52": round(hi, 2), "rs_raw": rs_raw, "off_high": round((1 - p / hi) * 100, 1),
                      "above50": p > ma50, "ud_ratio": round(upv / dnv, 2) if dnv else None,
                      "chg_1m": round(roc(21) * 100, 1)})
     tab = pd.DataFrame(rows).dropna(subset=["rs_raw"])
@@ -91,7 +91,7 @@ def run():
     items = []
     for _, r in cand.iterrows():
         t = r["ticker"]
-        it = {"ticker": t, "price": r["price"], "rs": int(r["rs"]), "off_high": r["off_high"], "chg_1m": r["chg_1m"],
+        it = {"ticker": t, "price": r["price"], "high52": r["high52"], "rs": int(r["rs"]), "off_high": r["off_high"], "chg_1m": r["chg_1m"],
               "ud_ratio": r["ud_ratio"], "L": {}}
         sym = t.replace("-", ".")
         eps_q = eps_3y = None
