@@ -43,6 +43,15 @@ Write each briefing as a small research desk would, but in one voice:
 - **Model auditor** (weekly review): is each model's live record beating the S&P 500, how does it compare
   with its backtest, and which model should be watched, adjusted or retired?
 
+## 2b. Historical context (blueprint section 09)
+
+When an upcoming or just-happened event matches an engine event study (Fed decision, CPI release, oil spike,
+correction, VIX spike, shutdown), cite the study from `docs/data/events.json`: the S&P 500 and best/worst sector
+medians at the relevant horizon, the share of cases that rose, the number of cases, and its main limitation
+(e.g. "n=10, small sample"). Say it is a historical tendency, not a forecast. Also use breadth (`breadth.json`),
+opportunity scores (`scores.json`), positioning (`institutional.json`, always with its as-of date because it is a
+delayed disclosure) and recent alerts (`alerts.json`) where they add evidence.
+
 ## 3. Briefing types
 
 ### premarket (weekdays, before the open)
@@ -56,7 +65,8 @@ Goal: the day's top research candidates.
   For each: `ticker`, `models` (engine models that list it), `why` (one line), `case_for`, `case_against`,
   `catalyst` (dated if there is one), `risk`. Note when M says "correction": O'Neil's lean is to wait
   on new stock buys.
-- `sections`: "Today's catalysts" (earnings today/tonight for engine names, economic releases).
+- `sections`: "Today's catalysts" (earnings today/tonight for engine names, economic releases; add the matching event
+  study for a Fed decision or CPI day per section 2b).
 
 ### close (weekdays, after the engine's evening run)
 Goal: what happened and what the models did.
@@ -81,7 +91,8 @@ Goal: model accountability (blueprint section 15).
 Goal: prepare for Monday.
 - `headline`, `bullets`: last week in 3 lines; the regime and M read; the 2-3 things that matter most
   this week.
-- `sections`: "Calendar" (economic data, Fed, notable earnings — flag engine names), "Sectors & themes"
+- `sections`: "Calendar" (economic data, Fed, notable earnings — flag engine names), "History says" (event studies
+  that match this week's calendar, per section 2b), "Sectors & themes"
   (engine's sector map + any emerging theme with evidence), "Insider buying" (cluster buys worth a look).
 - `candidates` (up to 5) with the same fields as premarket, including the case against.
 

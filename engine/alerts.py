@@ -42,6 +42,17 @@ def market_alerts(n, st):
                   [f"Was {prev.get(etf)}. Strength vs the S&P is above its 3-month norm and rising."], cooldown=10)
     if quads:
         last["quads"] = quads
+    inst = read_json("institutional.json", {}) or {}
+    for c in inst.get("cot", []):
+        if c.get("extreme"):
+            n.add(f"cot:{c['code']}:{c['extreme']}", "positioning", f"Futures positioning: speculators {c['extreme']} in {c['name']}",
+                  [f"Net {c['net_pct_oi']}% of open interest, {c['pctile_3y']}th percentile of 3 years (as of {c['as_of']}).",
+                   "Crowded positioning can unwind sharply; a contrarian signal, not a timing tool."], cooldown=30)
+    for r in inst.get("stocks", []):
+        if (r.get("short_change_pct") or 0) >= 30 and (r.get("short_pct_float") or 0) >= 3:
+            n.add(f"short:{r['ticker']}:{r.get('short_as_of')}", "positioning", f"{r['ticker']}: short interest up {r['short_change_pct']:.0f}% in a month",
+                  [f"{r['short_pct_float']}% of float sold short, {r.get('days_to_cover')} days to cover (as of {r.get('short_as_of')})."],
+                  ticker=r["ticker"], cooldown=20)
     bad = [k for k, v in (st.get("steps") or {}).items() if not v.get("ok")]
     if bad:
         n.add("engine:fail:" + ",".join(bad), "system", "Engine step failed: " + ", ".join(bad),

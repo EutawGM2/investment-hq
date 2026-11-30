@@ -1,10 +1,11 @@
 """Run the Investment HQ engine. Usage: python engine/run_all.py [evening|morning]"""
 import sys, traceback, time
 from common import write_json, read_json, now_iso
-import macro, canslim, models, earnings, insiders, scoring, alerts
+import macro, canslim, models, earnings, insiders, scoring, alerts, breadth, events, institutional
 
 STEPS = {"evening": [("macro", macro.run), ("canslim", canslim.run), ("earnings", earnings.run), ("insiders", insiders.run),
-                     ("scores", scoring.run), ("models", models.run)],
+                     ("scores", scoring.run), ("models", models.run), ("breadth", breadth.run),
+                     ("institutional", institutional.run), ("events", events.run)],
          "morning": [("macro", macro.run), ("earnings", earnings.run)]}
 
 

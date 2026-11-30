@@ -66,6 +66,36 @@ def main():
     for r in ins.get("items", [])[:10]:
         print(f"- {r['ticker']}: {r['buyers']} insiders, ${r['value']:,} total, latest {r['latest']}{' (cluster)' if r['cluster'] else ''}")
 
+    b = j("breadth.json") or {}
+    if b:
+        print(f"\n## Breadth ({b.get('as_of')}, {b.get('universe')} stocks): {b['advancing_pct']}% advancing, {b['above50_pct']}% above 50-day "
+              f"({b['above50_5d_ago']} five days ago), {b['above200_pct']}% above 200-day, {b['new_highs']} new highs vs {b['new_lows']} new lows")
+
+    sj = j("scores.json") or {}
+    print(f"\n## Opportunity scores (bands {sj.get('counts')})")
+    for r in sj.get("top", [])[:12]:
+        print(f"- {r['ticker']} {r['score']} ({r['band']}): {r['why']}; key risk: {r['risk']}; factors {r['factors']}")
+
+    inst = j("institutional.json") or {}
+    print("\n## Institutional positioning (delayed disclosures)")
+    for c in inst.get("cot", []):
+        print(f"- CFTC {c['name']} as of {c['as_of']}: speculators net {c['net_pct_oi']}% of OI, {c['pctile_3y']}th pct of 3y {c['extreme']}")
+    for r in inst.get("stocks", [])[:12]:
+        print(f"- {r['ticker']}: short {r.get('short_pct_float')}% of float (1m chg {r.get('short_change_pct')}%), 13F top holders adding {r.get('holders_adding')} / trimming {r.get('holders_trimming')}")
+
+    ev = j("events.json") or {}
+    print("\n## Event studies (S&P 500 median % move after the event, from the close before; n = cases)")
+    for e in ev.get("events", []):
+        spy = next((a for a in e["assets"] if a["ticker"] == "SPY"), {})
+        print(f"- {e['name']} (n={e['count']}, last {e['recent'][0] if e['recent'] else '-'}): " +
+              ", ".join(f"{h}d {spy.get(f'h{h}', {}).get('median')}% ({spy.get(f'h{h}', {}).get('pos')}% up)" for h in ev.get("horizons", []))
+              + f"; best sectors 30d vs SPY: {[(s['name'], s['median']) for s in e.get('sectors_30d_vs_spy', [])[:2]]}")
+
+    al = j("alerts.json") or {}
+    print("\n## Recent alerts")
+    for a in al.get("items", [])[:12]:
+        print(f"- {a['ts'][:16]} {a['priority']} {a['kind']}: {a['title']}")
+
     idx = j("briefings/index.json") or {}
     print("\n## Previous briefings (avoid repeating)")
     for b in (idx.get("history") or [])[:8]:
