@@ -91,6 +91,23 @@ def main():
               ", ".join(f"{h}d {spy.get(f'h{h}', {}).get('median')}% ({spy.get(f'h{h}', {}).get('pos')}% up)" for h in ev.get("horizons", []))
               + f"; best sectors 30d vs SPY: {[(s['name'], s['median']) for s in e.get('sectors_30d_vs_spy', [])[:2]]}")
 
+    print(f"\n## Market direction detail: {mk.get('note') or 'no rally attempt / follow-through note'}")
+    bs = j("bases.json") or {}
+    print("\n## Bases and pivots (O'Neil buy points)")
+    for x in bs.get("bases", [])[:12]:
+        print(f"- {x['ticker']}: {x['weeks']}-week {x['type']}, depth {x['depth_pct']}%, pivot {x['pivot']} ({x['pct_to_pivot']:+}% away), {x['status']}{', BREAKOUT TODAY' if x['breakout_today'] else ''}")
+    ind = j("industries.json") or {}
+    print("\n## Industry groups (top 10 by median RS)")
+    for g in ind.get("groups", [])[:10]:
+        print(f"- #{g['rank']} {g['name']}: RS {g['rs_median']}, 1m {g['ret_1m']}%, rank change 4w {g.get('rank_change_4w')}, new highs {g['new_highs']}, leaders {[x['ticker'] for x in g['leaders']]}")
+    nw = j("news.json") or {}
+    print("\n## News, filings and analyst trends for research names")
+    for r in nw.get("items", []):
+        if r["headlines"] or r["filings"]:
+            print(f"- {r['ticker']}: " + " | ".join(h["headline"] for h in r["headlines"][:2])
+                  + ("; filings: " + ", ".join(f"{f['form']} {f['date']} {'/'.join(f['labels'])}" for f in r["filings"]) if r["filings"] else "")
+                  + (f"; analysts {r['analysts']['buy']}B/{r['analysts']['hold']}H/{r['analysts']['sell']}S net {r['analysts']['net_change']:+d}" if r.get("analysts") else ""))
+
     al = j("alerts.json") or {}
     print("\n## Recent alerts")
     for a in al.get("items", [])[:12]:

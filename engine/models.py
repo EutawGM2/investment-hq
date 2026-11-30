@@ -12,6 +12,7 @@ from common import ROOT, write_json, read_json, now_iso
 import prices, fundamentals
 
 LEDGER = ROOT / "engine" / "ledger.csv"
+REG = None
 ACTIVE = ROOT / "engine" / "cache" / "active.json"
 H = [1, 5, 20, 60]
 TOP = 10
@@ -80,6 +81,46 @@ def status(live20):
     return "No clear edge yet", n
 
 
+REGIMES = ["Uptrend, calm", "Uptrend, volatile", "Downtrend, calm", "Downtrend, volatile"]
+
+
+def regime_series(C):
+    spy = C["SPY"]
+    up = spy > spy.rolling(200).mean()
+    vol = spy.pct_change().rolling(20).std() * np.sqrt(252) > 0.20
+    lab = np.where(up, np.where(vol, REGIMES[1], REGIMES[0]), np.where(vol, REGIMES[3], REGIMES[2]))
+    return pd.Series(lab, index=C.index)
+
+
+def payoff(rets):
+    r = pd.Series(rets, dtype=float).dropna()
+    w, l = r[r > 0], r[r <= 0]
+    return {"avg_win": round(float(w.mean()) * 100, 2) if len(w) else None,
+            "avg_loss": round(float(l.mean()) * 100, 2) if len(l) else None,
+            "payoff": round(float(w.mean() / -l.mean()), 2) if len(w) and len(l) and l.mean() < 0 else None}
+
+
+def portfolio_stats(C, E, hold=20):
+    """Equal-weight portfolio holding each signal for `hold` days after entry: max drawdown and Sharpe vs SPY."""
+    held = E.astype(float).rolling(hold, min_periods=1).sum().shift(1).fillna(0) > 0
+    dr = C[E.columns].pct_change().reindex(E.index)
+    n = held.sum(axis=1)
+    port = (dr.where(held).sum(axis=1) / n.replace(0, np.nan)).fillna(0)
+    active = n > 0
+    if active.sum() < 40:
+        return None
+    first = active.idxmax()
+    port = port.loc[first:]
+    spy = C["SPY"].pct_change().reindex(port.index).fillna(0)
+    def dd(r):
+        eq = (1 + r).cumprod(); return round(float((eq / eq.cummax() - 1).min()) * 100, 1)
+    def sh(r):
+        return round(float(r.mean() / r.std() * np.sqrt(252)), 2) if r.std() > 0 else None
+    return {"max_drawdown": dd(port), "sharpe": sh(port), "total_return": round(float((1 + port).prod() - 1) * 100, 1),
+            "spy_max_drawdown": dd(spy), "spy_sharpe": sh(spy), "spy_total_return": round(float((1 + spy).prod() - 1) * 100, 1),
+            "invested_pct": round(float(active.loc[first:].mean()) * 100), "hold_days": hold}
+
+
 def backtest(C, mats):
     spy = C["SPY"]
     fwd = {h: C.shift(-h) / C - 1 for h in H}
@@ -98,6 +139,14 @@ def backtest(C, mats):
             dates = v.index.get_level_values(0)
             ex = v.values - sfwd[h].reindex(dates).values
             res[f"h{h}"] = stats(v.values, ex)
+            if h == 20:
+                res["payoff20"] = payoff(v.values)
+                reg = REG.reindex(dates).values
+                res["by_regime"] = {r: stats(v.values[reg == r], ex[reg == r]) for r in REGIMES}
+        try:
+            res["portfolio"] = portfolio_stats(C, E)
+        except Exception as e:
+            print("portfolio stats", m, e)
         out[m] = res
     return out
 
@@ -208,11 +257,16 @@ def run():
     led.to_csv(LEDGER, index=False)
 
     # ---- scorecard ----
+    global REG
+    REG = regime_series(C)
     bt = backtest(C, mats)
     models = []
     for m, meta in MODELS.items():
         L = led[led["model"] == m]
         live = {f"h{h}": stats(L[f"ret{h}"], L[f"ex{h}"]) for h in H}
+        live["payoff20"] = payoff(L["ret20"])
+        lreg = REG.reindex(pd.to_datetime(L["date"])).values
+        live["by_regime"] = {r: stats(L["ret20"][lreg == r], L["ex20"][lreg == r]) for r in REGIMES}
         st, n = status(live["h20"])
         models.append(dict(meta, id=m, live_signals=int(len(L)), live=live, status=st,
                            backtest=bt.get(m), new_today=new.get(m, []),
@@ -246,7 +300,7 @@ def run():
                        "ret20": None if pd.isna(r["ret20"]) else round(float(r["ret20"]) * 100, 2)})
     write_json("scorecard.json", {
         "generated_at": now_iso(), "as_of": today, "live_since": str(led["date"].min()) if len(led) else today,
-        "horizons": H, "models": models, "confluence": confluence, "sectors": sectors, "recent": recent,
+        "horizons": H, "regimes": REGIMES, "regime_now": str(REG.iloc[-1]), "models": models, "confluence": confluence, "sectors": sectors, "recent": recent,
         "notes": "Live = signals recorded as they happened, scored against the S&P 500 (SPY) 1/5/20/60 trading days later. "
                  "Backtest = the same price rules replayed over ~2 years on today's S&P 500 + Nasdaq-100 members "
                  "(survivorship bias makes it optimistic; no trading costs). Value and CAN SLIM have no backtest because "

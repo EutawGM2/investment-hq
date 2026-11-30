@@ -19,6 +19,7 @@ def market_alerts(n, st):
     mk = (read_json("canslim.json", {}) or {}).get("market", {})
     if mk.get("state") and last.get("m_state") and mk["state"] != last["m_state"]:
         n.add(f"m:{mk['state']}", "market", f"Market direction changed: {mk['state']}",
+              ([mk["note"].capitalize() + "."] if mk.get("note") else []) +
               [f"Was: {last['m_state']}. SPY above 50-day: {mk.get('spy_above_50d')}, above 200-day: {mk.get('spy_above_200d')}, "
                f"distribution days (25): {mk.get('distribution_days_25')}.",
                "O'Neil: new stock buys only in a confirmed uptrend; core index funds are unaffected."],
@@ -132,6 +133,40 @@ def stock_alerts(n):
             n.add(f"insider:{r['ticker']}:{r['latest']}", "insider", f"{r['ticker']}: {r['buyers']} insiders bought on the open market",
                   [f"${r['value']:,} total, latest {r['latest']} ({', '.join(r['names'][:3])})."],
                   ticker=r["ticker"], priority="high" if r["value"] >= 1_000_000 else "normal", cooldown=60)
+
+    # pivot breakouts from proper bases (O'Neil's buy point)
+    for b in (read_json("bases.json", {}) or {}).get("bases", []):
+        if b.get("breakout_today"):
+            t = b["ticker"]; strong = rs.get(t, 0) >= 80
+            n.add(f"pivot:{t}:{b['pivot']}", "breakout", f"{t} broke out of a {b['weeks']}-week {b['type']} at its {b['pivot']:.2f} pivot",
+                  [f"Volume {b['volume_ratio']}x normal; buy zone up to {b['buy_zone_top']:.2f}. Base depth {b['depth_pct']}%.",
+                   "O'Neil's classic buy point; in a correction or rally attempt, breakouts fail more often."],
+                  ticker=t, priority="high" if strong else "normal", cooldown=20)
+    # emerging themes: an industry group with 3+ stocks at new highs, or a big rank jump
+    for g in (read_json("industries.json", {}) or {}).get("groups", []):
+        if g["new_highs"] >= 3:
+            n.add(f"theme:{g['name']}", "theme", f"Emerging theme: {g['new_highs']} {g['name']} stocks at 52-week highs",
+                  [f"Group rank {g['rank']} of {g['of']}; leaders {', '.join(x['ticker'] for x in g['leaders'])}."], cooldown=14)
+        elif (g.get("rank_change_4w") or 0) >= max(8, g["of"] // 4):
+            n.add(f"grouprise:{g['name']}", "theme", f"{g['name']} climbed {g['rank_change_4w']} places in 4 weeks",
+                  [f"Now rank {g['rank']} of {g['of']}; 1-month return {g['ret_1m']:+.1f}%."], cooldown=21)
+    # material SEC filings and analyst upgrades on research names
+    nitems = (read_json("news.json", {}) or {}).get("items", [])
+    upgrades = sorted([r for r in nitems if ((r.get("analysts") or {}).get("net_change") or 0) >= 2],
+                      key=lambda r: -r["analysts"]["net_change"])[:MAX_LIST]
+    up_ok = {r["ticker"] for r in upgrades}
+    for r in nitems:
+        for f in r.get("filings", []):
+            if f.get("material"):
+                what = ", ".join(f["labels"]) or f["form"]
+                n.add(f"filing:{r['ticker']}:{f['date']}:{f['form']}:{','.join(f['items'])}", "filing",
+                      f"{r['ticker']} filed a {f['form']}: {what}", [f"Filed {f['date']}. {f['url']}"],
+                      ticker=r["ticker"], priority="high" if any(x in ("1.03", "1.05", "4.02", "5.01", "2.01") for x in f["items"]) else "normal", cooldown=30)
+        a = r.get("analysts") or {}
+        if r["ticker"] in up_ok:
+            n.add(f"upgrade:{r['ticker']}:{a.get('period')}", "analysts", f"{r['ticker']}: analysts turning more bullish",
+                  [f"{a['buy']} buy / {a['hold']} hold / {a['sell']} sell ({a['period']}); net {a['net_change']:+d} vs last month."],
+                  ticker=r["ticker"], cooldown=30)
 
     # risk warnings: live ledger signals down 8% from entry (O'Neil's loss line)
     lp = ROOT / "engine" / "ledger.csv"

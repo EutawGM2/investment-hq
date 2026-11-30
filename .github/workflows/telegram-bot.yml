@@ -1,0 +1,23 @@
+name: telegram-bot
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # answer Telegram commands every ~15 minutes
+  workflow_dispatch:
+concurrency:
+  group: telegram-bot
+  cancel-in-progress: true
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Answer commands
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: cd engine && python telegram_bot.py

@@ -29,19 +29,43 @@ def series(df, t):
 
 
 def market(spy):
+    """O'Neil's M: trend, distribution days, rally attempts and follow-through days (SPY as the index proxy)."""
     c, v = spy["Close"], spy["Volume"]
     ma50, ma200 = c.rolling(50).mean(), c.rolling(200).mean()
     ret = c.pct_change()
-    dist = int(((ret <= -0.002) & (v > v.shift(1))).iloc[-25:].sum())
+    dd_flag = (ret <= -0.002) & (v > v.shift(1))
+    dist = int(dd_flag.iloc[-25:].sum())
     above50, above200 = bool(c.iloc[-1] > ma50.iloc[-1]), bool(c.iloc[-1] > ma200.iloc[-1])
+    # rally attempt / follow-through day since the lowest close of the last 60 sessions
+    look = c.iloc[-60:]
+    lp = int(np.argmin(look.values))
+    low, low_date = float(look.iloc[lp]), look.index[lp]
+    since = len(look) - 1 - lp
+    dd_low = low / float(c.iloc[-252:].max()) - 1
+    ftd = None
+    for k in range(lp + 4, len(look)):
+        i = c.index.get_loc(look.index[k])
+        if ret.iloc[i] >= 0.0125 and v.iloc[i] > v.iloc[i - 1]:
+            ftd = look.index[k]
+            break
+    dist_after_ftd = int(dd_flag.loc[ftd:].iloc[1:].sum()) if ftd is not None else None
+    note = ""
     if above50 and above200 and dist <= 4:
         state, ok = "Confirmed uptrend", True
+    elif ftd is not None and dd_low <= -0.07 and dist_after_ftd <= 4:
+        state, ok = "Confirmed uptrend", True
+        note = f"follow-through day {ftd.date()} (day {look.index.get_loc(ftd) - lp} of the rally attempt)"
     elif above200 and dist <= 6:
         state, ok = "Uptrend under pressure", True
+    elif dd_low <= -0.07 and since >= 1:
+        state, ok = f"Rally attempt (day {since})", False
+        note = f"waiting for a follow-through day (day 4+ gain of 1.25% or more on higher volume); low {low:.2f} on {low_date.date()}"
     else:
         state, ok = "Market in correction", False
-    return {"state": state, "pass": ok, "spy_above_50d": above50, "spy_above_200d": above200,
-            "distribution_days_25": dist, "spy_close": round(float(c.iloc[-1]), 2)}
+    return {"state": state, "pass": ok, "note": note, "spy_above_50d": above50, "spy_above_200d": above200,
+            "distribution_days_25": dist, "spy_close": round(float(c.iloc[-1]), 2), "rally_day": since,
+            "rally_low": round(low, 2), "rally_low_date": str(low_date.date()), "ftd_date": str(ftd.date()) if ftd is not None else None,
+            "drawdown_at_low_pct": round(dd_low * 100, 1)}
 
 
 def run():

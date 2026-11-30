@@ -94,6 +94,16 @@ def compute():
             cat[t] += 15 * min(len(ms), 2); notes[t].append("on " + " + ".join(ms) + " list" + ("s" if len(ms) > 1 else ""))
     cat = cat.clip(0, 100)
 
+    # relative strength blends the stock's RS (70%) with its industry group's rank (30%): leaders in leading groups
+    ind = read_json("industries.json", {}) or {}
+    gpct = {g["name"]: 100 * (1 - (g["rank"] - 1) / max(g["of"] - 1, 1)) for g in ind.get("groups", [])}
+    sg = ind.get("stock_group", {})
+    grp = pd.Series({t: gpct.get(sg.get(t), 50.0) for t in stocks})
+    rs = (0.7 * rs + 0.3 * grp).round()
+    for t in stocks:
+        if sg.get(t) in gpct and gpct[sg[t]] >= 80:
+            notes[t].append(f"leading group ({sg[t]})")
+
     # market conditions (O'Neil M)
     mk = (read_json("canslim.json", {}) or {}).get("market", {})
     mstate = mk.get("state", "")
@@ -146,5 +156,6 @@ def run():
     write_json("scores.json", {"generated_at": now_iso(), "weights": W, "bands": [{"min": lo, "action": n} for lo, n in BANDS],
                                "counts": counts, "market": ctx["mstate"], "top": top,
                                "all": {t: float(s) for t, s in total.items()},
+                               "factors_all": {t: [int(round(fac.loc[t, k])) for k in W] for t in total.index},
                                "note": "Research rankings, not probabilities of profit. Validate historically before relying on them."})
     print(f"scores: {len(total)} stocks; top {order.index[0]} {order.iloc[0]}; bands {counts}")

@@ -49,7 +49,9 @@ When an upcoming or just-happened event matches an engine event study (Fed decis
 correction, VIX spike, shutdown), cite the study from `docs/data/events.json`: the S&P 500 and best/worst sector
 medians at the relevant horizon, the share of cases that rose, the number of cases, and its main limitation
 (e.g. "n=10, small sample"). Say it is a historical tendency, not a forecast. Also use breadth (`breadth.json`),
-opportunity scores (`scores.json`), positioning (`institutional.json`, always with its as-of date because it is a
+opportunity scores (`scores.json`), O'Neil market detail (rally attempt / follow-through day), bases and pivots
+(`bases.json`), industry-group ranks (`industries.json`), news, SEC filings and analyst trends (`news.json` — explain
+what a filing item means for the company, and the second-order effects of big headlines), positioning (`institutional.json`, always with its as-of date because it is a
 delayed disclosure) and recent alerts (`alerts.json`) where they add evidence.
 
 ## 3. Briefing types

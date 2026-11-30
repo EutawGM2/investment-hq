@@ -208,6 +208,20 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
 .bn .s{font-size:11px;color:var(--mute)}.bn svg{display:block;width:100%;height:30px;margin-top:4px}
 .pctbar{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--dn),#2a3340 45%,#2a3340 55%,var(--up));position:relative;min-width:80px}
 .pctbar i{position:absolute;top:-3px;width:4px;height:14px;background:var(--ink);border-radius:2px}
+.st2{font-size:11px;font-weight:800;padding:2px 7px;border-radius:999px;white-space:nowrap;background:var(--line)}
+.st2.buy{background:var(--up);color:#06140d}.st2.near{background:var(--y);color:#0d1117}.st2.ext{background:#3a3f4a}.st2.fail{background:var(--dn);color:#fff}
+.gr{display:grid;grid-template-columns:28px minmax(0,1fr) 44px 58px 40px;gap:2px 8px;align-items:center;font-size:12px;padding:5px 0;border-top:1px solid var(--line)}
+.gr b{font-size:13px}.gr .lead{grid-column:2/-1;color:var(--mute);font-size:11px}
+.nw{background:var(--row);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:8px;cursor:pointer}
+.nw .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:4px}.nw .top b{font-size:17px}
+.nw ul{margin:0;padding-left:16px;font-size:13px;line-height:1.35}.nw li small{color:var(--mute)}
+.fl{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;background:#26313d;color:var(--ink)}.fl.mat{background:var(--dn);color:#fff}
+.mstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:8px}
+.mstats div{border:1px solid var(--line);border-radius:8px;padding:5px 7px;font-size:11px;color:var(--mute)}.mstats b{display:block;font-size:14px;color:var(--ink)}
+.rgt{width:100%;font-size:11px;border-collapse:collapse;margin-bottom:8px}.rgt td{padding:2px 4px;border-top:1px solid var(--line)}.rgt td:last-child,.rgt td:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}
+.rgt tr.now td{color:var(--ink);font-weight:800}.rgt tr td{color:var(--mute)}
+#night{position:fixed;inset:0;background:rgba(0,0,0,.86);z-index:30;display:none;place-items:center;color:#4b5563;font:800 64px Manrope,sans-serif;cursor:pointer}
+#night.on{display:grid}#night small{display:block;font-size:16px;font-weight:600;text-align:center;margin-top:6px}
 @media (max-width:700px),(orientation:portrait){
  body{overflow:auto}.app{height:auto;min-height:100dvh}
  .main{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.stage{min-height:70vh}.rail{grid-template-rows:none;grid-auto-rows:480px}
@@ -266,7 +280,7 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
     <div class="list" id="list"></div>
    </section>
    <section class="card">
-    <div class="head"><h2 style="--dc:var(--sky)" id="rtitle">Alerts</h2><div class="rtabs"><button id="rt-a">Alerts</button><button id="rt-c">Calendar</button></div></div>
+    <div class="head"><h2 style="--dc:var(--sky)" id="rtitle">Alerts</h2><div class="rtabs"><button id="rt-a">Alerts</button><button id="rt-c">Calendar</button><button id="snd" title="Chime for high-priority alerts">Sound</button></div></div>
     <div class="rbox"><div id="w-cal"></div><div id="alist"></div></div>
    </section>
   </aside>
@@ -286,6 +300,7 @@ pre{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding
 </div>
 
 <div class="toasts" id="toasts" aria-live="polite"></div>
+<div id="night" role="button" aria-label="Tap to wake"></div>
 <div class="modal" id="kmodal" role="dialog" aria-modal="true" aria-labelledby="kt">
  <div class="mbox">
   <h3 id="kt">Live prices</h3>
@@ -407,6 +422,10 @@ const SCREENS=[
   build:(b,o,c)=>{b.classList.add('scroll');renderEarn(b)}},
  {id:'ins',c:'#fda4af',name:'Insider buying',cap:'Open-market purchases (SEC Form 4, code P) in the last 90 days among screen candidates. Several insiders buying together is the strongest version of this signal.',
   build:(b,o,c)=>{b.classList.add('scroll');renderIns(b)}},
+ {id:'setups',c:'#34d399',name:'CAN SLIM setups',cap:'Bases with pivot points for screened names, and industry groups ranked by strength. O\u2019Neil buys leaders in leading groups as they break out of sound bases.',
+  build:(b,o,c)=>{b.classList.add('scroll');renderSetups(b)}},
+ {id:'rnews',c:'#fca5a5',name:'Research news',cap:'Headlines (last 3 days), SEC filings (last 10 days, material ones in red) and analyst rating counts for research names. Briefings explain what matters.',
+  build:(b,o,c)=>{b.classList.add('scroll');renderRNews(b)}},
  {id:'events',c:'#fdba74',name:'Event studies',cap:'History is a guide to tendencies, not a forecast. Small samples are flagged under Limitations.',
   groups:[{k:'e',choices:EVL.map(([v,l])=>({l,v}))}],
   build:(b,o,c)=>{b.classList.add('scroll');renderEvents(b,o.e)}},
@@ -442,8 +461,8 @@ const SCREENS=[
 function box(b){b.innerHTML='<div class="box"><div></div></div>';return b.querySelector('.box>div')}
 
 /* Session schedule (blueprint section 07, all Eastern) */
-const PL={overnight:['brief','glob','alt','news','econ','events'],pre:['brief','opps','glob','news','econ','earn','heat'],open:['heat','scan','trend','news'],hunt:['opps','scan','sect','heat','ins','theme','trend','news'],
- power:['heat','trend','scan','sect'],post:['brief','opps','earn','models','inst','news','heat','sect','macro'],research:['brief','opps','models','events','inst','theme','econ','ins','sect','trend','glob'],weekend:['brief','opps','models','events','inst','econ','earn','theme','sect','ins','trend','glob','alt']};
+const PL={overnight:['brief','glob','alt','rnews','econ','events'],pre:['brief','opps','setups','rnews','glob','econ','earn','heat'],open:['heat','scan','trend','news'],hunt:['opps','setups','scan','sect','heat','rnews','ins','theme','trend'],
+ power:['heat','trend','setups','scan','sect'],post:['brief','opps','setups','rnews','earn','models','inst','heat','sect','macro'],research:['brief','opps','setups','models','events','inst','rnews','theme','econ','ins','sect','trend'],weekend:['brief','opps','setups','models','events','inst','rnews','econ','earn','theme','sect','ins','trend','glob','alt']};
 const SN={overnight:'Overnight',pre:'Premarket',open:'Opening bell',hunt:'Opportunity hunting',power:'Power hour',post:'Postmarket',research:'Research',weekend:'Weekend research'};
 const SC={overnight:'#a78bfa',pre:'#38bdf8',open:'#3ecf8e',hunt:'#ffd84a',power:'#ff9f43',post:'#ff6b8a',research:'#a78bfa',weekend:'#2ec4b6'};
 const HOL=new Set(['2026-12-25','2027-01-01','2027-01-18','2027-02-15','2027-03-26','2027-05-31','2027-06-18','2027-07-05','2027-09-06','2027-11-25','2027-12-24']);
@@ -460,8 +479,8 @@ function session(t){if(!isTrade(dayAt(t,0)))return'weekend';const m=t.min;return
 const DATA=location.protocol==='file:'?'https://eutawgm2.github.io/investment-hq/data/':'data/';
 const D={};
 async function load(n){try{const r=await fetch(DATA+n+'?t='+Math.floor(Date.now()/3e5),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();D[n]=j;store.set('hq.d.'+n,j)}catch(e){const j=store.get('hq.d.'+n,null);if(j&&!D[n])D[n]=j}}
-async function loadAll(){await Promise.all(['status.json','macro.json','canslim.json','earnings.json','insiders.json','scorecard.json','briefings/index.json','scores.json','alerts.json','events.json','institutional.json','breadth.json'].map(load));onData()}
-function onData(){paintStatus();renderList();renderAlerts();paintBreadthPill();if($('bpanel'))renderBreadth($('bpanel'));const s=SCREENS.find(x=>x.id===cur);if(s&&['econ','earn','ins','models','brief','opps','events','inst'].includes(s.id)&&built[s.id])render(s)}
+async function loadAll(){await Promise.all(['status.json','macro.json','canslim.json','earnings.json','insiders.json','scorecard.json','briefings/index.json','scores.json','alerts.json','events.json','institutional.json','breadth.json','bases.json','industries.json','news.json'].map(load));onData()}
+function onData(){paintStatus();renderList();renderAlerts();checkNewAlerts();paintBreadthPill();if($('bpanel'))renderBreadth($('bpanel'));const s=SCREENS.find(x=>x.id===cur);if(s&&['econ','earn','ins','models','brief','opps','events','inst','setups','rnews'].includes(s.id)&&built[s.id])render(s)}
 const ago=iso=>{const h=(Date.now()-Date.parse(iso))/36e5;return h<1?Math.max(1,Math.round(h*60))+' min ago':h<48?Math.round(h)+' h ago':Math.round(h/24)+' days ago'};
 function paintStatus(){const el=$('dstat'),s=D['status.json'];el.className='dstat';
  if(!s){el.textContent='Data: waiting for first engine run';el.classList.add('warn');return}
@@ -502,6 +521,10 @@ function renderModels(b,h){const d=D['scorecard.json'];if(!d||!d.models){b.inner
   const lv=m.live&&m.live['h'+h],bt=m.backtest&&m.backtest['h'+h];const nw=new Set(m.new_today||[]);
   return`<div class="mc" style="--mcol:${m.color}"><h4>${esc(m.name)}<span class="st ${cls}">${esc(m.status)}</span></h4><div class="hz">${esc(m.horizon)} · ${m.live_signals} live signals since ${esc(since)}</div>
   <p class="ds">${esc(m.desc)}</p><div class="sts">${statBox('Live, '+h+'-day',lv,m.live_signals?'waiting for '+h+' trading days to pass':'no signals yet')}${m.backtest?statBox('Backtest, '+h+'-day',bt):'<div class="sb"><div class="l">Backtest</div><div class="x" style="color:var(--mute)">n/a</div><div class="s">needs past fundamentals</div></div>'}</div>
+  ${(()=>{const pf=m.backtest&&m.backtest.portfolio,po=(m.backtest&&m.backtest.payoff20)||{},reg=(m.backtest&&m.backtest.by_regime)||(m.live&&m.live.by_regime);
+   const ms=pf?`<div class="mstats"><div>Max drawdown<b>${pf.max_drawdown}%</b>S&amp;P ${pf.spy_max_drawdown}%</div><div>Sharpe ratio<b>${pf.sharpe??'—'}</b>S&amp;P ${pf.spy_sharpe??'—'}</div><div>Avg win / loss (20d)<b>${po.avg_win==null?'—':'+'+po.avg_win+'%'} / ${po.avg_loss==null?'—':po.avg_loss+'%'}</b>${po.payoff?'payoff '+po.payoff+'x':''}</div></div>`:'';
+   const rt=reg?`<table class="rgt">${(d.regimes||[]).map(r=>{const s=reg[r]||{};return`<tr class="${r===d.regime_now?'now':''}"><td>${esc(r)}${r===d.regime_now?' (now)':''}</td><td>${s.n?pct(s.excess):'—'}</td><td>${s.n?'n='+s.n:''}</td></tr>`}).join('')}</table>`:'';
+   return ms+(rt?`<div class="s" style="font-size:11px;color:var(--mute);margin-bottom:2px">${m.backtest?'Backtest':'Live'} 20-day result vs S&amp;P by market regime</div>`+rt:'')})()}
   <div class="chips">${(m.today||[]).slice(0,10).map(t=>`<span class="chip${nw.has(t.ticker)?' new':''}" data-t="${esc(t.ticker)}">${esc(t.ticker)}</span>`).join('')||'<span class="s" style="font-size:12px;color:var(--mute)">Nothing qualifies today.</span>'}</div></div>`}).join('');
  const conf=(d.confluence||[]).map(x=>`<span class="chip new" style="--mcol:var(--y)" data-t="${esc(x.ticker)}">${esc(x.ticker)}<small>${x.models.length} models</small></span>`).join('');
  const sec=(d.sectors||[]).map(s=>`<span>${esc(s.name)} <small style="color:var(--mute)">${esc(s.etf)}</small></span><b class="q-${esc(s.quadrant)}">${esc(s.quadrant)}</b>`).join('');
@@ -543,6 +566,36 @@ $('rt-a').addEventListener('click',()=>{RT='alerts';store.set('hq.rtab',RT);pain
 $('rt-c').addEventListener('click',()=>{RT='cal';store.set('hq.rtab',RT);paintRT()});
 $('alist').addEventListener('click',e=>{const r=e.target.closest('[data-t]');if(r)openSheet(r.dataset.t)});
 paintRT();
+const SCLS=s=>s==='in buy zone'?'buy':s==='near pivot'?'near':s.startsWith('extended')?'ext':s.startsWith('failed')?'fail':'';
+function renderSetups(b){const B=D['bases.json'],I=D['industries.json'];if(!B&&!I){b.innerHTML=wait('setups');return}
+ const bases=((B&&B.bases)||[]).slice(0,30).map(x=>`<div class="er" data-t="${esc(x.ticker)}" style="grid-template-columns:62px minmax(0,1fr) auto auto"><b>${esc(x.ticker)}</b><span class="x">${x.weeks}-wk ${esc(x.type)} · ${x.depth_pct}% deep · pivot ${x.pivot.toFixed(2)}</span><span class="num ${x.pct_to_pivot<=0?'g':''}">${x.pct_to_pivot>0?x.pct_to_pivot.toFixed(1)+'% to go':'past pivot'}</span><span class="st2 ${SCLS(x.status)}">${esc(x.status.split(' (')[0])}</span></div>`).join('');
+ const groups=((I&&I.groups)||[]).slice(0,18).map(g=>`<div class="gr"><span class="x">#${g.rank}</span><b>${esc(g.name)}${g.leading?' <span class="badge">leading</span>':''}</b><span class="num">RS ${g.rs_median}</span><span class="num ${g.ret_1m>=0?'g':'r'}">${g.ret_1m>0?'+':''}${g.ret_1m}%</span><span class="num ${g.rank_change_4w>0?'g':g.rank_change_4w<0?'r':''}">${g.rank_change_4w==null?'':(g.rank_change_4w>0?'▲':'▼')+Math.abs(g.rank_change_4w)}</span>
+  <span class="lead">${g.leaders.map(l=>esc(l.ticker)).join(', ')}${g.new_highs?` · ${g.new_highs} at new highs`:''}</span></div>`).join('');
+ b.innerHTML=`<div class="cols"><div><h4>Bases and pivots (O'Neil buy points)</h4>${bases||'<div class="wait">No proper bases among the screened names today.</div>'}
+ <p class="cap" style="padding:6px 0 0">Buy zone = pivot to 5% above it. Heuristic pattern detection; check the chart.</p></div>
+ <div><h4>Industry groups by strength</h4><div class="gr" style="border:0;color:var(--mute);font-size:11px"><span>Rank</span><span>Group</span><span>RS</span><span>1 month</span><span>4 wk</span></div>${groups||'<div class="wait">Group ranks arrive with the next engine run.</div>'}</div></div>`}
+const ago2=iso=>{const m=(Date.now()-Date.parse(iso))/6e4;return m<60?Math.round(m)+'m':m<2880?Math.round(m/60)+'h':Math.round(m/1440)+'d'};
+function renderRNews(b){const d=D['news.json'];if(!d){b.innerHTML=wait('news');return}
+ const rows=(d.items||[]).filter(r=>r.headlines.length||r.filings.length||r.analysts).map(r=>{const a=r.analysts;
+  return`<div class="nw" data-t="${esc(r.ticker)}"><div class="top"><b>${esc(r.ticker)}</b>${a?`<span class="x" style="font-size:12px">Analysts ${a.buy} buy · ${a.hold} hold · ${a.sell} sell${a.net_change?` <span class="${a.net_change>0?'g':'r'}">(${a.net_change>0?'+':''}${a.net_change} vs last month)</span>`:''}</span>`:''}
+  ${r.filings.map(f=>`<span class="fl${f.material?' mat':''}">${esc(f.form)}${f.labels.length?': '+esc(f.labels.join(', ')):''} · ${esc(f.date.slice(5))}</span>`).join(' ')}</div>
+  <ul>${r.headlines.map(h=>`<li>${esc(h.headline)} <small>${esc(h.source||'')} · ${esc(ago2(h.time))} ago</small></li>`).join('')}</ul></div>`}).join('');
+ b.innerHTML=rows||'<div class="wait">No news or filings for research names in the last few days.</div>'}
+/* Alert chime (WebAudio) + toasts for new high-priority alerts */
+let AC=null,SOUND=store.get('hq.sound',true);
+addEventListener('pointerdown',()=>{try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();AC.resume()}catch(e){}},{passive:true});
+function chime(){if(!SOUND)return;try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const t=AC.currentTime;[[880,0],[1320,.18]].forEach(([f,d])=>{const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f;o.type='sine';g.gain.setValueAtTime(.0001,t+d);g.gain.exponentialRampToValueAtTime(.35,t+d+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d+.6);o.connect(g).connect(AC.destination);o.start(t+d);o.stop(t+d+.65)})}catch(e){}}
+function checkNewAlerts(){const items=((D['alerts.json']||{}).items)||[];let seen=store.get('hq.seen',null);const first=seen===null;seen=new Set(seen||[]);let fresh=[];
+ for(const a of items){if(!seen.has(a.id)){seen.add(a.id);if(!first&&a.priority==='high'&&Date.now()-Date.parse(a.ts)<7200000)fresh.push(a)}}
+ store.set('hq.seen',[...seen].slice(-300));if(fresh.length){chime();fresh.slice(0,3).forEach(a=>toast(a.ticker||'Alert',a.title,(a.lines||[])[0]||'','#ff5d8f',a.ticker))}}
+/* Night dimming 10 pm - 6 am ET; tap to wake for 2 minutes */
+let wakeUntil=0;
+function nightTick(){const t=et(new Date()),night=t.h>=22||t.h<6,on=night&&Date.now()>wakeUntil;const el=$('night');if(!el)return;
+ if(on!==el.classList.contains('on')){el.classList.toggle('on',on);try{if(window.fully&&fully.setScreenBrightness)fully.setScreenBrightness(on?5:150)}catch(e){}}
+ if(on)el.innerHTML=`${esc(clk(t.min))}<small>Investment HQ · tap to wake</small>`}
+const paintSnd=()=>{$('snd').setAttribute('aria-pressed',SOUND);$('snd').textContent=SOUND?'Sound on':'Sound off'};paintSnd();$('snd').addEventListener('click',()=>{SOUND=!SOUND;store.set('hq.sound',SOUND);paintSnd();if(SOUND)chime()});
+$('night').addEventListener('click',()=>{wakeUntil=Date.now()+120000;nightTick()});setInterval(nightTick,15000);
+setInterval(()=>load('alerts.json').then(()=>{renderAlerts();checkNewAlerts()}),120000);
 $('stage').addEventListener('click',e=>{const r=e.target.closest('[data-t]');if(r)openSheet(r.dataset.t)});
 
 /* Stage + rotation */
@@ -583,7 +636,7 @@ function tick(){
  else{let i=(isTrade(today)&&t.min<570)?0:1;while(!isTrade(dayAt(t,i))&&i<12)i++;txt=`Closed · opens ${dayAt(t,i).toLocaleDateString('en-US',{timeZone:'UTC',weekday:'short'})} 9:30 am`}
  $('mkt').textContent=txt;$('mkt').dataset.s=open?'open':/^(Pre|After)/.test(txt)?'ext':'closed';
  const ns=session(t);if(ns!==sess){const first=!sess;sess=ns;$('sess').innerHTML=`<b>${esc(SN[sess])}</b>`;$('sess').style.setProperty('--sc',SC[sess]);paintChips();if(first||st.mode==='session')show(playlist()[0])}
- const auto=playing&&Date.now()>pausedUntil&&!$('sheet').classList.contains('show')&&!$('modal').classList.contains('show');
+ const auto=playing&&Date.now()>pausedUntil&&!$('night').classList.contains('on')&&!$('sheet').classList.contains('show')&&!$('modal').classList.contains('show');
  const el=Date.now()-shownAt,dur=st.ivl*1000;
  $('bar').style.width=auto?Math.min(100,el/dur*100)+'%':'0';
  if(auto&&el>=dur)step(1);
@@ -672,7 +725,7 @@ const dotsHTML=it=>it.L&&Object.keys(it.L).length?`<span class="dots">${L.map(k=
 function renderList(){
  const Lst=LIST(),eng=ENG(),mk=D['canslim.json']&&D['canslim.json'].market;
  $('upd').style.display=SRC==='screen'?'none':'';$('src-screen').setAttribute('aria-pressed',SRC==='screen');$('src-mine').setAttribute('aria-pressed',SRC!=='screen');
- $('mline').innerHTML=mk?`Market (M): <b style="color:${mk.pass?(mk.state.startsWith('Confirmed')?'var(--up)':'var(--amb)'):'var(--dn)'}">${esc(mk.state)}</b> · ${mk.distribution_days_25} distribution days`:'';
+ $('mline').innerHTML=mk?`Market (M): <b style="color:${mk.pass?(mk.state.startsWith('Confirmed')?'var(--up)':'var(--amb)'):'var(--dn)'}">${esc(mk.state)}</b> · ${mk.distribution_days_25} distribution days${mk.note?` · ${esc(mk.note)}`:''}`:'';
  const items=[...Lst.items].sort((a,b)=>rank(a.tier)-rank(b.tier)||(parseFloat(b.score)||0)-(parseFloat(a.score)||0));
  const age=Lst.asOf?Math.floor((Date.now()-Lst.asOf)/864e5):0;
  $('asof').textContent=Lst.engine?`Nightly CAN SLIM screen · ${items.length} names · ${ago(D['canslim.json'].generated_at)}`:
