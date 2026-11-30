@@ -596,6 +596,10 @@ $('cpsnip').addEventListener('click',e=>copy($('snip').textContent,e.currentTarg
 $('cplist').addEventListener('click',e=>copy(['ticker,tier,score,rs,'+L.join(',').toLowerCase()+',note',...W.items.map(it=>[it.ticker,it.tier||'',it.score||'',it.rs||'',...L.map(k=>({p:'Y',f:'N'}[it.L?.[k]]||'')),`"${(it.note||'').replace(/"/g,'')}"`].join(','))].join('\n'),e.currentTarget,'Copy current list'));
 addEventListener('keydown',e=>{if(e.key==='Escape'){if(modal.classList.contains('show'))modal.classList.remove('show');else if($('sheet').classList.contains('show'))closeSheet()}});
 
+/* Auto-update: reload when a new dashboard version is published (checked every 10 minutes) */
+if(location.protocol!=='file:'){const sig=t=>{let x=0;for(let i=0;i<t.length;i++)x=(x*31+t.charCodeAt(i))|0;return x+':'+t.length};let mine=null;
+ const chk=()=>fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{if(!t)return;const s=sig(t);if(mine===null)mine=s;else if(s!==mine&&!$('modal').classList.contains('show')&&!$('kmodal').classList.contains('show'))location.reload()}).catch(()=>{});
+ chk();setInterval(chk,6e5)}
 buildStrip();renderList();net();tick();setInterval(tick,1000);loadAll();setInterval(loadAll,6e5);connect();quotes(wanted());
 }
 </script>
