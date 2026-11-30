@@ -84,11 +84,24 @@ def run():
                                        "net_change": (bull(a) - bear(a)) - (bull(b) - bear(b))}
             except Exception as e:
                 print("recommendation", t, e)
+        since = (today - dt.timedelta(days=10)).isoformat()
         if t in ciks:
             try:
-                row["filings"] = filings(ciks[t], (today - dt.timedelta(days=10)).isoformat())
+                row["filings"] = filings(ciks[t], since)
             except Exception as e:
                 print("filings", t, e)
+        elif fh.ok:   # fallback when SEC.gov refuses (it needs a contact email: SEC_CONTACT secret)
+            try:
+                fl = fh.call("stock/filings", symbol=sym, **{"from": since, "to": today.isoformat()})
+                for f in fl[:6]:
+                    form = f.get("form", "")
+                    if form in ("8-K", "8-K/A", "SC 13D", "SC 13D/A", "SC 13G", "SC 13G/A", "10-Q", "10-K", "S-3", "424B5"):
+                        row["filings"].append({"form": form, "date": (f.get("filedDate") or "")[:10], "items": [],
+                                               "labels": ["details on SEC.gov"] if form.startswith("8-K") else [],
+                                               "material": form.startswith("SC 13D") or form in ("S-3", "424B5"),
+                                               "url": f.get("reportUrl") or f.get("filingUrl")})
+            except Exception as e:
+                print("finnhub filings", t, e)
         out.append(row)
     write_json("news.json", {"generated_at": now_iso(), "items": out,
                              "note": "Headlines from Finnhub (last 3 days), filings from SEC EDGAR (last 10 days), analyst counts from Finnhub (monthly)."})

@@ -32,6 +32,7 @@ jobs:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
           MODE: ${{ github.event.inputs.mode || (github.event.schedule == '15 11 * * 1-5' && 'morning' || 'evening') }}
         run: python engine/run_all.py "$MODE"
       - name: Publish data
