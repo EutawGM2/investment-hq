@@ -1,0 +1,121 @@
+{
+ "type": "outlook",
+ "title": "Week ahead \u00b7 Sun Nov 29",
+ "date": "2026-11-29",
+ "headline": "A sharp rebound week runs into Friday's jobs report and a Fed meeting where a rate hike is close to fully priced; the engine still reads the market as in correction.",
+ "bullets": [
+  "Last week: the S&P 500 gained about 5.6% and the Nasdaq about 6.7%, the S&P's best week since April 2025, recovering part of the prior week's slide.",
+  "Engine's market direction (O'Neil's M): still 'Market in correction'. SPY closed below its 50- and 200-day averages with 9 distribution days in the last 25 sessions. A rebound like last week is a rally attempt; O'Neil waits for a follow-through day before new stock buys.",
+  "The Fed meets Dec 8-9 and prediction markets price roughly a 91-92% chance of a rate hike. Officials are in their quiet period, so this week's data does the talking.",
+  "Engine regime: Reflation (jobs steady, inflation rising over 3 months). CPI is 4.1% y/y and core PCE 3.3%, both above the Fed's 2% target.",
+  "Sector map: health care, staples and financials are leading the S&P on relative strength; technology and energy are lagging."
+ ],
+ "sections": [
+  {
+   "title": "Calendar",
+   "bullets": [
+    "Tue Dec 1: ISM manufacturing and October job openings (JOLTS). After the close: Marvell, NetApp and Okta (Okta is on the research list).",
+    "Wed Dec 2: ADP private payrolls (forecast near 78,000 vs 86,000 in October). Salesforce, Snowflake, Zscaler and Macy's report.",
+    "Fri Dec 4: November jobs report, the last before the Fed. October added 165,000 jobs with unemployment at 4.1% (FRED); a second strong month would firm up hike expectations.",
+    "All week: Nvidia CEO Jensen Huang testifies before Congress during Nvidia's GTC event in Washington, a test for the AI and chip trade."
+   ]
+  },
+  {
+   "title": "Sectors & themes",
+   "bullets": [
+    "Leadership has rotated toward defensive and rate-friendly groups (health care, staples, financials) while technology lags; that fits a hawkish Fed backdrop.",
+    "The sector-rotation model's current picks are XLV, XLP and XLF. Its 2-year backtest has not beaten the S&P 500 (-0.3% at 20 days), so treat the map as context, not a signal."
+   ]
+  },
+  {
+   "title": "Insider buying",
+   "bullets": [
+    "Accenture (ACN): two insiders bought about $3.2 million of stock on the open market, latest Oct 26: the only sizeable cluster buy among screen names.",
+    "Simon Property (SPG): 11 insiders bought, but only about $0.46 million in total, which reads as routine director purchases rather than a strong signal."
+   ]
+  },
+  {
+   "title": "Model watch",
+   "bullets": [
+    "The signal ledger began Friday with 34 signals: 23 CAN SLIM, 10 Value, 1 Momentum (NUE). First 1-day scores post Tuesday.",
+    "Only Momentum shows a backtest edge (+2.2% vs the S&P at 20 days), and it depends on a minority of big winners; fewer than half its picks beat the S&P at 60 days."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "NUE",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "The only stock on two model lists besides Target: strong 12-month relative strength and passing CAN SLIM earnings tests.",
+   "case_for": "Q3 EPS of $5.80 was its strongest quarter in over three years on record shipments and firmer steel prices; management cites broad demand, with data centers about 15% of the backlog.",
+   "case_against": "Steel is cyclical and the stock already fell 8.3% in one session on Nov 5 alongside its peers; it sits about 8% under its Nov 2 high, and breakouts tend to fail more often while the market is in correction.",
+   "catalyst": "Next quarterly guidance update; steel price trends",
+   "risk": "Steel prices and industrial demand rolling over"
+  },
+  {
+   "ticker": "TGT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On two model lists: top-decile momentum plus a big jump in quarterly earnings.",
+   "case_for": "Q3 comparable sales rose 5.6% on 5% more customer traffic, digital comps grew nearly 10%, and the company raised full-year guidance; November sales were tracking its plan.",
+   "case_against": "$0.50 of the $2.65 EPS came from one-time tariff refunds (ex-refunds EPS grew 21%); the stock is up more than 60% this year, it fails CAN SLIM's 3-year growth test, and holiday spending could soften if the Fed hikes.",
+   "catalyst": "Holiday sales updates",
+   "risk": "Consumer slowdown; earnings quality after refunds fade"
+  },
+  {
+   "ticker": "OKTA",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "B-tier CAN SLIM name with very high relative strength, reporting Tuesday after the close.",
+   "case_for": "The company guided Q3 revenue to $813-817 million (about 10% growth) with a 21-23% free-cash-flow margin, and identity security for AI agents is a growing product line.",
+   "case_against": "Roughly 10% growth is modest for a software company priced as a leader, and a year ago the shares fell about 5% after a beat because guidance disappointed; earnings make Tuesday night a coin flip.",
+   "catalyst": "Q3 FY2027 results, Tue Dec 1 after the close",
+   "risk": "Guidance; a gap down would break the chart"
+  }
+ ],
+ "sources": [
+  {
+   "title": "QUE.com: The week ahead for investors (Nov 29, 2026)",
+   "url": "https://que.com/the-week-ahead-for-investors-a-thanksgiving-rebound-meets-the-jobs-report-the-fed-and-jensen-huang/"
+  },
+  {
+   "title": "Market Sunrise: Jobs report and Nvidia's week in Washington",
+   "url": "https://marketsunrise.com/editions/2026-11-29/"
+  },
+  {
+   "title": "The Company Chronicle: Week ahead for futures traders",
+   "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-november-29-2026"
+  },
+  {
+   "title": "JBizNews: Jobs report and Fed meeting test Wall Street's rally",
+   "url": "https://jbiznews.com/week-ahead-jobs-report-and-fed-meeting-test-wall-streets-rally/"
+  },
+  {
+   "title": "CNBC: 4 big things we're watching in the week ahead",
+   "url": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+  },
+  {
+   "title": "Trefis: What just hit Nucor stock?",
+   "url": "https://www.trefis.com/stock/nue/articles/623361/what-just-hit-nucor-stock/2026-11-06"
+  },
+  {
+   "title": "Target Q3 2026 earnings release",
+   "url": "https://corporate.target.com/press/release/2026/11/target-corporation-reports-third-quarter-earnings"
+  },
+  {
+   "title": "Okta 8-K outlook (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001660134/000166013426000068/okta-7312026_ex991.htm"
+  },
+  {
+   "title": "Seeking Alpha: Okta dips despite solid Q3 (Dec 2025)",
+   "url": "https://seekingalpha.com/news/4528018-okta-dips-despite-solid-q3-analysts-mull-investor-concern-over-fiscal-2027-outlook-not-being-provided"
+  }
+ ],
+ "generated_at": "2026-11-30T03:41:22+00:00"
+}
