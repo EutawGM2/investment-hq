@@ -90,6 +90,8 @@ class Notifier:
                     self.state["cap_n"] += 1
                     continue
             self.state["queue"].append(a)
+        if digest is not None and quiet:
+            digest = None   # quiet hours: hold everything for the morning run's overnight digest
         if digest is not None and (self.state["queue"] or (digest.get("header") and self.state.get("digest_day") != day)):
             self.state["digest_day"] = day
             q = self.state["queue"]
