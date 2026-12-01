@@ -1,0 +1,74 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Tue Dec 1",
+ "date": "2026-12-01",
+ "headline": "Chips led a third straight gain, with the Nasdaq up 1.31%, but oil jumped over 4% and the 10-year yield pushed back above 5%, and Okta, a two-model name, fell after hours on a soft profit outlook.",
+ "bullets": [
+  "The S&P 500 rose 0.81% to 7,404.20, the Nasdaq 1.31% to 24,800.05, the Dow 0.22% and the Russell 2000 about 0.55%. Drivers: an AI and semiconductor rebound (Nvidia up about 2.7%), solid data (ISM manufacturing still expanding; October job openings about 7.7 million, above forecasts), and Jensen Huang's closed-door testimony in Washington.",
+  "Headwinds: oil rose more than 4% (Brent about $91, WTI about $86) on fears of renewed US-Iran fighting, and the 10-year Treasury yield rose about 13 basis points to roughly 5.05%, its first close above 5% in nearly two weeks, as bets firm on a Fed rate hike Dec 9.",
+  "Follow-through check (day 6 of the rally attempt): the Nasdaq's 1.31% cleared O'Neil's 1.25% bar, but the S&P's 0.81% did not, and sources didn't report volume. The engine scores this on SPY, so on its rule this was not a follow-through day; its call comes with the next run.",
+  "Sectors: communication services led and materials lagged, per Motley Fool. Movers: Bloom Energy +18% on a reported SpaceX data-center tie, Dell +7.5%, Robinhood +6.5% on weekend-trading plans; Cardinal Health (CAH, a CAN SLIM A name) fell about 5.5% with no cause reported.",
+  "Engine data was late: tonight's evening run had not posted by about 6:50 PM ET, so the lists and ledger below are from Monday's close (posted this morning)."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "No new signals were scored tonight. The latest engine adds (Monday's close): Momentum added COP, EOG, TRGP, CRL, MRNA, OKTA and PANW; CAN SLIM added CBOE, EL, ROP and TRGP; Sector rotation added XLY (consumer discretionary). Six names sit on two lists: COP, CRL, NUE, OKTA, TGT and TRGP.",
+    "Energy names had the tailwind today: oil's 4%+ jump favors COP, EOG and TRGP (Momentum), and Targa (TRGP) is also on CAN SLIM. The flip side: the engine's sector map still rates energy as lagging, and oil moves driven by war headlines can reverse fast.",
+    "Materials were the weakest sector, a soft day for Nucor (NUE, Momentum and CAN SLIM). Cardinal Health's drop leaves a CAN SLIM A name more than 5% below its recent high; O'Neil's rule of thumb is to watch for a break below the 50-day line, not a single down day.",
+    "The engine's alerts this morning flagged Disney (DIS, CAN SLIM A) breaking out to a 52-week high on 2.5x volume and CME clearing a 38-week cup at its 316.03 pivot. Breakouts during a rally attempt, before any follow-through day, fail more often by O'Neil's reading."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "Since the Nov 27 open of the live ledger (through Monday's close): OKTA +4.2% (+3.6% vs SPY) was the best; UHS (Value) -3.4% (-4.0% vs SPY) and REGN (CAN SLIM) -2.3% (-2.9% vs SPY) the worst. NUE +0.8%, LLY +0.1%, TGT -0.6%.",
+    "Okta's lead will likely reverse on the next run: it fell 4.6% in today's session before its report and slid further after hours (see below). The Momentum entry was at 216.20, CAN SLIM's at 207.46.",
+    "No horizons resolved; every model is still 'collecting data'. The first 5-day results land next week, and 20-day results, the ones that matter, in late December."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "Okta (OKTA, Momentum and CAN SLIM): fiscal Q3 revenue $834M (+12%), adjusted EPS $1.04 (+27%), above estimates; remaining performance obligations (contracted future revenue) +17% to $5.02B vs about $4.87B expected; full-year guidance raised. But Q4 EPS guidance of $0.97-$0.99 came in below the roughly $1.03 expected and the revenue guide implies growth slowing to 10-11%. Shares fell about 8-10% after hours.",
+    "Bear case on Okta made real: a stock that ran up into the report (about +7% Monday) had little room for a soft outlook. A gap down that big usually takes a CAN SLIM name out of its buy zone and can knock it off the Momentum list on the next run.",
+    "Marvell (not an engine name, but a bellwether for the chip rally): revenue $3.16B (+52%), EPS $1.11 vs $1.10 expected, Q4 revenue guide around $3.90B vs $3.73B expected. Shares still slipped roughly 2-4% after hours after a 6% run-up today; high expectations are a second-order risk for the whole AI trade."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "Wednesday: ADP private payrolls; Salesforce (CRM) and Cooper Cos. report after the close. Thursday: Jensen Huang's public hearing on export controls, jobless claims, and Ulta (ULTA, opportunity score 62.4) after the close. Friday: the November jobs report.",
+    "The Fed decides Dec 9 with a quarter-point hike priced. History says (engine event study, n=52 hikes): the S&P 500's median move was +0.13% the next day (54% up) and +0.52% over 30 days (58% up), with energy and utilities the best sectors. A historical tendency, not a forecast; this would be a hike with inflation near 4%, which few past cases match."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Motley Fool: Stock Market Today, Dec. 1: Stocks roar back after a brutal November",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+  },
+  {
+   "title": "Yahoo Finance live: Dow, S&P 500 and Nasdaq rise as AI trade rebounds",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+  },
+  {
+   "title": "Bloomberg via Yahoo: US 10-year yield rises past 5% as risk assets recover, oil gains",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-10-yield-rises-past-145401381.html"
+  },
+  {
+   "title": "Alain Guillot: Stock market recap, U.S. and Canada, Dec 1, 2026",
+   "url": "https://www.alainguillot.com/stock-market-recap-u-s-and-canada-december-1-2026/"
+  },
+  {
+   "title": "StockAnalysis: Okta Q3 revenue grows 12%, light Q4 forecast sends shares down",
+   "url": "https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance/"
+  },
+  {
+   "title": "Yahoo Finance: Marvell stock tumbles as Q3 results narrowly top estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html"
+  }
+ ],
+ "generated_at": "2026-12-01T23:33:46+00:00"
+}
