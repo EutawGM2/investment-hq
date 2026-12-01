@@ -123,47 +123,40 @@
   },
   "premarket": {
    "type": "premarket",
-   "title": "Premarket \u00b7 Mon Nov 30",
-   "date": "2026-11-30",
-   "headline": "Futures are modestly higher and the engine has upgraded the market from 'correction' to a day-4 rally attempt, so today is the first day a follow-through day can confirm the rebound.",
+   "title": "Premarket \u00b7 Tue Dec 1",
+   "date": "2026-12-01",
+   "headline": "Futures point higher as AI and chip stocks steady, and day 6 of the rally attempt gives the S&P 500 another chance at the follow-through day O'Neil waits for, with ISM, JOLTS and Okta's results as the tests.",
    "bullets": [
-    "Futures: S&P 500 futures opened Sunday night up about 0.6% and Nasdaq 100 up about 0.9%; by early Monday the gains had narrowed to roughly +0.2% and +0.3%. The 10-year Treasury yield ended Friday near 4.94%, up from 4.85% on Wednesday.",
-    "Calendar: no major US data today (Cyber Monday). ISM manufacturing and job openings Tuesday, ADP Wednesday, November jobs Friday (forecasts around 85,000-90,000 vs 165,000 in October). The Fed decides Dec 9 with a hike about 92% priced on prediction markets; Jensen Huang's Senate hearing on Nvidia also falls this week.",
-    "M read: last night's engine run moved market direction from 'correction' to 'rally attempt, day 4' (low 689.81 on Nov 20). A day-4-or-later index gain of 1.25%+ on higher volume would be a follow-through day, O'Neil's green light. SPY is still below its 50- and 200-day averages with 9 distribution days (heavy-volume down days) in 25 sessions.",
-    "Breadth improved sharply: 81% of S&P stocks rose Friday, 64.7% are above their 50-day average (50% five days earlier), and new highs beat new lows 29 to 0. The engine flagged an insurance theme (7 insurers at 52-week highs) and a VeriSign (VRSN) breakout on 1.5x volume.",
-    "Overnight signals: 22 new CAN SLIM names, 10 new Value names and one new Momentum signal (NUE). Only NUE and TGT sit on two model lists. No stock reaches an opportunity score of 85; the top is LLY at 66, held down by the weak market factor."
+    "Futures: S&P 500 futures were up roughly 0.3% to 0.7% early (reports differ by the hour), with Nasdaq futures leading as AI and chip stocks steadied after tech's rough November. Oil rose about 2.7% to near $85 on attacks on Strait of Hormuz shipping; the 10-year yield was flat near 4.92%.",
+    "Today's data (10 AM ET): ISM manufacturing for November (forecast 54.9 vs 55.5) with its prices-paid gauge (75.2 last time), plus October job openings (JOLTS, forecast about 7.33M vs 7.52M). A hot prices-paid reading would fit the engine's Reflation regime and the Fed's Dec 8-9 meeting worries.",
+    "Market direction (M): engine reads a rally attempt, day 5 at Monday's close. SPY sits above its 200-day but below its 50-day with 9 distribution days. A day-4-or-later gain of 1.25%+ on higher volume would be the follow-through day; until then O'Neil's lean is to hold off on new stock buys.",
+    "Breadth is repairing fast: 63% of S&P 500 stocks are above their 50-day average, up from 43% five days ago, with 5 new highs and no new lows.",
+    "Overnight engine flags: CME broke out of a 38-week cup at its 316.03 buy point; Disney hit a 52-week high on 2.5x normal volume; seven energy and growth names joined the Momentum list (COP, EOG, TRGP, CRL, OKTA, PANW, MRNA)."
    ],
    "sections": [
     {
      "title": "Today's catalysts",
      "bullets": [
-      "No engine research names report today. Next up: Okta (research list) Tuesday after the close with Marvell and NetApp; Salesforce Wednesday after the close.",
-      "Cyber Monday is the read-through for Target (TGT, on two model lists): retailers' online promotions start today.",
-      "Franklin Templeton (BEN, CAN SLIM list) adds the HYPE token to its crypto index ETF from Dec 1: a small product change, but it ties BEN's momentum partly to crypto sentiment.",
-      "History says: the S&P 500 entered a correction on Nov 20. In the engine's 17 past corrections, the median S&P move was -1.9% over the next 10 trading days (38% rose) and -1.4% over 30 days (38% rose); utilities and staples did best. A historical tendency on a small sample (n=17), not a forecast.",
-      "For next week's Fed decision: across 52 past rate hikes, the S&P's median 30-day move was +0.5% with 58% of cases up; energy and utilities led. Also a tendency, not a forecast."
-     ]
-    },
-    {
-     "title": "Model track records so far",
-     "bullets": [
-      "The live ledger started Nov 27, so no model has scored signals yet; every model is 'collecting data'.",
-      "Backtests at 20 days: Momentum +2.2% vs the S&P (52% hit rate, median edge +0.9%); Sector rotation -0.3%; Mean reversion -0.7%. CAN SLIM and Value have no backtest yet."
+      "10 AM ET: ISM manufacturing (Nov) and JOLTS job openings (Oct). Watch ISM prices paid: CPI is 4.1% y/y and core PCE 3.3% per the engine's FRED data, so another firm inflation gauge raises the stakes for next week's Fed decision.",
+      "After the close: Okta (research list, on Momentum and CAN SLIM) reports. Company guidance for the quarter was revenue of $813-817M and adjusted EPS of $0.92-0.94; the engine's consensus feed has EPS near $0.95. Marvell, NetApp and MongoDB also report tonight; Copart reported this morning.",
+      "Energy: oil's jump on Hormuz shipping attacks lands while speculators are crowded short WTI crude (2nd percentile of 3 years, CFTC data as of Nov 24). Short covering could amplify a move, which is the backdrop for COP, EOG and TRGP entering the Momentum list even though the sector map still has energy lagging.",
+      "History says (engine event study): oil price shocks (n=47) saw a median S&P 500 move of about +0.4% at 10 days and +1.5% at 30 days, up in 66% of cases at 30 days, with technology the best sector after. Historical tendency, not a forecast; oil shocks differ a lot in cause.",
+      "Fed: the Dec 8-9 meeting is next week; officials are in their quiet period, so today's data and Friday's jobs report carry the signal."
      ]
     }
    ],
    "candidates": [
     {
-     "ticker": "NUE",
+     "ticker": "OKTA",
      "models": [
       "Momentum",
       "CAN SLIM"
      ],
-     "why": "Last night's only new Momentum signal and one of two names on two model lists.",
-     "case_for": "Quarterly EPS up about 121% year over year per the engine, relative strength 89, and analysts lean positive (18 buy, 4 hold, 1 sell, with the recent trend slightly positive); coverage highlights tariff protection for US steelmakers.",
-     "case_against": "Fails CAN SLIM's annual-growth test (3-year EPS -36%) and the supply test; earnings depend on steel prices and tariff policy, both of which can turn quickly. Momentum's backtest edge comes from a minority of big winners (hit rate only 52%).",
-     "catalyst": "Steel pricing and tariff headlines; no earnings date this month",
-     "risk": "Cyclical: a softer industrial economy or tariff change hits margins fast"
+     "why": "On two model lists, CAN SLIM tier B with relative strength 99, and reports tonight.",
+     "case_for": "Last quarter (Q2 FY27) revenue grew 11% to $805M, remaining contract backlog (RPO) grew 17% and adjusted EPS rose to $1.05 from $0.91. Identity security got a sector-wide bid after recent outages, and the CAN SLIM ledger entry is up about 4% vs the S&P since Nov 27.",
+     "case_against": "The stock jumped roughly 21% in two days (Nov 18-19) with no company news, pushing it to about 11x sales. Guidance implies growth slowing to about 10%, so an in-line quarter could hand back the re-rating; Microsoft Entra and Palo Alto compete hard.",
+     "catalyst": "Q3 FY27 results after the close today (Dec 1).",
+     "risk": "Earnings gap risk tonight, in a market still in a rally attempt; 4.5% of float sold short."
     },
     {
      "ticker": "TGT",
@@ -171,99 +164,153 @@
       "Momentum",
       "CAN SLIM"
      ],
-     "why": "On two model lists and inside O'Neil's buy zone of a 14-week flat base.",
-     "case_for": "Relative strength 97 (top 3% of the S&P); price about 2% above its 168.87 pivot, within the 5% buy zone; quarterly EPS up about 75% per the engine; short interest dipped to 3.7% of float.",
-     "case_against": "Wall Street is unconvinced: 24 of 43 analysts rate it hold and 3 sell. It fails the CAN SLIM annual-growth test, and the market is still only in a rally attempt, when breakouts fail more often.",
-     "catalyst": "Cyber Monday and holiday sales updates (today onward)",
-     "risk": "Weak holiday traffic or heavy discounting"
+     "why": "On two lists, relative strength 97, and in the buy zone of a 14-week flat base (pivot 168.87).",
+     "case_for": "Q3 sales rose 7.1% to $27.1B with comparable sales up 5.6% and digital up 9.8%; EPS of $2.65 beat the roughly $2.07 consensus and full-year guidance was raised.",
+     "case_against": "About $0.50 of the quarter's EPS and roughly $2.14 of full-year guidance come from one-time tariff refunds, which flatter growth. Analysts lean cautious (24 holds vs 16 buys), and the CAN SLIM screen fails its 3-year growth test.",
+     "catalyst": "Holiday-season sales trends; no dated catalyst this week.",
+     "risk": "Retail theft and a pressured consumer if tariffs or rates bite into holiday spending."
     },
     {
-     "ticker": "CAH",
+     "ticker": "CRL",
+     "models": [
+      "Momentum",
+      "CAN SLIM"
+     ],
+     "why": "New Momentum entry, relative strength 98, in the buy zone of a 5-week flat base (pivot 345.72); its group ranks #2.",
+     "case_for": "Q3 adjusted EPS rose 27% to $3.09, operating margin widened to 20.6% from 13.3%, Discovery and Safety bookings ran ahead of revenue, and 2026 EPS guidance was raised to $11.35-11.55.",
+     "case_against": "Reported revenue fell 2.2% after divestitures and organic growth was only 4.7%; price gains don't arrive until late next year. The stock fell about 7% on the report, and 7% of float is sold short, the highest on the list.",
+     "catalyst": "None dated; drug-industry R&D spending trends.",
+     "risk": "Biotech funding swings feed straight into lab-services demand."
+    },
+    {
+     "ticker": "COP",
+     "models": [
+      "Momentum",
+      "CAN SLIM"
+     ],
+     "why": "New Momentum entry on two lists; opportunity score 62.5 with strong risk/reward factor.",
+     "case_for": "Q3 adjusted EPS doubled to $3.27 on a 32% higher realized price, the dividend was raised 11%, and it returned $3.4B to shareholders. Today's oil jump and a crowded short in crude futures are a tailwind.",
+     "case_against": "Production fell 4% y/y on Qatar disruption and costs rose about 12%. Earnings ride the oil price, which can reverse quickly if Middle East tensions ease, and the sector map still has energy lagging.",
+     "catalyst": "Oil price and Middle East headlines; no dated company event.",
+     "risk": "Commodity price reversal."
+    },
+    {
+     "ticker": "TRGP",
+     "models": [
+      "Momentum",
+      "CAN SLIM"
+     ],
+     "why": "Added to both Momentum and CAN SLIM on Nov 30.",
+     "case_for": "Q3 revenue up 35% and adjusted EBITDA up 18% on record Permian volumes; 2026 EBITDA guidance raised for the fourth time to at least $6.0B, plus a planned 20% dividend increase for 2027 and three new processing plants.",
+     "case_against": "Adjusted free cash flow fell to $34M from $173M as capex rose to about $5B, pushing the cash-flow turn toward 2028 with leverage at 3.4x; part of the quarter came from hedge gains and fading marketing profits.",
+     "catalyst": "Permian volume updates; no dated event.",
+     "risk": "Heavy spending and debt if gas volumes or prices soften."
+    },
+    {
+     "ticker": "NUE",
+     "models": [
+      "Momentum",
+      "CAN SLIM"
+     ],
+     "why": "On two lists; CAN SLIM ledger entry slightly ahead of the S&P since Nov 27.",
+     "case_for": "Q3 sales rose 32% and EPS more than doubled to $5.80; Q4 was guided in line or modestly above, and it has been raising steel prices week after week on tight supply.",
+     "case_against": "Profits lean heavily on tariff protection; reports of easing tariffs on Canadian steel and new industry capacity could pressure prices.",
+     "catalyst": "Weekly steel price announcements; trade policy headlines.",
+     "risk": "Steel is cyclical; a slowdown in manufacturing (watch today's ISM) hits demand."
+    },
+    {
+     "ticker": "CBOE",
      "models": [
       "CAN SLIM"
      ],
-     "why": "Tier A CAN SLIM (score 80), 0.3% from its high, relative strength 94.",
-     "case_for": "Q1 FY2027 (reported Nov 5): revenue up 5% to $67.5B, adjusted EPS up 28% to $3.26, and full-year adjusted EPS guidance raised to $12.80-$13.00 from $12.40-$12.60; pharma and specialty profit growth guidance also raised.",
-     "case_against": "Part of the beat came from a lower tax rate and fewer shares, not operations; the medical products segment's profit fell 28%. Top institutional holders trimmed more than they added (5 vs 2), and the release flags DOJ investigations and drug-pricing risk.",
-     "catalyst": "No earnings until early 2027; drug-pricing policy news",
-     "risk": "Thin distribution margins leave little room for a pricing or legal setback"
+     "why": "New CAN SLIM entry and the screen's top name: tier A, score 90, all letters passing except M.",
+     "case_for": "Q3 revenue rose 18% and adjusted EPS 36% to $3.63 on record same-day options volume; 2026 growth guidance raised to 'high teens'. Market volatility (VIX near 21-24) feeds trading volume.",
+     "case_against": "Options market share slipped and futures revenue fell 5%. Volume is cyclical: a calm market would slow the growth, and 8 of the top holders trimmed vs 1 adding in the latest 13F filings (delayed data).",
+     "catalyst": "November trading volume reports early this month.",
+     "risk": "A drop in volatility; regulatory fights over new derivative products."
+    },
+    {
+     "ticker": "CME",
+     "models": [
+      "Bases (engine)"
+     ],
+     "why": "Broke out of a 38-week cup at its 316.03 buy point in the latest session.",
+     "case_for": "Q3 revenue rose 13% to a record $1.74B, EPS 13%, and October volume hit a record 30M contracts a day with Treasury contracts up 48%; rate uncertainty before a possible Fed hike keeps hedging busy.",
+     "case_against": "Not on any model list, so this is a technical flag only. Revenue per contract is falling, and breakouts in a market without a follow-through day fail more often.",
+     "catalyst": "November volume report expected around Dec 2.",
+     "risk": "A breakout that falls back below 316 would undo the setup."
     },
     {
      "ticker": "DIS",
      "models": [
       "CAN SLIM"
      ],
-     "why": "Tier A CAN SLIM (score 80), at a new high, relative strength 85.",
-     "case_for": "Fiscal Q4 (reported Nov 17): revenue up 16% to $25.9B and adjusted EPS up 59% to $1.77; streaming revenue grew 19% with operating income up sharply, and management guided to double-digit adjusted EPS growth in fiscal 2027.",
-     "case_against": "An extra (53rd) week flattered fiscal 2026 growth; Hong Kong and Shanghai park attendance weakened and management expects that to continue, with parks and sports profit roughly flat in the second half of fiscal 2027 as spending rises. Its holiday film slate started weakly.",
-     "catalyst": "Holiday box office; Q1 FY2027 report in early February",
-     "risk": "Consumer slowdown hitting parks, the largest profit engine"
-    },
-    {
-     "ticker": "LLY",
-     "models": [
-      "CAN SLIM"
-     ],
-     "why": "Highest opportunity score in the engine (66) on a perfect technical score; 3.5% off its high.",
-     "case_for": "Q3 (reported Oct 29): revenue up 39% to $24.4B as Mounjaro sales rose 65% to $10.7B and Zepbound 49% to $5.4B; full-year revenue guidance raised to $91-$92B from $85-$87B.",
-     "case_against": "Fails CAN SLIM's 'C' test: adjusted EPS rose only 7% because of a $4.57/share acquired-research charge, and full-year EPS guidance was trimmed. Realized prices fell 15% worldwide, so growth is coming from volume while prices erode, and about $900M of Q3 revenue was one-time.",
-     "catalyst": "Drug-pricing policy; Q4 report in early February",
-     "risk": "Faster price cuts or new obesity-drug competition"
-    },
-    {
-     "ticker": "GWW",
-     "models": [
-      "CAN SLIM"
-     ],
-     "why": "In the buy zone of a 19-week flat base, opportunity score 63, in the #5 industry group.",
-     "case_for": "Q3 (reported Nov 4): sales up 11.3% to $5.18B and adjusted EPS up 22.8% to $12.54; full-year adjusted EPS guidance raised to $47.00-$48.00. Price is about 2.4% above the 1,398 pivot.",
-     "case_against": "Analysts are lukewarm (7 buy, 14 hold, 3 sell); gross margin in its main North American business slipped on freight and mix, and tariffs are a listed risk. As an industrial distributor it is exposed if the ISM data (Tuesday) show factories cooling.",
-     "catalyst": "ISM manufacturing, Tue Dec 1",
-     "risk": "Industrial slowdown; margin pressure"
-    },
-    {
-     "ticker": "REGN",
-     "models": [
-      "CAN SLIM"
-     ],
-     "why": "Relative strength 95 and at a new high, in the #1 industry group (biotech).",
-     "case_for": "Q3 (reported Oct 30): revenue up 36% to $5.1B and adjusted EPS up 70% to $20.07; Dupixent sales rose 35% and EYLEA HD 62% in the US.",
-     "case_against": "The engine flags it as extended, about 17% above its 50-day average, which O'Neil treats as too late to chase. Older EYLEA US sales fell 41%, revenue is lumpy from Sanofi collaboration payments, the company cites DOJ civil proceedings, short interest rose 14% in a month, and 7 top holders trimmed vs 1 adding.",
-     "catalyst": "Collaboration revenue in Q4; pipeline readouts",
-     "risk": "Pullback toward the 50-day; drug-pricing pressure"
+     "why": "CAN SLIM tier A; hit a 52-week high on 2.5x normal volume.",
+     "case_for": "Fiscal Q4 revenue rose 16% and adjusted EPS 59% to $1.77, with segment profit up 43%; it guides to double-digit EPS growth in FY27 and about $9B of buybacks.",
+     "case_against": "A 53rd week flattered the comparisons, sports-rights and content spending stay heavy (about $26B), and Asian park attendance is expected to stay weak. The stock slipped after the report before this breakout.",
+     "catalyst": "No dated event; streaming and parks updates.",
+     "risk": "Consumer slowdown hitting parks, which drive most of the profit."
     }
    ],
    "sources": [
     {
-     "title": "The Company Chronicle: The Nightcap, Nov 29, 2026",
-     "url": "https://thecompanychronicle.com/story/the-nightcap-november-29-2026"
+     "title": "Yahoo Finance: Stock market today, Tue Dec 1",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
     },
     {
-     "title": "IC Markets: Stock futures rise as tech rebounds (Nov 30, 2026)",
-     "url": "https://www.ic.com/blog/stock-futures-rise-as-tech-stocks-rebound-30-november-2026-ic/"
+     "title": "Seeking Alpha: Stock futures rise to open December",
+     "url": "https://seekingalpha.com/news/4677752-sp500-nasdaq-dow-jones-outlook-stock-market"
     },
     {
-     "title": "Cardinal Health Q1 FY2027 results (SEC 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000721371/000072137126000042/a27q1_x093026xex991xnewsre.htm"
+     "title": "Okta Q2 FY27 results (SEC exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001660134/000166013426000068/okta-7312026_ex991.htm"
     },
     {
-     "title": "Disney Q4 FY2026 results (SEC 8-K)",
+     "title": "Trefis: Why Okta stock is going up",
+     "url": "https://www.trefis.com/stock/okta/articles/626897/why-is-okta-stock-going-up/2026-11-19"
+    },
+    {
+     "title": "Target Q3 2026 results",
+     "url": "https://corporate.target.com/press/release/2026/11/target-corporation-reports-third-quarter-earnings"
+    },
+    {
+     "title": "Charles River Q3 2026 results",
+     "url": "https://investingnews.com/charles-river-laboratories-announces-third-quarter-2026-results/"
+    },
+    {
+     "title": "StockStory: CRL Q3 deep dive",
+     "url": "https://stockstory.org/us/stocks/nyse/crl/news/earnings-call/crl-q3-2026-deep-dive-market-reacts-to-softer-year-on-year-sales-despite-margin-gains"
+    },
+    {
+     "title": "ConocoPhillips Q3 2026 results (SEC exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001163165/000116316526000043/cop-20261105x8kexx991.htm"
+    },
+    {
+     "title": "Targa Q3 2026 analysis (Finviz)",
+     "url": "https://finviz.com/news/417919/targa-beats-as-record-permian-volumes-drive-fourth-2026-outlook-upgrade-but-fading-marketing-gains-and-higher-capex-temper-the-quarter"
+    },
+    {
+     "title": "Nucor Q3 2026 results (SEC exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000073309/000119312526432117/d129328dex991.htm"
+    },
+    {
+     "title": "Cboe Q3 2026 results (SEC exhibit)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001374310/000162828026068432/cboe-20261030xex991.htm"
+    },
+    {
+     "title": "CME Group Q3 2026 results",
+     "url": "https://www.cmegroup.com/media-room/press-releases/2026/10/21/cme_group_inc_reportshighestq3revenueonrecordforq32026.html"
+    },
+    {
+     "title": "CME Group October 2026 volume",
+     "url": "https://www.cmegroup.com/media-room/press-releases/2026/11/03/cme_group_reportsrecordoctoberadvof30millioncontractsup15yearove.html"
+    },
+    {
+     "title": "Disney fiscal Q4 2026 results (SEC exhibit)",
      "url": "https://www.sec.gov/Archives/edgar/data/0001744489/000174448926000065/fy2026_q4xerxex991.htm"
-    },
-    {
-     "title": "Eli Lilly Q3 2026 results (SEC 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm"
-    },
-    {
-     "title": "Grainger Q3 2026 results (SEC 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000277135/000027713526000088/gww8kex991q32026.htm"
-    },
-    {
-     "title": "Regeneron Q3 2026 results (SEC 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"
     }
    ],
-   "generated_at": "2026-11-30T13:51:47+00:00"
+   "generated_at": "2026-12-01T13:52:39+00:00"
   },
   "close": {
    "type": "close",
@@ -531,6 +578,13 @@
  "history": [
   {
    "date": "2026-12-01",
+   "type": "premarket",
+   "title": "Premarket \u00b7 Tue Dec 1",
+   "headline": "Futures point higher as AI and chip stocks steady, and day 6 of the rally attempt gives the S&P 500 another chance at the follow-through day O'Neil waits for, with ISM, JOLTS and Okta's results as the tests.",
+   "file": "2026-12-01-premarket.json"
+  },
+  {
+   "date": "2026-12-01",
    "type": "monthly",
    "title": "Monthly research \u00b7 Dec 2026",
    "headline": "November pushed the S&P 500 into a correction before a sharp rebound, leaving a Reflation regime, a Fed hike nearly fully priced for Dec 9, and three long-term themes whose spending is real but whose risks are getting louder.",
@@ -558,5 +612,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-01T12:24:55+00:00"
+ "generated_at": "2026-12-01T13:52:39+00:00"
 }
