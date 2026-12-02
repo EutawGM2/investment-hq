@@ -1,0 +1,78 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Wed Dec 2",
+ "date": "2026-12-02",
+ "headline": "Health care and other defensive stocks pushed the Dow to a seventh straight gain while scrutiny of Nvidia's China chips dragged the Nasdaq down 0.45%. Salesforce fell about 10% after hours on a soft outlook, and the engine's new adds lean toward biotech and health care.",
+ "bullets": [
+  "The S&P 500 was flat (-0.04%) at 7,401.26, the Nasdaq fell 0.45% to 24,689.01, the Dow rose 0.63% to 51,257.32 for its seventh straight gain, and the Russell 2000 rose 0.55%. The VIX fear gauge eased to about 18.4.",
+  "Drivers: Nvidia fell about 3.2% after lawmakers said Jensen Huang acknowledged some of its chips were diverted to China; the chip index fell 2.6% and Alphabet 2.8%. Money rotated into health care (+1.65%), utilities and staples, and biotech funds hit a record. ADP said private employers added about 76,000 jobs in November, close to forecasts.",
+  "Rates and oil stay a headwind: the 10-year Treasury yield edged up to about 5.08% and US crude rose about 1.2% to near $87.50 after shipping attacks near the Strait of Hormuz. One closing report says futures price about a 90% chance of a Fed rate hike next week.",
+  "O'Neil check: this was day 7 of the rally attempt, and with the S&P down there was no follow-through day. The Nasdaq's 0.45% drop would count as a distribution day only if volume rose, and sources didn't report volume. Breadth was firmer than the index: the engine's midday read had 67% of S&P stocks above their 50-day average, up from 56% five days ago.",
+  "Engine data was late: tonight's evening run had not posted by about 6:30 PM ET. The lists and ledger below come from a run that posted at about 12:10 PM ET, so they reflect midday prices."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "Momentum added Humana (HUM), Moderna (MRNA) and Okta (OKTA). HUM and MRNA ride today's health care rotation: managed care rallied (UnitedHealth +2.7%), and biotech is the engine's #1 industry group with Moderna a group leader. MRNA sits near the 246.06 pivot of a 6-week, 21%-deep base, a wide and volatile pattern by O'Neil's standards.",
+    "Okta (OKTA) is back on Momentum and is the engine's top opportunity score (68, 'continue monitoring'), on two lists (Momentum and CAN SLIM). Case against: its profit outlook disappointed on Tuesday night, and Salesforce's guidance miss tonight could weigh on software names tomorrow.",
+    "CAN SLIM added Arista (ANET), CSX, Garmin (GRMN), Nasdaq Inc. (NDAQ) and Revvity (RVTY). ANET is the strongest on paper (tier A, quarterly EPS +83%) but sits 9.4% off its high, fell with chips today, and short interest rose 35% in a month. RVTY is in the #2 group (life sciences tools) after raising its margin outlook, but its 3-year EPS growth is negative (-23%).",
+    "NDAQ joins CBOE as a second exchange operator on CAN SLIM; the engine flagged four financial services stocks at 52-week highs. Case against: busy trading lifts exchange profits, and that fades when markets calm down.",
+    "The bigger case against every new add: the engine's market read is still a rally attempt with 9 distribution days in the last 25 sessions, and O'Neil's lean is to wait for a follow-through day before new stock buys. The engine's sector map also rates health care 'weakening' even though it led today, so one day's rotation is not yet a trend."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "Best since the Nov 30 entries (midday prices): Targa (TRGP, Momentum and CAN SLIM) +6.9% (+6.0% vs the S&P 500), Charles River (CRL, Momentum) +4.6%, Cboe (CBOE, CAN SLIM) +4.0%, Moderna (MRNA, Momentum) +3.7%. Energy names COP and EOG are up about 2.5%.",
+    "Laggards: Okta's Nov 30 Momentum entry is -1.9% (-2.8% vs the S&P), Palo Alto (PANW) -1.7%. The engine also flagged Universal Health (UHS, Value) as 9% below its signal entry.",
+    "No horizons resolved; every model is still 'collecting data'. The first 5-day results arrive next week and the 20-day results, the ones that matter, in late December."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "Salesforce (CRM, not on an engine list) fell about 10% after hours. The quarter was strong: revenue $11.6B (+13%, including about $470M from Informatica), adjusted EPS $4.14 versus about $3.44 expected, and booked future revenue (cRPO) up 14%. The problem was the outlook: fourth-quarter revenue growth of 8-10% and EPS of $3.39-3.41 came in below targets, and operating cash flow fell 29%.",
+    "Second-order effects: a sharp drop in a software bellwether often weighs on other app-software stocks the next day; Okta (OKTA) is the engine name most exposed. Snowflake, by contrast, rose about 9% after hours after raising its product revenue outlook, so the read on AI software spending is mixed, not uniformly bad.",
+    "CooperCompanies (COO), listed for tonight on the engine's calendar, appears to report Thursday instead, per company-date listings."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "8:30 AM ET weekly jobless claims (forecast about 188-190K, prior 189K); 10:00 AM ISM services (forecast about 54.5, prior 54.5; above 50 means growth) and October factory orders.",
+    "Jensen Huang testifies publicly before the Senate Banking Committee, a direct catalyst for Nvidia and the chip stocks that dragged the Nasdaq today.",
+    "Earnings: Kroger, Dollar General, Hormel and Brown-Forman before the open; Ulta and Veeva after the close. Friday brings November payrolls (forecast about 90K jobs, unemployment 4.1%).",
+    "Next week's Fed meeting is expected to bring a rate hike. History says (engine event study, n=52 Fed hikes): the S&P 500's median move was +0.13% the next day (54% of cases up) and +0.52% over 30 days (58% up), with energy and utilities the best sectors. Limitation: the hikes span very different eras, and first hikes of a cycle are only n=7. A historical tendency, not a forecast."
+   ]
+  }
+ ],
+ "candidates": [],
+ "sources": [
+  {
+   "title": "The Library: US markets closing report, Dec 2, 2026",
+   "url": "https://thelibraryestate.com/united-states-markets-closing-report-dow-rises-a-seventh-day-as-nvidia-drag-pulls-nasdaq-lower-dec-2-2026/"
+  },
+  {
+   "title": "Vista Partners: Dow hits 51,257 as health care leads, Salesforce sinks after the bell",
+   "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
+  },
+  {
+   "title": "Salesforce: Record third quarter fiscal 2027 results",
+   "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+  },
+  {
+   "title": "Investing.com: Key economic data, week of Nov 30-Dec 4, 2026",
+   "url": "https://in.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5730980"
+  },
+  {
+   "title": "ZeroHedge: Key events this week (jobs, ISMs, Jensen testifies)",
+   "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+  },
+  {
+   "title": "BBNS: Cooper Companies projected to report Thursday",
+   "url": "https://baseballnewssource.com/2026/12/02/cooper-companies-coo-projected-to-release-earnings-on-thursday/11369855.html"
+  }
+ ],
+ "generated_at": "2026-12-02T23:30:06+00:00"
+}
