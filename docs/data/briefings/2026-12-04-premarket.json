@@ -1,0 +1,232 @@
+{
+ "type": "premarket",
+ "title": "Premarket \u00b7 Fri Dec 4",
+ "date": "2026-12-04",
+ "headline": "November payrolls unexpectedly fell by 6,000 and a report of slowing OpenAI revenue is hitting AI stocks, so day 9 of the rally attempt opens under pressure while the engine's two-model names sit mostly outside chips.",
+ "bullets": [
+  "Futures: Nasdaq-100 futures were down roughly 1.5-2% before the jobs data on the OpenAI report; S&P 500 futures pared losses to about -0.4% just after it, and Dow futures were near flat.",
+  "Jobs: payrolls -6,000 vs a forecast near +90,000, with September and October revised down a combined 78,000. Unemployment dipped to 4.0% and hourly pay rose 0.2%, a bit cooler than expected.",
+  "M read: the engine has the S&P 500 in a rally attempt (day 8 at Thursday's close), below its 50-day line with 9 distribution days in 25 sessions. A follow-through day needs a 1.25%+ gain on higher volume, which looks unlikely today; undercutting the Nov 20 low would reset the count.",
+  "Overnight engine: one new Momentum name (CrowdStrike), six new CAN SLIM names (Accenture, Cardinal Health, Fortinet, Monolithic Power, Roper, Texas Instruments), and the Sector rotation model added Utilities. Breadth improved: 64.7% of S&P stocks above their 50-day vs 59.5% five days ago.",
+  "Macro: the engine's regime is still Reflation (growth and inflation rising), with the 10-yr near 5.07% and CPI at 4.1%. A negative payroll print muddies the growth half of that read a week before an expected Fed hike."
+ ],
+ "sections": [
+  {
+   "title": "Today's catalysts",
+   "bullets": [
+    "Jobs report is out (see above). Markets had priced a Dec 9 quarter-point hike as near certain before the release (about 93% on Polymarket at 7:45 a.m. ET); watch whether the weak print shifts that.",
+    "AI trade: the Wall Street Journal reported OpenAI ended November at about a $50 billion annual revenue run rate, roughly flat over two months and about 20% below its internal target. Nvidia, AMD and Micron were each down over 3% premarket; Oracle and CoreWeave fell overnight. Second-order: AI-network suppliers on the engine's lists (Arista, Monolithic Power) are exposed to the same spending worry.",
+    "No earnings today for engine names. Next week: Fed decision Dec 9, CPI Dec 10, and Broadcom and Adobe report Dec 9 after the close; Costco (in a cup base on the engine's base list) reports Dec 10.",
+    "History says (Fed hike, n=52, engine event study): the S&P 500's median move was -0.04% over 5 days (46% rose) and +0.52% over 30 days (58% rose); Energy and Utilities did best over 30 days. Historical tendency, not a forecast; hikes span very different cycles."
+   ]
+  },
+  {
+   "title": "Model check",
+   "bullets": [
+    "All models are still collecting data (live ledger started Nov 27), so no live 20-day record yet. Momentum's backtest beat the S&P 500 by about 2.2 points per 20 days with a 52% hit rate; Mean reversion's backtest lagged, and it has no names today.",
+    "Early ledger: Okta is up about 10.4% since its Dec 2 Momentum entry and Targa about 4.6% since Nov 30; Moderna is down about 2.7%. Days-old signals, so treat as noise.",
+    "Tension to watch: Sector rotation holds Health care, Staples and Utilities, yet the engine's own sector map rates all three as weakening while Materials, Industrials and Communication lead."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "OKTA",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model name at a new high with relative strength (RS) 99, the top of the engine's list.",
+   "case_for": "Q3 FY27 revenue $834M beat the ~$816M estimate and adjusted EPS was $1.04 vs ~$0.93; full-year revenue and EPS guidance were raised. Cybersecurity stocks got a lift from Thursday's government warning on AI-cracked encryption.",
+   "case_against": "Its Q4 EPS guide ($0.97-0.99) came in below the ~$1.03 estimate and the stock first fell about 7% after hours. The rebound since came on a sector-wide headline, not company news, and the engine flags fewer big funds adding than trimming (3 vs 6) and a weak risk/reward score after the jump.",
+   "catalyst": "Fed decision Dec 9; no company date in the engine.",
+   "risk": "Extended after a fast double-digit move, on a day tech is under pressure."
+  },
+  {
+   "ticker": "TRGP",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model energy pipeline name, up about 4.6% since its Nov 30 CAN SLIM entry.",
+   "case_for": "Its $13.3B deal for Kinetik adds about 2.8 Bcf/d of Delaware Basin gas processing, lifting Targa's Permian processing about 25% to roughly 14 Bcf/d. Management expects mid-single-digit accretion to cash flow per share right away, and analysts are 25 Buy / 2 Hold. Energy is rated improving on the sector map.",
+   "case_against": "Leverage rises to about 4.0x at close, the top of its 3-4x target, and about 17.3M new shares will be issued. The deal needs regulatory and Kinetik shareholder approval, analyst estimate revisions turned net negative (-2), and oil was down about 2% this morning.",
+   "catalyst": "Kinetik deal expected to close Q1 2027.",
+   "risk": "Integration and leverage; gas-volume sensitivity if the economy slows."
+  },
+  {
+   "ticker": "TGT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model retailer with RS 96, 0.2% off its high; the engine shows it in the buy zone of a 14-week flat base (pivot 168.87).",
+   "case_for": "Q3 comparable sales rose 5.6% with traffic up 5.0%, revenue grew 7.1% to $27.1B, and adjusted EPS of $2.65 beat the ~$2.07 estimate. Full-year sales and EPS guidance were raised.",
+   "case_against": "About $0.50 of Q3 EPS, and about $2.14 in the full-year guide, comes from one-time tariff refunds, which flatters earnings quality; one broker cut it to Sell on that point. Analysts lean Hold (17 Buy / 24 Hold / 3 Sell) and it fails the CAN SLIM 3-year growth test.",
+   "catalyst": "Holiday sales trend through December; no dated event in the engine.",
+   "risk": "A weakening job market would hit discretionary spending."
+  },
+  {
+   "ticker": "CRL",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model leader of the engine's #1 industry group (Life Sciences Tools), RS 98.",
+   "case_for": "Q3 revenue of $982.7M beat estimates, organic growth was 4.7%, non-GAAP EPS of $3.09 beat, and operating margin rose 3.3 points; full-year EPS guidance was raised to $11.35-11.55.",
+   "case_against": "Reported revenue fell 2.2% after divestitures, research-models sales declined, and about $1.50 a share of restructuring costs are expected this year. Short interest is 7% of float, the highest among the engine's leaders, and Health care is rated weakening on the sector map.",
+   "catalyst": "None dated in the engine.",
+   "risk": "Biotech-funding swings drive its drug-safety testing demand."
+  },
+  {
+   "ticker": "NUE",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model steelmaker in the leading Materials sector.",
+   "case_for": "Q3 sales were $11.25B (+32% y/y) and EPS was $5.80 vs $2.63 a year earlier, on shipments up 12%. Management guided Q4 earnings in line with or modestly above Q3, and about $1.4B was returned to holders in nine months.",
+   "case_against": "Steel is cyclical and margins look near a peak: Q4 guidance flags seasonally lower volumes and higher costs, and mill utilization slipped to 89% from 91%. Negative payrolls raise the risk that construction and industrial demand cool.",
+   "catalyst": "None dated in the engine.",
+   "risk": "Steel price cycle and economic slowdown."
+  },
+  {
+   "ticker": "CRWD",
+   "models": [
+    "Momentum"
+   ],
+   "why": "The only new Momentum signal overnight, after Thursday's cybersecurity surge.",
+   "case_for": "Q3 FY27 revenue was $1.58B (+28%), annual recurring revenue reached $6.26B (+27%) and record net new ARR of $419M was up 58%; full-year guidance was raised.",
+   "case_against": "The $43.9B all-stock Zscaler deal leaves current holders with about 84% of the combined company and brings integration risk; the stock fell about 12.7% on the announcement. Management said discounting has increased customer contraction, and the stock just jumped double digits in a day, so the entry is chasing.",
+   "catalyst": "Zscaler deal approvals; Fed Dec 9.",
+   "risk": "Tech sell-off today; deal dilution."
+  },
+  {
+   "ticker": "ACN",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM name with the engine's only insider cluster buy and earnings on Dec 17.",
+   "case_for": "Fiscal Q4 revenue was $18.68B (+7% in local currency) and EPS $3.29 (+9% on an adjusted basis). The CEO bought about $3M of stock near $245 on Oct 26 and a director added about $0.2M. Opportunity score 65.7, among the engine's highest.",
+   "case_against": "The core worry is that AI shrinks demand for labor-heavy consulting faster than new AI work replaces it; one firm downgraded it on that. Growth guidance is only 3-6%, analysts are split 16 Buy / 16 Hold with revisions net negative, and the stock fell about 32% this year before results.",
+   "catalyst": "Fiscal Q1 earnings Dec 17 (EPS estimate about $3.99).",
+   "risk": "Earnings can gap the stock either way."
+  },
+  {
+   "ticker": "ANET",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "CAN SLIM tier A (score 90) and the top opportunity score in the engine (68.3).",
+   "case_for": "Q3 revenue was $3.66B (+58.5%) and non-GAAP EPS $1.20 (+56%), with Q4 revenue guided to $3.9-4.0B. Its Communications group ranks among the leaders.",
+   "case_against": "It sells into the same AI build-out the OpenAI revenue report is calling into question this morning, and a few large customers drive much of its revenue. Short interest rose 35% in a month and gross margin slipped.",
+   "catalyst": "AI-spending read-throughs: Broadcom earnings Dec 9.",
+   "risk": "High exposure to AI capex sentiment."
+  },
+  {
+   "ticker": "CBOE",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "CAN SLIM tier A (score 90), RS 93, 1.8% off its high.",
+   "case_for": "Q3 net revenue rose 18% to $712M and adjusted EPS 36% to $3.63, with growth guidance raised. November set a record for index options volume (8.0M contracts a day, +36% y/y). Choppy markets tend to lift its volumes.",
+   "case_against": "Earnings ride on trading volume, which can fade fast if volatility calms. Its options market share slipped, and big holders trimmed far more than they added (8 vs 1 in the latest delayed 13F data).",
+   "catalyst": "December volume report in early January.",
+   "risk": "Calmer markets reduce trading."
+  },
+  {
+   "ticker": "CAH",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM tier A name (score 80), RS 83.",
+   "case_for": "Fiscal Q1 revenue was $67.5B (+5%) and non-GAAP EPS $3.26 (+28%); full-year EPS guidance was raised to $12.80-13.00.",
+   "case_against": "Drug distribution runs on razor-thin margins and leans on a few giant customers; its CVS contract renewal is still at the letter-of-intent stage. Medical-products profit fell 28%, and Health care is rated weakening on the engine's sector map.",
+   "catalyst": "None dated in the engine.",
+   "risk": "Customer concentration and drug-pricing policy."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance live: Dec 4 markets, OpenAI report, jobs",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+  },
+  {
+   "title": "FinanceFeeds: Dow futures slip on OpenAI report before payrolls",
+   "url": "https://financefeeds.com/dow-jones-51157-friday-futures-slip-openai-report-before-jobs-report-bull-51770-bear-50183/"
+  },
+  {
+   "title": "Motley Fool: Stock market today, Dec 3",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+  },
+  {
+   "title": "MarketSpeaker: US loses 6,000 jobs as wage growth slows",
+   "url": "https://marketspeaker.com/us-november-payrolls-fall-6000-wages-fed-decision/"
+  },
+  {
+   "title": "PIQ: S&P 500 futures pare losses after payrolls fall",
+   "url": "https://piqmarkets.com/story/s-p-500-futures-pare-losses-after-november-payrolls-fall-6-000"
+  },
+  {
+   "title": "Unusual Whales: November jobs report live",
+   "url": "https://unusualwhales.com/news/jobs-report-live-updates-november-2026"
+  },
+  {
+   "title": "Newsquawk: Okta Q3 FY27",
+   "url": "https://www.newsquawk.com/headlines/okta-inc-okta-q3-usd-adj-eps-104-exp-093-revenue-834mln-exp-816mln"
+  },
+  {
+   "title": "Targa Resources 8-K: Kinetik acquisition",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526481017/d77030dex991.htm"
+  },
+  {
+   "title": "Target Q3 2026 results coverage",
+   "url": "https://finviz.com/news/424723/target-beats-third-quarter-earnings-estimates-and-raises-fy2026-guidance-despite-premarket-share-decline"
+  },
+  {
+   "title": "24/7 Wall St: Charles River Q3 2026",
+   "url": "https://247wallst.com/cards/charles-river-laboratories-q3-2026-earnings-crl-01m6k7m9nt1q5rpfnkj9bzwfkp"
+  },
+  {
+   "title": "Nucor 8-K: Q3 2026 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000073309/000119312526432117/d129328dex991.htm"
+  },
+  {
+   "title": "Panabee: CrowdStrike Q3 FY27",
+   "url": "https://www.panabee.com/news/crowdstrike-earnings-q3-2027"
+  },
+  {
+   "title": "StockStory via Webull: CrowdStrike Q3 and Zscaler deal",
+   "url": "https://www.webull.com/news/15973514111873024"
+  },
+  {
+   "title": "Accenture 8-K: Q4 FY26 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000037/q4fy26earnings8-kexhibit.htm"
+  },
+  {
+   "title": "Quiver Quant: Accenture CEO buys $3M of stock",
+   "url": "https://www.quiverquant.com/news/Accenture+CEO+Julie+Sweet+Buys+%243+Million+in+Stock+as+Director+Also+Purchases+Shares"
+  },
+  {
+   "title": "Arista Networks 8-K: Q3 2026 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm"
+  },
+  {
+   "title": "Cboe 8-K: Q3 2026 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001374310/000162828026068432/cboe-20261030xex991.htm"
+  },
+  {
+   "title": "Cboe: November 2026 trading volume",
+   "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-reports-trading-volume-for-november-2026-302957379.html"
+  },
+  {
+   "title": "Zacks: Cboe Q3 beat",
+   "url": "https://zacks.com/stock/news/3019936/cboe-q3-earnings-beat-estimates-on-strong-options-volumes"
+  },
+  {
+   "title": "Cardinal Health 8-K: Q1 FY27 results",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000721371/000072137126000042/a27q1_x093026xex991xnewsre.htm"
+  }
+ ],
+ "generated_at": "2026-12-04T13:53:30+00:00"
+}
