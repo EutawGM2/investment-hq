@@ -355,93 +355,71 @@
   },
   "close": {
    "type": "close",
-   "title": "Close \u00b7 Thu Dec 3",
-   "date": "2026-12-03",
-   "headline": "A government warning that AI could crack today's encryption sent cybersecurity stocks up double digits and bitcoin down about 9%, while indexes barely moved. The engine's day-8 rally attempt still lacks a follow-through day, and its one new Momentum name is CrowdStrike, fresh off a 13.6% jump.",
+   "title": "Close \u00b7 Fri Dec 4",
+   "date": "2026-12-04",
+   "headline": "A falling payroll count and a report that OpenAI's revenue has stalled sank chip stocks, dropping the S&P 500 1.5% and back below its 200-day average, while health care and other defensive sectors rose, as the engine's sector model has been favoring.",
    "bullets": [
-    "The S&P 500 edged up 0.06% to 7,405.98, the Nasdaq rose 0.34% to 24,773.02, and the Dow slipped 0.20% to 51,156.87, ending its longest winning streak since May 2025. Utilities and materials led at the close; health care lagged.",
-    "Drivers: an NSA warning to upgrade encryption lifted security software (Palo Alto +14%, CrowdStrike +13.6%, Zscaler +14%, Fortinet +11%) and sank crypto (bitcoin about -9%, MicroStrategy about -15%). Nvidia slipped under 1% as its CEO told senators some of its chips were smuggled into China.",
-    "O'Neil check: day 8 of the rally attempt. No follow-through day (that needs a 1.25%+ gain on higher volume) and no distribution day, since the S&P and Nasdaq both rose. Breadth keeps improving: 64.8% of S&P stocks sit above their 50-day average, up from 59.6% five days ago, with 21 new highs vs 1 new low.",
-    "Rates stay the headwind: the 10-year Treasury yield held near 5.07%, and markets expect a Fed rate hike on Dec 9. The engine's regime is still Reflation (growth and inflation both rising).",
-    "Big single-stock moves flagged by the engine: DexCom fell 15.9% on a proposed Medicare change to glucose-monitor coverage, Hormel fell 11.6% after missing profit estimates by 12%, and IBM jumped 8.8%, a 4.4-standard-deviation move."
+    "S&P 500 fell 1.5% to about 7,297 and the Nasdaq dropped 2.4%, wiping out the S&P's weekly gain; the Dow lost 0.8% and the Russell 2000 just 0.2%. More S&P stocks rose than fell, so the selling was concentrated in big tech.",
+    "Drivers: November payrolls fell by 6,000 against forecasts near +90,000, with 78,000 in downward revisions to prior months; a news report said OpenAI's annualized revenue has been flat near $50 billion, about 20% below its own target. Chip stocks (SOX) fell 6.4%; Nvidia, Broadcom and AMD each lost about 8%.",
+    "O'Neil read: day 9 of the rally attempt, and no follow-through day. A drop this size is a distribution day (heavy selling) if volume beat Thursday's, which the engine's evening run will confirm. The attempt stays alive while the index holds above its Nov 20 low.",
+    "Sectors: health care (+1.6%), real estate (+1.0%) and staples (+0.8%) led; tech (-3.8%), communication (-1.3%) and discretionary (-1.1%) lagged. For the week, industrials and energy led.",
+    "Macro: the engine's regime flipped to Stagflation today (slowing jobs, inflation near 4%). Shrinking job counts with sticky inflation is the Fed's toughest mix, yet a 25-point hike on Wednesday is still fully priced, and the 10-year yield eased to about 5.0%.",
+    "Engine data was late: the evening run had not posted by publish time, so model lists and the signal ledger below are as of Thursday's close."
    ],
    "sections": [
     {
      "title": "New signals today",
      "bullets": [
-      "Momentum added CrowdStrike (CRWD) at 271.62 after its 13.6% surge on the encryption warning; the engine also flagged Palo Alto (PANW) breaking out of an 8-week cup at its 420.33 pivot on 2.7x volume. TD Cowen argues the encryption migration could be a multi-year security upgrade cycle.",
-      "Case against CRWD: it entered on a one-day news spike, so the entry is extended; a warning is not yet a budget, and if the 'quantum/AI breaks encryption' fear fades, the gap can fill fast. Momentum's backtest edge is modest (20-day median excess +0.8%, 52% hit rate).",
-      "CAN SLIM added six: Fortinet (FTNT, +11% today, analysts turning more bullish), Accenture (ACN), Cardinal Health (CAH, tier A, quarterly EPS +26%), Monolithic Power (MPWR), Roper (ROP) and Texas Instruments (TXN). FTNT's case against: it is still 15.5% off its high and fails the 'N' (new high) test, so it is a rebound, not a breakout yet.",
-      "Accenture has the engine's only insider cluster buy (2 insiders, about $3.2M, latest Oct 26) and a new AI engineering venture with Volkswagen. Case against: analysts are split 16 buy / 16 hold and trimming (net -2), and the stock reports Dec 17, which can gap it either way.",
-      "Sector rotation added Utilities (XLU) to its Health care and Staples picks, and the engine spotted 4 utilities at 52-week highs; utilities led the market today. Case against: the engine's own sector map rates all three 'weakening,' and defensive leadership often reflects caution rather than a new uptrend.",
-      "Still on two lists (Momentum + CAN SLIM): Charles River (CRL), Nucor (NUE), Okta (OKTA), Target (TGT) and Targa (TRGP). The case against all new adds: 9 distribution days in the last 25 sessions and no follow-through day, so O'Neil's lean is to wait before new stock buys."
+      "No new model entries for today's session yet; the evening engine run has not posted. The latest adds (Thursday's close) were CrowdStrike (Momentum), utilities XLU (Sector rotation) and six CAN SLIM names: Accenture, Cardinal Health, Fortinet, Monolithic Power, Roper and Texas Instruments.",
+      "How those adds traded today: Fortinet jumped 8.3% on an analyst upgrade, while Monolithic Power fell 8.1% with the chip selloff. CrowdStrike slipped 1.6%.",
+      "Sector rotation's current picks (health care, staples, utilities) were today's defensive leaders. That is one day, not a track record: the model's backtest still trails the S&P 500 at 20 days.",
+      "Two-model names unchanged: Charles River, Nucor, Okta, Target and Targa Resources (Momentum + CAN SLIM)."
      ]
     },
     {
      "title": "Signal ledger",
      "bullets": [
-      "Best since entry: Okta (Momentum, Dec 2) +10.4% since entry (+10.3% vs the S&P), on a day security software surged. Targa (CAN SLIM, Nov 30) +4.6% (+3.7% vs the S&P) and Cboe (Nov 30) +3.1% (+2.2%).",
-      "Weakest: Moderna (Momentum, Dec 2) -2.7% as health care lagged, and Nasdaq Inc. (CAN SLIM, Dec 2) -1.1%.",
-      "The live ledger only started Nov 27, so no 20-day horizons have resolved and every model is still 'collecting data.' A few days of results say little about any model."
+      "Through Thursday's close, the best live entries were Okta (Momentum, +10.4% since Dec 2), Targa (CAN SLIM, +4.6%) and Cboe (CAN SLIM, +3.1%); Moderna (Momentum, -2.7%) was the weakest.",
+      "No horizons resolved today: the live ledger only started Nov 27, so every model is still 'collecting data' with zero scored 20-day signals.",
+      "Eli Lilly, a CAN SLIM name, rose 2.4% today as money moved toward health care."
      ]
     },
     {
      "title": "After hours",
      "bullets": [
-      "No names on the engine's model lists reported tonight.",
-      "Ulta Beauty (ULTA): Q3 sales rose 7.8% to $3.08B, same-store sales grew 5.8% and EPS was $5.90, above the $5.79 estimate in the engine's feed. It raised its full-year EPS outlook to $29.05-$29.25, and one report says the stock climbed after hours.",
-      "Veeva (VEEV): revenue rose 18% to $953M and adjusted EPS of $2.40 beat the $2.34 consensus, with full-year guidance raised, yet shares fell more than 8% after hours. The stock had run up nearly 50% in six months, so a beat-and-raise was largely priced in.",
-      "Also: NXP rose about 9% after hours, and C3.ai fell about 34% in the session after withdrawing its full-year outlook."
+      "No engine research names reported tonight. The next engine-list earnings are AutoZone (Tue before the open), Synopsys and Casey's (Tue after the close).",
+      "Second-order watch: Oracle fell 9.4% to its lowest close since May 2023, and its credit-risk gauge hit a record, a sign that worries about AI spending are spreading from stocks into debt markets."
      ]
     },
     {
-     "title": "Tomorrow",
+     "title": "Tomorrow and next week",
      "bullets": [
-      "November jobs report Friday at 8:30 AM ET: forecasters expect roughly +80,000 jobs with unemployment steady at 4.1%, after October's 165,000 beat. It is the last big labor read before the Dec 9 Fed decision.",
-      "History says (engine event study, Fed rate hikes, n=52): the S&P 500's median move was -0.04% over the next 5 days (46% rose) and +0.52% over 30 days (58% rose), with energy and utilities the best sectors vs the S&P. A historical tendency across very different rate cycles, not a forecast.",
-      "Next week's calendar: AutoZone, Casey's and Synopsys report Dec 8; Broadcom, Adobe and Lululemon Dec 9 (Fed day); November CPI on Dec 10. No engine-list names report before Accenture on Dec 17."
+      "Weekend: markets closed. Next week's big tests are the Fed decision Wednesday, Dec 9 (a 25-point hike is fully priced), November CPI Thursday, and Broadcom's results Wednesday after the close.",
+      "History says: across 52 Fed rate hikes the S&P 500's median move was +0.1% the next day and +0.5% after 30 days, rising 58% of the time; energy and utilities did best. That's a historical tendency, not a forecast, and today's mix of hikes and job losses is rare in that sample.",
+      "CPI: after a cool core print (n=67) the S&P's 30-day median was +2.1%; after a hot one (n=21, a smaller sample) it was +0.4%.",
+      "Also on the engine calendar: Adobe and Lululemon (Wed after the close), Ciena (Thu before the open), Costco (Thu after the close)."
      ]
     }
    ],
    "sources": [
     {
-     "title": "Motley Fool: Stock Market Today, Dec. 3 \u2014 cybersecurity stocks soar as Nvidia faces Congress",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+     "title": "TheStreet Pro: OpenAI's revenue stall sinks the AI trade, wiping out the S&P 500's weekly gain",
+     "url": "https://pro.thestreet.com/market-commentary/openais-revenue-stall-sinks-the-ai-trade-wiping-out-the-sp-500s-weekly-gain"
     },
     {
-     "title": "Yahoo Finance: Stock market today, Thursday Dec 3",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+     "title": "TL;DR: Nasdaq falls as weak jobs report and OpenAI revenue miss trigger AI selloff",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
     },
     {
-     "title": "24/7 Wall St.: S&P 500 closes at 7,405 as tech lifts index",
-     "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm"
+     "title": "Oninvest: U.S. stocks fell amid labor market and OpenAI revenue concerns",
+     "url": "https://en.oninvest.com/article/u-s-stocks-fell-amid-concerns-about-the-labor-market-and-openai-s-revenue"
     },
     {
-     "title": "Ulta Beauty Q3 fiscal 2026 results (SEC Exhibit 99.1)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001403568/000110465926134325/ulta-ex99d1.htm"
-    },
-    {
-     "title": "Benzinga: Ulta stock climbs on solid Q3, raised guidance",
-     "url": "https://www.benzinga.com/markets/earnings/26/12/63856815/ulta-stock-climbs-on-solid-q3-earnings-print-raised-guidance"
-    },
-    {
-     "title": "Investing.com: Veeva stock falls despite earnings beat and upbeat guidance",
-     "url": "https://www.investing.com/news/earnings/veeva-systems-stock-falls-despite-earnings-beat-and-upbeat-guidance-5065461"
-    },
-    {
-     "title": "Veeva fiscal 2027 Q3 results (press release via StockTitan)",
-     "url": "https://www.stocktitan.net/news/VEEV/veeva-announces-fiscal-2027-third-quarter-ga545rn8ao3j.html"
-    },
-    {
-     "title": "Axios: November jobs report preview",
-     "url": "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview"
-    },
-    {
-     "title": "BLS: December 2026 release schedule",
-     "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+     "title": "Invezz: Nasdaq falls as OpenAI revenue concerns hit AI stocks",
+     "url": "https://invezz.com/news/2026/12/04/nasdaq-falls-1-as-openai-revenue-concerns-hit-ai-stocks/"
     }
    ],
-   "generated_at": "2026-12-03T23:15:09+00:00"
+   "generated_at": "2026-12-04T23:32:32+00:00"
   },
   "monthly": {
    "type": "monthly",
@@ -636,6 +614,13 @@
  "history": [
   {
    "date": "2026-12-04",
+   "type": "close",
+   "title": "Close \u00b7 Fri Dec 4",
+   "headline": "A falling payroll count and a report that OpenAI's revenue has stalled sank chip stocks, dropping the S&P 500 1.5% and back below its 200-day average, while health care and other defensive sectors rose, as the engine's sector model has been favoring.",
+   "file": "2026-12-04-close.json"
+  },
+  {
+   "date": "2026-12-04",
    "type": "premarket",
    "title": "Premarket \u00b7 Fri Dec 4",
    "headline": "November payrolls unexpectedly fell by 6,000 and a report of slowing OpenAI revenue is hitting AI stocks, so day 9 of the rally attempt opens under pressure while the engine's two-model names sit mostly outside chips.",
@@ -712,5 +697,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-04T13:53:30+00:00"
+ "generated_at": "2026-12-04T23:32:32+00:00"
 }
