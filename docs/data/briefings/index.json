@@ -609,9 +609,117 @@
     }
    ],
    "generated_at": "2026-12-01T12:24:55+00:00"
+  },
+  "weekly": {
+   "type": "weekly",
+   "title": "Weekly model review \u00b7 Fri Dec 4",
+   "date": "2026-12-04",
+   "headline": "Friday's AI selloff erased the week's gains, and after one week of live tracking no model has a single scored 20-day signal, so every verdict is \"too early to judge\". The early 1-day numbers are mostly slightly below the S&P 500.",
+   "bullets": [
+    "Markets: the S&P 500 fell 1.5% Friday and the Nasdaq 2.4%, wiping out the week's gains. Nvidia, Broadcom and AMD dropped about 8% after a report that OpenAI's revenue had stalled.",
+    "Macro: November payrolls fell by 6,000 when economists expected a gain. The 10-year yield slipped to about 5.01%, and the Fed is widely expected to raise rates at next week's meeting.",
+    "Inside the index, more stocks rose than fell as money rotated into health care, staples and real estate. The engine now labels the backdrop 'stagflation' (slowing growth, rising inflation).",
+    "Models' week: 28 new signals (15 CAN SLIM, 11 Momentum, 2 Sector rotation). Of 55 signals scored so far, all at 1 day, the average trailed the S&P 500 by about 0.6 points.",
+    "Engine scores run through Thursday's close. Friday's drop isn't in the ledger yet, and the first 20-day results arrive around year-end."
+   ],
+   "sections": [
+    {
+     "title": "Momentum",
+     "bullets": [
+      "Live record: 12 signals since Nov 27. Over 1 day (11 scored), the average lagged the S&P 500 by 0.14 points and 36% of signals beat it. There are no 5-, 20- or 60-day results yet.",
+      "This week: COP, CRL, EOG, MRNA, OKTA, PANW and TRGP on Monday, HUM, MRNA and OKTA again on Wednesday, and CRWD on Thursday.",
+      "Best: OKTA (Dec 2 entry), +10.3 points vs the S&P 500 the next day as cybersecurity stocks jumped. Worst: OKTA's earlier Nov 30 entry, -5.4 points vs the S&P 500 around its soft profit outlook.",
+      "Backtest (Dec 2024 to now, 861 signals): beat the S&P 500 by 2.2 points over 20 days, with 52% of signals beating it. As a portfolio it returned 77.6% vs 25.1% for the S&P 500, but with a deeper worst drop (-29.6% vs -18.8%).",
+      "Regime caution: in past 'downtrend, volatile' stretches (52 signals) it trailed the S&P 500 by 2.7 points over 20 days. That is relevant if this week's slide below the 200-day average sticks.",
+      "Verdict: too early to judge (0 of 30 scored 20-day signals). One to watch: repeat signals such as MRNA and OKTA, each logged twice this week."
+     ]
+    },
+    {
+     "title": "Mean reversion",
+     "bullets": [
+      "Live record: no signals yet. No stock above its 200-day average has been oversold enough (14-day RSI under 30) to trigger it.",
+      "Backtest (358 signals): trailed the S&P 500 by 0.6 points over 20 days, with 45% of signals beating it. As a portfolio it returned 10.5% vs 24.6% for the S&P 500, so it is the weakest backtest in the engine.",
+      "Verdict: too early to judge live. If its first live results match the backtest, it is the leading candidate to adjust or retire."
+     ]
+    },
+    {
+     "title": "Value",
+     "bullets": [
+      "Live record: 11 signals, all from Nov 27, and none new this week. Over 1 day the average lagged the S&P 500 by 1.7 points and only 1 of 11 beat it, though 1-day moves say little about a months-to-years model.",
+      "Best: SNDK, +4.6 points vs the S&P 500 (the ledger is missing its entry price, which needs fixing). Worst: UHS, -4.0 points.",
+      "No backtest. Testing it fairly needs the fundamentals as they stood at each past date, so there is no history to compare with yet.",
+      "Verdict: too early to judge."
+     ]
+    },
+    {
+     "title": "Sector rotation",
+     "bullets": [
+      "Live record: 2 signals. XLY (consumer discretionary, Nov 30) was +0.1 points vs the S&P 500 after 1 day, and XLU (utilities, Dec 3) isn't scored yet. Today's picks are health care, staples and utilities.",
+      "Backtest (134 signals): trailed the S&P 500 by 0.3 points over 20 days and by 1.0 point over 60 days. As a portfolio it returned 9.3% vs 26.8% for the S&P 500, with a shallower worst drop (-14.2% vs -16.2%).",
+      "Its defensive tilt lined up with Friday's rotation into health care and staples, but one day proves nothing.",
+      "Verdict: too early to judge. On the backtest it works more as a cushion than a way to beat the market."
+     ]
+    },
+    {
+     "title": "CAN SLIM",
+     "bullets": [
+      "Live record: 38 signals, the most of any model. Over 1 day (32 scored), the average lagged the S&P 500 by 0.3 points (median -0.6) and 41% of signals beat it.",
+      "This week: 15 adds, including CBOE, TRGP, ANET, NDAQ, and ACN, CAH, FTNT, MPWR, ROP and TXN on Thursday. ROP, ACN and CAH were each logged a second time.",
+      "Best: OKTA (Nov 27), +3.6 points vs the S&P 500. Worst: KDP (Nov 27), -4.4 points.",
+      "No backtest yet. The screen still reads market direction as a rally attempt with no follow-through day, the point where O'Neil's method says to wait on new stock buys.",
+      "Verdict: too early to judge. It should be the first model to reach 30 scored 20-day signals, around the turn of the year."
+     ]
+    },
+    {
+     "title": "Opportunity score 85+",
+     "bullets": [
+      "No stock has scored 85 or higher yet. The top score is ANET at 68, held down by the weak market-direction factor, so there are no signals.",
+      "Verdict: too early to judge."
+     ]
+    },
+    {
+     "title": "Confluence",
+     "bullets": [
+      "Only two signals came from two models on the same day: NUE (Nov 27) and TRGP (Nov 30). They averaged +1.5 points vs the S&P 500 over 1 day, against -0.7 for 51 single-model signals.",
+      "Names now on two lists (CRL, NUE, OKTA, TGT, TRGP) also did better at 1 day, but that partly uses hindsight because the lists are today's. Two cases can't support a conclusion yet."
+     ]
+    },
+    {
+     "title": "Biases to watch",
+     "bullets": [
+      "Small samples: every live figure is a 1-day result on 11 to 32 signals. A 36% or 41% hit rate at 1 day is mostly noise.",
+      "Double counting: 5 repeat entries this week (MRNA and OKTA in Momentum, ROP, ACN and CAH in CAN SLIM) make the record look more independent than it is.",
+      "Survivorship: backtests use today's S&P 500 and Nasdaq-100 members, so stocks that fell out since 2024 are missing. That probably flatters Momentum's backtest most.",
+      "Look-ahead: Value and CAN SLIM correctly have no backtest built from today's fundamentals. Keep it that way until point-in-time data exists.",
+      "Data quality: SNDK's missing entry price shows how one bad row can swing a small average (Value without SNDK lagged the S&P 500 by 2.3 points, not 1.7)."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "title": "AP: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+     "url": "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/"
+    },
+    {
+     "title": "AP via The Business Journal: Wall Street falls as AI stocks slide and U.S. hiring weakens",
+     "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+    },
+    {
+     "title": "Yahoo Finance live: Stock market today, Friday December 4",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    }
+   ],
+   "generated_at": "2026-12-05T00:20:04+00:00"
   }
  },
  "history": [
+  {
+   "date": "2026-12-04",
+   "type": "weekly",
+   "title": "Weekly model review \u00b7 Fri Dec 4",
+   "headline": "Friday's AI selloff erased the week's gains, and after one week of live tracking no model has a single scored 20-day signal, so every verdict is \"too early to judge\". The early 1-day numbers are mostly slightly below the S&P 500.",
+   "file": "2026-12-04-weekly.json"
+  },
   {
    "date": "2026-12-04",
    "type": "close",
@@ -697,5 +805,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-04T23:32:32+00:00"
+ "generated_at": "2026-12-05T00:20:04+00:00"
 }
