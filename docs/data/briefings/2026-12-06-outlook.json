@@ -1,0 +1,183 @@
+{
+ "type": "outlook",
+ "title": "Week Ahead \u00b7 Sun Dec 6",
+ "date": "2026-12-06",
+ "headline": "A widely expected Fed rate hike on Wednesday, November CPI on Thursday and Broadcom's read on AI demand will set the tone this week. The engine's day-9 rally attempt still has no follow-through day, and its strongest setups are outside tech.",
+ "bullets": [
+  "Last week: the S&P 500 ended basically flat (down 0.42 points) after Friday's 1.47% drop to 7,297. A surprise fall in November payrolls (-6,000 vs about +90,000 expected) and a report that OpenAI's revenue is running below plan hit AI chip stocks; Reuters said it could not verify the OpenAI figure.",
+  "Regime and M: the engine reads Stagflation (growth slowing, inflation rising). Market direction is a rally attempt on day 9 with no follow-through day, SPY below its 50- and 200-day averages and 9 distribution days in 25 sessions. O'Neil's rule is to hold off on new stock buys until a follow-through day.",
+  "Fed (Wed 2:00 pm ET): futures priced roughly 92-97% odds of a quarter-point hike to 4.00-4.25% as of Friday. New projections and Chair Warsh's press conference will show how many more hikes officials expect in 2027; futures now price about two.",
+  "November CPI (Thu 8:30 am ET): the Cleveland Fed's nowcast points to core prices up about 0.2% for the month. A hotter number would test the market's 'two more hikes' assumption.",
+  "Broadcom (Wed after close) is the week's AI demand check after its 7.8% drop Friday. Government funding also runs out Friday night; one prediction market put shutdown odds near 16%."
+ ],
+ "sections": [
+  {
+   "title": "Calendar",
+   "bullets": [
+    "Mon Dec 7: NY Fed consumer expectations survey (11 am) and consumer credit (3 pm). Eli Lilly Innovation Day (LLY is on the CAN SLIM list). Toll Brothers reports after the close.",
+    "Tue Dec 8: trade balance and revised Q3 productivity (8:30 am). AutoZone before the open; Synopsys, Casey's and Lululemon after the close. The final scheduled SpaceX IPO lockup release frees a large block of shares (sources differ on the count).",
+    "Wed Dec 9: Fed decision (2 pm) and press conference (2:30 pm). Broadcom and Adobe after the close. Micron's buyback enters its executable phase.",
+    "Thu Dec 10: November CPI and jobless claims (8:30 am). Ciena before the open. Costco after the close; the engine shows COST in a 28-week cup base with a 1,062.22 pivot (O'Neil buy point).",
+    "Fri Dec 11: federal funding deadline. Russell index changes take effect after the close, and Nasdaq-100 annual changes are announced after the close.",
+    "Next week for engine names: Oracle (Dec 14), Accenture (Dec 17, on the research list), Cintas (Dec 17, opportunity score 65.4) and Micron (Dec 17)."
+   ]
+  },
+  {
+   "title": "History says",
+   "bullets": [
+    "Fed rate hike (engine study, n=52): the S&P 500's median move was +0.13% the next day (54% rose), -0.04% after 5 days and +0.52% after 30 days (58% rose). That is weaker than a typical 30-day stretch (+1.87%, 67% rose). Energy (+2.38 pts vs the S&P) and utilities (+1.27) led over 30 days. Limitation: rates and Fed policy differ by era; this is a tendency, not a forecast.",
+    "CPI: the nowcast (about +0.2% core) sits between the engine's 'hot' (0.4%+) and 'cool' (0.1% or less) studies, so neither applies unless the print surprises. Hot prints (n=21): S&P 30-day median +0.42% (52% rose) and small caps -2.87% (30% rose), with health care the best sector (+2.07 vs the S&P). Cool prints (n=67): S&P +2.07% (64% rose), led by industrials. Limitation: the studies use absolute readings, not surprises vs forecasts.",
+    "If a shutdown starts Saturday (n=6, small sample): the S&P's 30-day median was +3.26% with 5 of 6 cases higher, and tech led. Treat six cases as anecdotes, not odds."
+   ]
+  },
+  {
+   "title": "Sectors & themes",
+   "bullets": [
+    "The engine's sector map has technology as the only Lagging sector. Health care, consumer discretionary, utilities, energy, materials, real estate, industrials and communication are Leading; staples and financials are Weakening. Friday fit that pattern: tech fell 3.84% while health care rose 1.57%.",
+    "The average stock is healthier than the index. 65.1% of S&P 500 stocks are above their 50-day average, with 31 new highs vs 2 new lows, even though SPY sits below both of its key averages. The weakness is concentrated in big AI names.",
+    "Health care leadership is broadening. Life sciences tools (CRL, RVTY, A) and biotech (MRNA, BIIB, REGN) are the top two industry groups by relative strength, and the engine flagged 3 health care stocks at 52-week highs.",
+    "AI second-order effects: doubts about AI revenue hit chip suppliers first (Broadcom -7.8%, Arm -10.2% on Friday). If Broadcom's guide holds up, networking names such as ANET get relief. A weak guide would extend the rotation toward defensives and cash-flow names.",
+    "Rates: the 10-year Treasury yield is 5.08% and the 30-year is 5.42% (Dec 3, FRED). A hike plus a firm CPI would keep pressure on high-valuation growth stocks.",
+    "Positioning (CFTC, as of Dec 1, delayed data): speculators' net crude oil position is at the 1st percentile of three years, a crowded short. Crowded shorts can snap back sharply on supply news, which matters for the energy names now Leading."
+   ]
+  },
+  {
+   "title": "Insider buying",
+   "bullets": [
+    "Accenture (ACN) is the only cluster buy in the last 90 days: 2 insiders bought about $3.2M, most recently Oct 26. It reports Dec 17 and carries the engine's top opportunity score (69.2).",
+    "Single buys worth a glance: United Rentals (URI, $150K on Nov 20), a leader in the #3 industry group (trading companies and distributors). The VeriSign and Charles River buys are token-sized and carry little signal."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "TRGP",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On two model lists and sitting at the pivot (O'Neil buy point, 311.43) of a 5-week flat base; energy is a Leading sector.",
+   "case_for": "Q3 adjusted EBITDA (cash earnings before interest, taxes and depreciation) rose 18% to $1.50B on record Permian volumes. Full-year 2026 is guided to at least $6.0B, and management plans a 20% dividend increase for 2027. The $13.3B Kinetik deal adds Delaware Basin gas processing, and Targa expects mid-single-digit accretion to cash flow per share.",
+   "case_against": "The deal lifts leverage to about 4.0x, the top of Targa's own target range, and adds about 17.3M new shares. Growth spending of about $5B squeezed Q3 adjusted free cash flow down 81% to $34M. EBITDA also fell 6% from Q2 on thinner marketing margins, and analyst estimate revisions are net negative. The base is 15% deep, at the loose end for a 'flat' base.",
+   "catalyst": "Fed decision Wed Dec 9; Kinetik deal approvals (close expected Q1 2027).",
+   "risk": "Deal integration and leverage, plus Permian gas price spreads. An unconfirmed market (no follow-through day) means breakouts fail more often."
+  },
+  {
+   "ticker": "OKTA",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "RS 99 and on two model lists; up 8.6% since its Dec 2 Momentum entry, about 10 points ahead of the S&P.",
+   "case_for": "Q3 revenue rose 12% to $834M, beating the $816M estimate. Adjusted EPS was $1.04 vs $0.93 expected, remaining performance obligations (contracted future revenue) rose 17% to $5.02B, and Okta signed its two largest deals ever. Management ties AI agents to more identity security spending.",
+   "case_against": "The Q4 revenue guide ($837-841M) starts below consensus, and 12% growth is modest for a stock near its high. Much of last week's jump came from a sector-wide encryption scare rather than company news, and that can fade. Institutional sponsorship fails the CAN SLIM 'I' test, top holders trimming outnumber those adding 6 to 3, and the engine's risk/reward factor is weak (41).",
+   "catalyst": "No company event this week; moves with cybersecurity sentiment and the Fed.",
+   "risk": "A reversal in the cybersecurity group or a rate-driven selloff in software multiples."
+  },
+  {
+   "ticker": "ANET",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "CAN SLIM tier A (score 90) and the engine's #2 opportunity score (68.5), 9.5% off its high in the #7 industry group.",
+   "case_for": "Q3 revenue jumped 58.5% to $3.66B, ahead of the $3.3B guide. Non-GAAP EPS was $1.20 vs $1.08 expected, and the Q4 guide is $3.9-4.0B. Arista supplies the networking inside AI data centers and recently joined the S&P 100.",
+   "case_against": "AI spending sentiment just cracked, and tech is the engine's only Lagging sector. A few cloud giants make up a large share of revenue, so one customer's pullback hurts. Gross margin slipped to 64.0% from 65.2%, and short interest rose 35% in a month, from a low base. It is down 1.4% since its Dec 2 CAN SLIM entry.",
+   "catalyst": "Broadcom earnings Wed Dec 9 and Ciena Thu Dec 10 (AI networking read-through).",
+   "risk": "Another leg down in AI names if Broadcom's guide disappoints."
+  },
+  {
+   "ticker": "ACN",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "Top opportunity score (69.2), the only insider cluster buy, and earnings Dec 17.",
+   "case_for": "Fiscal Q4 revenue was $18.68B, up 7% in local currency and above its guide. Bookings were $22.17B (book-to-bill 1.2, meaning new orders outpaced revenue), with a record 141 deals of $100M+. Two insiders bought about $3.2M of stock in October, and the stock is up 2.8% since its Dec 3 CAN SLIM entry.",
+   "case_against": "Fiscal 2027 guidance is only 3-6% local-currency growth. One analyst estimates that about half of revenue comes from systems integration and app development, the work AI tools may shrink. The stock fell about 32% in 2026 before its October jump, analyst revisions are net negative, and the engine scores its fundamentals only 57/100.",
+   "catalyst": "Q1 fiscal 2027 earnings Dec 17 (time TBA).",
+   "risk": "An earnings gap either way; AI disruption to the consulting model."
+  },
+  {
+   "ticker": "CRL",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On two model lists, RS 98, a leader of the #1 industry group (life sciences tools) and 3.4% off its high.",
+   "case_for": "Q3 organic revenue (excluding sold businesses) rose 4.7%, and non-GAAP EPS of $3.09 beat the $2.97 estimate. Full-year EPS guidance rose to $11.35-11.55, the organic growth outlook rose to at least 1.5%, and safety-testing bookings ran ahead of revenue (book-to-bill above 1).",
+   "case_against": "Reported revenue still fell 2.2% after divestitures, and price increases won't help until the second half of 2027. Short interest of 7.0% is the highest on the engine's list, and institutional sponsorship fails the CAN SLIM test. The stock is up about 15% since its last report, so a lot of good news may be priced in. Long term, the push toward non-animal testing methods threatens its core research-models business, even though the company is investing in alternatives.",
+   "catalyst": "No scheduled event this week; health care leadership and biotech funding headlines.",
+   "risk": "A rotation out of health care if a cool CPI print revives growth stocks, and biotech customers cutting R&D budgets."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Stock Market Week Ahead (Dec 7-11) - Regards of Wall Street",
+   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+  },
+  {
+   "title": "The Week Ahead: Fed Decision, Nov CPI, Broadcom - TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262336404-week-ahead-fed-decision-nov-cpi-broadcom-earnings-micron-buyback-spacex-lockup-tradingkey"
+  },
+  {
+   "title": "Stocks to watch in the week ahead: Dec 7-11 - Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001"
+  },
+  {
+   "title": "How major US stock indexes fared Friday 12/4/2026 (AP) - La Nacion",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
+  },
+  {
+   "title": "U.S. stocks close lower - The Star (Xinhua)",
+   "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"
+  },
+  {
+   "title": "Fed December 2026 meeting preview - money365",
+   "url": "https://www.money365.market/articles/fed-december-2026-meeting-preview"
+  },
+  {
+   "title": "Targa to acquire Kinetik - SEC 8-K Ex. 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526481017/d77030dex991.htm"
+  },
+  {
+   "title": "Targa Q3 2026 results - SEC 8-K Ex. 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526448401/trgp-ex99_1.htm"
+  },
+  {
+   "title": "Targa to buy Kinetik for $13.3B - OilPrice",
+   "url": "https://oilprice.com/Company-News/Targa-to-Buy-Kinetik-for-133-Billion-in-Permian-Gas-Megadeal.amp.html"
+  },
+  {
+   "title": "Okta Q3 revenue $834M; guide drops stock - AI Weekly",
+   "url": "https://aiweekly.co/alerts/okta-q3-revenue-834m-ai-customers-double-guide-drops-stock-8"
+  },
+  {
+   "title": "Okta Q3 deep dive - StockStory",
+   "url": "https://stockstory.org/us/stocks/nasdaq/okta/news/earnings-call/okta-q3-cy2026-deep-dive-large-enterprise-and-ai-product-traction-offset-by-cautious-outlook"
+  },
+  {
+   "title": "Arista Networks Q3 2026 results - Business Wire via Morningstar",
+   "url": "https://www.morningstar.com/news/business-wire/20261103862513/arista-networks-inc-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "title": "Arista Q3 2026 - 24/7 Wall St.",
+   "url": "https://247wallst.com/cards/arista-networks-q3-2026-earnings-anet-01m6hm6v5atgmt0qczy1xw4ymp"
+  },
+  {
+   "title": "Accenture Q4 FY2026 results - SEC 8-K exhibit",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000037/q4fy26earnings8-kexhibit.htm"
+  },
+  {
+   "title": "Accenture record big-ticket bookings - Benzinga via Webull",
+   "url": "https://www.webull.com/news/15672916112983040"
+  },
+  {
+   "title": "Charles River Q3 2026 - 24/7 Wall St.",
+   "url": "https://247wallst.com/cards/charles-river-laboratories-q3-2026-earnings-crl-01m6k7m9nt1q5rpfnkj9bzwfkp"
+  },
+  {
+   "title": "Charles River Q3 deep dive - StockStory",
+   "url": "https://stockstory.org/us/stocks/nyse/crl/news/earnings-call/crl-q3-2026-deep-dive-market-reacts-to-softer-year-on-year-sales-despite-margin-gains"
+  }
+ ],
+ "generated_at": "2026-12-06T22:47:56+00:00"
+}
