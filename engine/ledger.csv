@@ -65,3 +65,4 @@ date,model,ticker,entry,score,ret1,ret5,ret20,ret60,ex1,ex5,ex20,ex60
 2026-12-04,momentum,SWK,109.58,68.2,,,,,,,,
 2026-12-04,meanrev,MSFT,450.0,72.8,,,,,,,,
 2026-12-04,sector,XLY,119.95,7.6,,,,,,,,
+2026-12-04,value,UHS,178.05,92.4,,,,,,,,
