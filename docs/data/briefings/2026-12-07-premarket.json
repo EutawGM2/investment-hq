@@ -1,0 +1,159 @@
+{
+ "type": "premarket",
+ "title": "Premarket \u00b7 Mon Dec 7",
+ "date": "2026-12-07",
+ "headline": "Tech futures slip again as Nvidia falls on a delayed quarterly filing, so the engine's day-9 rally attempt opens in a Fed-and-CPI week with the engine's two-model names sitting outside chips.",
+ "bullets": [
+  "Futures early: Nasdaq-100 about -0.3% to -0.4%, S&P 500 flat, Dow about +0.1% to +0.2%. Nvidia is down about 4% premarket after delaying its 10-Q and flagging weaknesses in its financial-reporting controls. Oil is firmer (WTI near $83) and the 10-year yield is near 5.0%.",
+  "Calendar: only consumer credit today (3 p.m. ET). The week's big three: the Fed decision Wednesday (a 25 bp hike to 4.00%-4.25% is widely expected), November CPI Thursday, and Broadcom and Adobe earnings Wednesday night.",
+  "M read: the engine still has a rally attempt (day 9 as of Friday) with no follow-through day, SPY below both its 50- and 200-day averages and 9 distribution days in 25 sessions. O'Neil's lean is to wait for a follow-through day before new stock buys.",
+  "Overnight engine flags: earnings-acceleration alerts on SWK, ABBV, PSX, FTV and LUV. New signals as of Friday: SWK (Momentum), MSFT (Mean reversion), UHS (Value), XLY (Sector rotation).",
+  "Macro: the engine's regime is still Stagflation (payrolls -6k in November, CPI 4.1% y/y in October). Its sector map has tech as the only Lagging sector, which fits Friday's chip selloff."
+ ],
+ "sections": [
+  {
+   "title": "Today's catalysts",
+   "bullets": [
+    "No earnings today for engine research names. AutoZone reports Tuesday before the open; Casey's and Synopsys Tuesday after the close.",
+    "Today's only scheduled release is consumer credit (3 p.m. ET). Revised productivity comes Tuesday at 8:30 a.m. ET.",
+    "Wednesday: Fed decision at 2 p.m. ET, Chair Warsh's press conference at 2:30. Engine event study on Fed rate hikes (n=52): the S&P 500's median move was +0.13% the next day (54% rose) and +0.52% over 30 days (58% rose), with energy and utilities the best sectors over 30 days. A historical tendency, not a forecast; hikes happened in very different regimes.",
+    "Thursday: November CPI at 8:30 a.m. ET. Engine studies: after a hot core print (n=21) the S&P 500's 30-day median was +0.42% (52% rose); after a cool one (n=67) it was +2.07% (64% rose). The hot-print sample is small.",
+    "Index change: Cheniere Energy and Roivant join the S&P 500 before the open on Dec 21, replacing Mosaic and Alexandria Real Estate."
+   ]
+  },
+  {
+   "title": "Engine status",
+   "bullets": [
+    "Engine data is from Sunday evening's run, reflecting Friday's close. All steps reported ok."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "TRGP",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On two model lists and sitting at the pivot of a 5-week flat base (0.2% below it, in the buy zone per the engine).",
+   "case_for": "Q3 revenue rose 35% to $5.6B and adjusted EBITDA 18% to $1.5B on record Permian volumes (+14%). Full-year EBITDA guide is now at least $6.0B and it plans a 20% dividend increase for 2027. Energy is a Leading sector on the engine's map.",
+   "case_against": "The $13.3B Kinetik deal (about half paid in stock, ~17M new shares) lifts leverage to about 4x at close and synergies were not quantified. Q3 free cash flow fell about 81% and EBITDA dipped from Q2. The base is 15% deep, loose for a flat base.",
+   "catalyst": "Kinetik deal close expected Q1 2027; Fed decision Dec 9 (rate-sensitive, high-payout stock).",
+   "risk": "Deal-integration and leverage risk; natural gas and NGL price swings; M not confirmed."
+  },
+  {
+   "ticker": "OKTA",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "RS 99, 1.6% off its high; up 8.6% since its Momentum entry on Dec 2, and a beneficiary of the encryption/security bid.",
+   "case_for": "Q3 FY27 revenue rose 12% to $834M, adjusted EPS $1.04 vs $0.82, and current backlog (cRPO) growth sped up to 15%. Net retention improved to 109% and the full-year outlook was raised again.",
+   "case_against": "Its own Q4 guide is softer: cRPO growth slows to 12-13% and operating margin dips to 24-25% from 27%. Part of the EPS gain came from a lower tax rate, buybacks slowed, and AI-agent revenue is still immaterial. The run after the encryption headlines looks crowded; 13F top holders trimming outnumber adders 6 to 3.",
+   "catalyst": "No dated catalyst; trades with the security-software group.",
+   "risk": "Extended after a sharp run; growth-stock pressure if Wednesday's dot plot reads hawkish."
+  },
+  {
+   "ticker": "TGT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "At a new high with RS 96; consumer discretionary just moved into Leading on the engine's sector map.",
+   "case_for": "Q3 sales rose 7.1% to $27.1B with comparable sales +5.6%, driven by more store traffic (+5.0%) and digital (+9.8%). It raised its full-year sales and EPS outlook.",
+   "case_against": "About $0.50 of the $2.65 Q3 EPS came from one-time tariff refunds; underlying EPS growth was roughly 21%, not 49%. The engine fails it on the A (3-year EPS growth about 11%). Analysts lean Hold (17 Buy / 24 Hold / 3 Sell). Expense rate rose.",
+   "catalyst": "Holiday sales updates; CPI Thursday (consumer spending read).",
+   "risk": "Refund-flattered earnings will be hard to lap in 2027; a weakening jobs market hits discretionary spending."
+  },
+  {
+   "ticker": "CRL",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "RS 98 and a leader of the engine's #1 industry group (Life Sciences Tools), 3.4% off its high.",
+   "case_for": "Q3 adjusted EPS rose about 27% to $3.09 and beat estimates; organic growth reached 4.7%, its second straight positive quarter, and margin rose 3.3 points. It raised its EPS and organic growth guidance. Health care is Leading on the engine's map.",
+   "case_against": "Reported revenue still fell 2.2% (divestitures), and its research-models business shrank. The engine fails it on the I (institutional sponsorship) and it has no 3-year EPS record. Short interest is the highest of the research names at 7% of float. Recovery relies on biotech funding staying open.",
+   "catalyst": "No dated catalyst; credit agreement amended Dec 4 (8-K).",
+   "risk": "A turnaround story: one soft bookings quarter could reverse the move."
+  },
+  {
+   "ticker": "SWK",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "New Momentum signal Friday (entry 109.58) plus an earnings-acceleration alert overnight; RS 95.",
+   "case_for": "Q3 organic sales rose 4% on 6% volume growth, Tools & Outdoor margin jumped 5.2 points to 17%, and it raised full-year adjusted EPS to $5.95-6.25 and free cash flow to $1.0-1.2B.",
+   "case_against": "Much of the margin jump came from tariff refunds (about 4.3 points of gross margin, about $0.67 of EPS), which will not repeat. Engineered Fastening is weak on autos, price was -2%, and 3-year EPS growth is negative (-17%). Analysts lean Hold (7 Buy / 14 Hold). 6.7% off its high and not in a base.",
+   "catalyst": "Housing and rate signals from the Fed on Wednesday.",
+   "risk": "Cyclical, rate-sensitive name in a Stagflation regime with 5% 10-year yields."
+  },
+  {
+   "ticker": "ANET",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "Tier A CAN SLIM (score 90) with the strongest fundamental factor among the top opportunity scores (68.5).",
+   "case_for": "Q3 revenue rose 58.5% to $3.66B, its fastest growth since the IPO, with adjusted EPS $1.20 vs $0.77. It guided Q4 revenue to $3.9-4.0B with operating margin near 49%. Analysts are 35 Buy / 1 Hold.",
+   "case_against": "It sits in the engine's only Lagging sector (tech), 9.5% off its high, after last week's AI-hardware selloff and today's Nvidia filing delay. Gross margin slipped, inventory jumped to $3.2B, a few hyperscalers drive most sales, and short interest rose 35% in a month.",
+   "catalyst": "Broadcom earnings Wed Dec 9 after the close (AI networking demand read-through).",
+   "risk": "Highest beta to the AI trade among the list; a weak Broadcom guide could hit it hard."
+  }
+ ],
+ "sources": [
+  {
+   "title": "TipRanks: Stock Market Today, Dec. 7",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report"
+  },
+  {
+   "title": "STL.News: Stock Market Today Update, Dec 7, 7:30 AM ET",
+   "url": "https://www.stl.news/stock-market-today-update-december-7-2026-730-am-et/"
+  },
+  {
+   "title": "Reuters via Kitco: Wall St Week Ahead, Fed outlook",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+  },
+  {
+   "title": "Targa / Kinetik merger release (SEC 8-K Ex. 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526481017/d77030dex991.htm"
+  },
+  {
+   "title": "Targa Q3 2026 results (SEC 8-K Ex. 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526448401/trgp-ex99_1.htm"
+  },
+  {
+   "title": "Bloomberg via Energy Connects: Targa seals Kinetik deal",
+   "url": "https://www.energyconnects.com/news/oil/2026/november/targa-seals-133-billion-deal-for-pipeline-operator-kinetik/"
+  },
+  {
+   "title": "Okta Q3 FY27 results (Panabee)",
+   "url": "https://www.panabee.com/news/okta-earnings-q3-2027"
+  },
+  {
+   "title": "Okta Q4 outlook analysis (Finviz)",
+   "url": "https://finviz.com/news/428918/okta-edges-past-the-whisper-and-raises-again-but-a-softer-q4-crpo-and-margin-outlook-complicates-a-crowded-rally"
+  },
+  {
+   "title": "Target Q3 2026 earnings release",
+   "url": "https://corporate.target.com/press/releases/2026/11/target-corporation-reports-third-quarter-earnings"
+  },
+  {
+   "title": "Stanley Black & Decker Q3 2026 results (SEC 8-K Ex. 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000093556/000009355626000036/ex991q32026.htm"
+  },
+  {
+   "title": "Charles River Q3 2026 (24/7 Wall St.)",
+   "url": "https://247wallst.com/cards/charles-river-laboratories-q3-2026-earnings-crl-01m6k7m9nt1q5rpfnkj9bzwfkp"
+  },
+  {
+   "title": "Charles River organic growth (BioSpectrum)",
+   "url": "https://www.biospectrumasia.com/company-results/29/28645/birgit-girshick-puts-charles-rivers-recovery-in-focus-as-organic-growth-reaches-4-7.html"
+  },
+  {
+   "title": "Arista Q3 2026 results (SEC 8-K Ex. 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001596532/000159653226000252/ex991q326-earningsrelease.htm"
+  }
+ ],
+ "generated_at": "2026-12-07T13:51:24+00:00"
+}
