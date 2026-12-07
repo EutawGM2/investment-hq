@@ -1,0 +1,75 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Mon Dec 7",
+ "date": "2026-12-07",
+ "headline": "Tesla's 10% drop after it ended merger talks with SpaceX and a second straight day of chip selling pulled the S&P 500 down 1% two days before an expected Fed hike, while a software selloff hit two of the Momentum model's newest names, Okta and CrowdStrike, about 8% each.",
+ "bullets": [
+  "S&P 500 fell 1.0% to 7,222.54, the Nasdaq 1.5% to 23,826 and the Dow 0.7% to 50,421; the Russell 2000 (small caps) lost about 1.8%. The VIX (fear gauge) rose about 7% to near 23, and the 10-year Treasury yield held near 5.0%.",
+  "Drivers: Tesla fell 10.4% after its special committee and SpaceX's could not agree on merger terms. Nvidia dropped 5.7% after disclosing a late quarterly filing and weaknesses in its internal controls; the chip index (SOX) lost about 4% after Friday's 6.4% slide, with Micron down 6.7% and SanDisk 11.4%.",
+  "O'Neil read: the rally attempt (day 9 as of Friday's engine run) still has no follow-through day. A 1% drop is a distribution day (heavy institutional selling) only if volume beat Friday's; one closing recap called volume light, so it may not count. The engine's run will confirm.",
+  "Sectors: communication services was the only S&P sector to rise (Meta up about 4%); tech, industrials and consumer discretionary each fell about 2.2%. Software and cybersecurity fell hard with no company news, and crypto-linked Coinbase gained 7.9%.",
+  "Engine data was late: the evening run had not posted by publish time, so model lists and the signal ledger below are as of Friday's close."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "No new entries for today's session yet; the evening engine run has not posted. Friday's adds were Stanley Black & Decker (Momentum), Microsoft (Mean reversion), Universal Health Services (Value) and consumer discretionary XLY (Sector rotation).",
+    "Rough first day for the sector model's newest pick: consumer discretionary was among the three worst sectors (about -2.2%), dragged by Tesla.",
+    "Momentum's software cluster took the hit: Okta fell 8.6% and CrowdStrike 8.2%, alongside Zscaler (-7.8%), with no company-specific news. That is the main risk of a momentum list heavy in one theme.",
+    "The Value list's SanDisk fell 11.4% with memory stocks, a reminder that a low valuation does not shield a stock from a sector selloff.",
+    "Two-model names unchanged: Charles River, Okta, Stanley Black & Decker, Target and Targa Resources (Momentum + CAN SLIM)."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "Through Friday's close the best live entries were Okta (Momentum, +8.6% since Dec 2) and Fortinet (CAN SLIM, +8.3% since Dec 3); the weakest were Monolithic Power (CAN SLIM, -8.1%) and Texas Instruments (CAN SLIM, -4.2%).",
+    "Okta's 8.6% drop today likely puts it slightly below its Dec 2 entry price, erasing the ledger's best gain; CrowdStrike (Momentum, entered Dec 3) was already about flat before today.",
+    "Every model is still 'collecting data' with zero scored 20-day signals; any short horizons that came due today will be scored when the engine posts.",
+    "Eli Lilly (CAN SLIM, opportunity score 65) held an investor day: reports say its next-generation obesity drug retatrutide beat Zepbound head to head and it announced a $30 billion buyback and a 15% dividend increase. The stock was roughly flat; the case against is that much of the good news may already be in a stock up sharply this year."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "No engine research names reported tonight. The next engine-calendar reports are AutoZone (Tue before the open) and Synopsys and Casey's (Tue after the close).",
+    "CoreWeave priced a $3 billion stock offering at $60 a share (down 5.7% today); new share sales by AI cloud firms are another sign that AI-infrastructure funding is getting harder.",
+    "Nvidia's delayed quarterly filing is due by Wednesday. Whether it arrives cleanly matters for the whole chip group, including suppliers on engine lists.",
+    "Exchanges: one source reports today was the first session of 23-hour, five-day trading at Nasdaq and NYSE Arca. Longer hours and higher volatility tend to lift trading volume, a tailwind for exchange operators Cboe and Nasdaq, both on the CAN SLIM list."
+   ]
+  },
+  {
+   "title": "Tomorrow and this week",
+   "bullets": [
+    "Tuesday: AutoZone before the open; Synopsys, Casey's and GameStop after the close.",
+    "Wednesday: Fed decision at 2:00 PM ET with new projections and a 2:30 press conference; a quarter-point hike to 4.00-4.25% is fully priced. Broadcom, Adobe and Lululemon report after the close.",
+    "History says: in the week after 52 past Fed hikes, the S&P 500's 5-day median move was about flat (-0.04%), up only 46% of the time. A historical tendency, not a forecast; hiking while payrolls shrink is rare in that sample.",
+    "Thursday: November CPI at 8:30 AM ET (inflation is near 4% per the engine's macro data); Ciena before the open, Costco after the close."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Library: US markets closing report, Nasdaq falls 1.5% as Tesla and chipmakers slide ahead of the Fed (Dec 7)",
+   "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
+  },
+  {
+   "title": "Vista Partners: Daily market summary for Monday, December 7, 2026",
+   "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+  },
+  {
+   "title": "StockTitan: Stock market today live, December 7, 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
+  },
+  {
+   "title": "Investrade: Market review, December 7, 2026",
+   "url": "https://investrade.com/market-review-december-07-2026/"
+  },
+  {
+   "title": "StockTitan: Sector performance",
+   "url": "https://www.stocktitan.net/sector-performance"
+  }
+ ],
+ "generated_at": "2026-12-07T23:33:46+00:00"
+}
