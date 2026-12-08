@@ -1,0 +1,150 @@
+{
+ "type": "premarket",
+ "title": "Premarket \u00b7 Tue Dec 8",
+ "date": "2026-12-08",
+ "headline": "Futures bounce as chipmakers steady after Nvidia's four-day slide, but the engine's day-10 rally attempt still has no follow-through day going into Wednesday's expected Fed hike and Thursday's CPI.",
+ "bullets": [
+  "Futures: S&P 500 up about 0.4-0.55% and Nasdaq-100 up 0.7-0.9% premarket as chips rebound. That follows Monday's 1% S&P drop to its lowest close since Nov 25. Nvidia's delayed quarterly filing is due by Wednesday.",
+  "Calendar: the Fed's two-day meeting starts today. Futures price about a 95% chance of a quarter-point hike Wednesday afternoon, with new projections. November CPI comes Thursday at 8:30 AM ET.",
+  "M read (market direction): rally attempt day 10 with SPY below its 50- and 200-day averages and 8 distribution days (heavy-volume down days) in 25 sessions. No follow-through day yet, so O'Neil's lean is to hold off on new stock buys.",
+  "Engine overnight: Momentum added Humana (HUM) and Host Hotels (HST); CAN SLIM added SharkNinja (SN), Roper (ROP) and Arthur J. Gallagher (AJG). The sector model added utilities (XLU), so its three picks are all defensive: health care, staples, utilities.",
+  "Breadth is thin: only 26.5% of S&P 500 stocks rose Monday. Engine risk flags: CrowdStrike (CRWD) is 10% and Fidelity National Information Services (FIS) 9% below their signal entries."
+ ],
+ "sections": [
+  {
+   "title": "Today's catalysts",
+   "bullets": [
+    "Fed decision Wed afternoon: a 25 bp hike is the clear favorite (CME FedWatch about 95%), plus the final 2026 dot plot. The engine's macro regime still reads stagflation: core PCE 3.26%, payrolls -6k in November, 10-yr yield about 5%.",
+    "History says (Fed hikes, n=52): S&P 500 median +0.13% the next day (54% rose), -0.04% after 5 days (46% rose), +0.52% after 30 days (58% rose). Energy and utilities led over 30 days. This is a historical tendency, not a forecast, and it spans very different rate cycles.",
+    "CPI Thursday: previews see lower gasoline pulling headline prices down (one survey shows a 0.1% monthly dip) while core stays firm. History: hot core prints (n=21, small sample) gave a median -0.05% next day, 48% up. Cool prints (n=67) gave +0.16%, 64% up, and +2.07% after 30 days.",
+    "Earnings: AutoZone (AZO) before the open (EPS est. 35.58). Synopsys (SNPS, est. 4.21) after the close is a read on chip-design spending; Casey's (CASY, est. 5.96) also reports tonight. None is on an engine model list. Broadcom and Adobe report Wednesday night.",
+    "Today's data is minor: NFIB small-business optimism and the final Q3 productivity revision."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "SN",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Top CAN SLIM score (tier A, 90), relative strength 99, at a new high; newest CAN SLIM entry (Dec 7).",
+   "case_for": "Q3 sales rose 21% to $1.98B and adjusted EPS rose 56% to $2.34 with adjusted operating margin up to 21.5% from 17.7%. Full-year outlook raised (sales +18-19%, adjusted EPS $6.65-6.75). The engine flags analysts turning more bullish, and top 13F holders adding outnumber trimmers 8 to 2.",
+   "case_against": "Short interest is 11.9% of float, the highest on the screen. Inventory is up 42.5% since year-end and 9-month operating cash flow was only $107M, so growth is eating cash. GAAP margins were flattered by one-time tariff refunds. It's a consumer-gadget maker at a high in a stagflation regime with no follow-through day.",
+   "catalyst": "No scheduled event; next earnings not on the engine calendar.",
+   "risk": "Tariff rates (guidance assumes 10-12.5%) and a consumer slowdown."
+  },
+  {
+   "ticker": "TGT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Relative strength 97 at a new high; CAN SLIM tier B because 3-year EPS growth is weak.",
+   "case_for": "Q3 comparable sales +5.6% with traffic +5.0% and digital +9.8%; sales +7.1% to $27.1B. EPS of $2.65 beat the roughly $2.07 consensus, and full-year sales growth was raised to about 6%.",
+   "case_against": "$0.50 of the $2.65 was one-time tariff refunds; without them EPS grew about 21%. Shares were already up over 60% this year at the report, so expectations are high. Capex rises to $5-6B in 2027, and the 3-year earnings record fails O'Neil's 'A' test.",
+   "catalyst": "Holiday sales trends; no scheduled report.",
+   "risk": "Holiday spending in a high-inflation, weak-jobs economy."
+  },
+  {
+   "ticker": "TRGP",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On two model lists; opportunity score 64.3 with a top technical score (100).",
+   "case_for": "Record Permian gas volumes (+14% y/y) drove adjusted EBITDA up 18% to $1.50B. 2026 EBITDA outlook raised to at least $6.0B, and Targa plans a 20% dividend increase for 2027 ($6.00 a year).",
+   "case_against": "The $13.3B cash-and-stock Kinetik deal announced Nov 30 adds integration and debt risk on top of 3.4x leverage. Adjusted free cash flow fell 81% to $34M on heavy building, and EBITDA dipped 6% from Q2 as marketing gains faded. Analysts' net revisions are -2 (engine).",
+   "catalyst": "Kinetik deal approvals and financing (no date yet).",
+   "risk": "Energy prices (speculator positioning in crude is at a 3-year low) and deal execution."
+  },
+  {
+   "ticker": "CRL",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Relative strength 98; a leader of the engine's #1 industry group (Life Sciences Tools).",
+   "case_for": "Q3 adjusted EPS +27% to $3.09, beating about $2.97; organic revenue +4.7% and adjusted operating margin 23.0% (+3.3 points). Full-year adjusted EPS outlook raised to $11.35-11.55, and drug-safety bookings rose.",
+   "case_against": "Reported revenue fell 2.2% after divestitures, and research-models sales shrank organically. GAAP EPS was inflated by a $5.06 one-time tax benefit. It fails CAN SLIM's 'I' (institutional sponsorship) test, short interest is 7.0% of float, and a newly proposed convertible note offering (Dec 4 filing) can dilute shareholders.",
+   "catalyst": "Pricing and terms of the convertible notes.",
+   "risk": "Biotech R&D budgets and research-animal supply."
+  },
+  {
+   "ticker": "SWK",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Relative strength 96; Momentum entry Dec 4 at 109.58, up 0.33% (1.28 points ahead of the S&P 500).",
+   "case_for": "Q3 adjusted EPS $2.31 vs $1.43 a year ago, organic sales +4% on 6% volume growth, and free cash flow $585M vs $155M. Full-year adjusted EPS outlook raised to $5.95-6.25 with a new $1B buyback.",
+   "case_against": "About $0.67 a share of Q3 EPS and about 4.3 points of gross margin came from one-time tariff refunds. Reported sales fell 1% and prices fell 2%. 3-year EPS growth is negative (-17%), and most analysts rate it a hold (7 buy, 14 hold). Tools and DIY demand is sensitive to 5% Treasury yields.",
+   "catalyst": "No scheduled event.",
+   "risk": "Tariff and trade rulings; housing activity under high rates."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance: Stock market today, Dec 8",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+  },
+  {
+   "title": "TipRanks: Markets focus on the Fed's rate decision",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-8-markets-focus-on-feds-interest-rate-decision"
+  },
+  {
+   "title": "JBizNews: Stock futures rise as Fed begins two-day meeting",
+   "url": "https://jbiznews.com/stock-futures-rise-as-fed-begins-two-day-meeting/"
+  },
+  {
+   "title": "Eurasia Business News: Futures rise before the Fed meeting",
+   "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
+  },
+  {
+   "title": "Continuum Economics: November CPI preview",
+   "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+  },
+  {
+   "title": "Dow Jones via Morningstar: Data week ahead",
+   "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
+  },
+  {
+   "title": "SharkNinja Q3 2026 results",
+   "url": "https://www.morningstar.com/news/business-wire/20261104916217/sharkninja-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "Target Q3 2026 earnings",
+   "url": "https://corporate.target.com/news-features/article/2026/11/q3-2026-earnings"
+  },
+  {
+   "title": "Fast Company: Target earnings",
+   "url": "https://fastcompany.com/91644799/target-earnings-sales-rise-tariff-refunds-help-as-tgt-stock-soars"
+  },
+  {
+   "title": "Targa Resources Q3 2026 results",
+   "url": "https://finviz.com/news/416553/targa-resources-corp-reports-third-quarter-2026-financial-results-and-announces-expectation-for-a-20-increase-to-its-2027-common-dividend"
+  },
+  {
+   "title": "Earnings Whispers: Targa Q3 analysis",
+   "url": "https://finviz.com/news/417919/targa-beats-as-record-permian-volumes-drive-fourth-2026-outlook-upgrade-but-fading-marketing-gains-and-higher-capex-temper-the-quarter"
+  },
+  {
+   "title": "Offshore Technology: Targa-Kinetik $13.3B deal",
+   "url": "https://www.offshore-technology.com/news/targa-kinetik-13-3bn-acquisition/"
+  },
+  {
+   "title": "Charles River Q3 2026 results",
+   "url": "https://finviz.com/news/415268/charles-river-laboratories-announces-third-quarter-2026-results"
+  },
+  {
+   "title": "24/7 Wall St: Charles River Q3",
+   "url": "https://247wallst.com/cards/charles-river-laboratories-q3-2026-earnings-crl-01m6k7m9nt1q5rpfnkj9bzwfkp"
+  },
+  {
+   "title": "Stanley Black & Decker Q3 2026 results",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261104ne88236/stanley-black-decker-reports-3q-2026-results"
+  }
+ ],
+ "generated_at": "2026-12-08T13:50:36+00:00"
+}
