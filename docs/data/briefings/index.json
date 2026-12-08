@@ -335,78 +335,94 @@
   },
   "close": {
    "type": "close",
-   "title": "Close \u00b7 Mon Dec 7",
-   "date": "2026-12-07",
-   "headline": "Tesla's 10% drop after it ended merger talks with SpaceX and a second straight day of chip selling pulled the S&P 500 down 1% two days before an expected Fed hike, while a software selloff hit two of the Momentum model's newest names, Okta and CrowdStrike, about 8% each.",
+   "title": "Close \u00b7 Tue Dec 8",
+   "date": "2026-12-08",
+   "headline": "A software and cybersecurity rebound lifted the S&P 500 0.5% and the Nasdaq 0.8% the day before an expected Fed hike. That falls short of a follow-through day, but engine names Fortinet and Okta each jumped about 10%.",
    "bullets": [
-    "S&P 500 fell 1.0% to 7,222.54, the Nasdaq 1.5% to 23,826 and the Dow 0.7% to 50,421; the Russell 2000 (small caps) lost about 1.8%. The VIX (fear gauge) rose about 7% to near 23, and the 10-year Treasury yield held near 5.0%.",
-    "Drivers: Tesla fell 10.4% after its special committee and SpaceX's could not agree on merger terms. Nvidia dropped 5.7% after disclosing a late quarterly filing and weaknesses in its internal controls; the chip index (SOX) lost about 4% after Friday's 6.4% slide, with Micron down 6.7% and SanDisk 11.4%.",
-    "O'Neil read: the rally attempt (day 9 as of Friday's engine run) still has no follow-through day. A 1% drop is a distribution day (heavy institutional selling) only if volume beat Friday's; one closing recap called volume light, so it may not count. The engine's run will confirm.",
-    "Sectors: communication services was the only S&P sector to rise (Meta up about 4%); tech, industrials and consumer discretionary each fell about 2.2%. Software and cybersecurity fell hard with no company news, and crypto-linked Coinbase gained 7.9%.",
-    "Engine data was late: the evening run had not posted by publish time, so model lists and the signal ledger below are as of Friday's close."
+    "S&P 500 rose 0.48% to 7,257, the Dow 0.63% to 50,739 (ending a 3-day losing streak) and the Nasdaq 0.84% to 24,026. The Russell 2000 (small caps) slipped 0.3%. The VIX (fear gauge) eased about 6% to near 21.8.",
+    "Drivers: cybersecurity stocks surged (the BUG ETF up about 5-6%) and software bounced, with Microsoft up about 4%. Chips stayed soft, with Nvidia slightly lower. Cable jumped after AT&T warned of lighter broadband additions: Charter +11.5%, Comcast +8.5%.",
+    "O'Neil read: not a follow-through day. The S&P's 0.5% gain is well short of the 1.25% bar, so the rally attempt (day 10 in the engine's last run) still lacks confirmation. An up day can't be a distribution day.",
+    "Sectors: communication services (+1.7%) and tech (+1.5%) led; materials (-1.1%) and utilities (-1.0%) lagged. That hurt two engine picks: utilities is the sector model's newest addition, and materials is 'Leading' on its sector map.",
+    "Engine data is late: the evening run had not posted by publish time, so model lists and the ledger below are as of Monday's close."
    ],
    "sections": [
     {
      "title": "New signals today",
      "bullets": [
-      "No new entries for today's session yet; the evening engine run has not posted. Friday's adds were Stanley Black & Decker (Momentum), Microsoft (Mean reversion), Universal Health Services (Value) and consumer discretionary XLY (Sector rotation).",
-      "Rough first day for the sector model's newest pick: consumer discretionary was among the three worst sectors (about -2.2%), dragged by Tesla.",
-      "Momentum's software cluster took the hit: Okta fell 8.6% and CrowdStrike 8.2%, alongside Zscaler (-7.8%), with no company-specific news. That is the main risk of a momentum list heavy in one theme.",
-      "The Value list's SanDisk fell 11.4% with memory stocks, a reminder that a low valuation does not shield a stock from a sector selloff.",
-      "Two-model names unchanged: Charles River, Okta, Stanley Black & Decker, Target and Targa Resources (Momentum + CAN SLIM)."
+      "No new entries for today's session yet; they will appear when the evening engine run posts. Monday's adds (Humana, Host Hotels, SharkNinja, Roper, Arthur J. Gallagher, utilities XLU) were covered in this morning's briefing.",
+      "Gallagher (AJG, CAN SLIM since Dec 7): one closing recap listed it down about 23% after hours. We found no company news to explain it, so treat it as unconfirmed until tomorrow's open. The bear case was already building: weaker commercial insurance pricing, a trimmed brokerage growth outlook, and several analyst downgrades this month.",
+      "Fortinet (CAN SLIM) rose about 9.6% and Okta (CAN SLIM, earlier Momentum) about 10% as cybersecurity rallied on AI and quantum security worries. That reverses much of Monday's software selloff, which shows how much these names move as a group on a theme.",
+      "Comcast (Value list) gained about 8.5% on the cable rally. The case against: the gain came from a rival's weak guidance, not Comcast's own results.",
+      "Two-model names unchanged: Charles River, SharkNinja, Stanley Black & Decker, Target and Targa Resources (Momentum + CAN SLIM)."
      ]
     },
     {
      "title": "Signal ledger",
      "bullets": [
-      "Through Friday's close the best live entries were Okta (Momentum, +8.6% since Dec 2) and Fortinet (CAN SLIM, +8.3% since Dec 3); the weakest were Monolithic Power (CAN SLIM, -8.1%) and Texas Instruments (CAN SLIM, -4.2%).",
-      "Okta's 8.6% drop today likely puts it slightly below its Dec 2 entry price, erasing the ledger's best gain; CrowdStrike (Momentum, entered Dec 3) was already about flat before today.",
-      "Every model is still 'collecting data' with zero scored 20-day signals; any short horizons that came due today will be scored when the engine posts.",
-      "Eli Lilly (CAN SLIM, opportunity score 65) held an investor day: reports say its next-generation obesity drug retatrutide beat Zepbound head to head and it announced a $30 billion buyback and a 15% dividend increase. The stock was roughly flat; the case against is that much of the good news may already be in a stock up sharply this year."
+      "Through Monday's close the best live entries vs the S&P 500 were Fortinet (CAN SLIM, +2.3%, +4.8 pts vs SPY), Roper (CAN SLIM, +0.9%, +3.3 pts) and Microsoft (Mean reversion, +1.9%, +2.9 pts). Today's gains for Fortinet (~10%) and Microsoft (~4%) should widen those leads when the engine updates.",
+      "Weakest entries: Monolithic Power (CAN SLIM, -10.3%), CrowdStrike (Momentum, -9.6%) and Texas Instruments (CAN SLIM, -6.9%). CrowdStrike recovered about 5% today but stays below its Dec 3 entry; the engine flagged it as 10% below entry.",
+      "Consumer discretionary (XLY, sector model since Dec 4) is the sector model's weakest pick at -2.2%. Its newest pick, utilities, lagged again today.",
+      "No horizons resolved: every model is still 'collecting data', and the first 20-day scores are still weeks away. Early swings like today's say little about whether a model works."
      ]
     },
     {
      "title": "After hours",
      "bullets": [
-      "No engine research names reported tonight. The next engine-calendar reports are AutoZone (Tue before the open) and Synopsys and Casey's (Tue after the close).",
-      "CoreWeave priced a $3 billion stock offering at $60 a share (down 5.7% today); new share sales by AI cloud firms are another sign that AI-infrastructure funding is getting harder.",
-      "Nvidia's delayed quarterly filing is due by Wednesday. Whether it arrives cleanly matters for the whole chip group, including suppliers on engine lists.",
-      "Exchanges: one source reports today was the first session of 23-hour, five-day trading at Nasdaq and NYSE Arca. Longer hours and higher volatility tend to lift trading volume, a tailwind for exchange operators Cboe and Nasdaq, both on the CAN SLIM list."
+      "Synopsys (chip-design software): fiscal Q4 revenue $2.61B (+16% y/y) vs about $2.56B expected. Non-GAAP EPS was $4.42 vs the engine's $4.21 estimate. Q1 revenue guidance of $2.83-2.88B was well above the roughly $2.64B consensus. Shares rose about 6.5-7% after hours.",
+      "Second-order read: chipmakers are still paying for design tools despite the two-day chip selloff, which suggests AI chip projects are still moving forward. That is a mild positive for chip-equipment and design peers. The case against: the Ansys acquisition inflates growth, and GAAP EPS fell to $0.84 from $2.39.",
+      "Casey's (convenience stores): inside-store same-store sales rose 4.0%, and it raised its full-year EBITDA (operating profit before depreciation) outlook. We found no confirmed after-hours price move.",
+      "AutoZone fell 6.7% in regular trading despite beating EPS by 5.4% (37.51 vs 35.58, engine data). A beat no longer guarantees a gain when the stock is priced for perfection."
      ]
     },
     {
-     "title": "Tomorrow and this week",
+     "title": "Tomorrow",
      "bullets": [
-      "Tuesday: AutoZone before the open; Synopsys, Casey's and GameStop after the close.",
-      "Wednesday: Fed decision at 2:00 PM ET with new projections and a 2:30 press conference; a quarter-point hike to 4.00-4.25% is fully priced. Broadcom, Adobe and Lululemon report after the close.",
-      "History says: in the week after 52 past Fed hikes, the S&P 500's 5-day median move was about flat (-0.04%), up only 46% of the time. A historical tendency, not a forecast; hiking while payrolls shrink is rare in that sample.",
-      "Thursday: November CPI at 8:30 AM ET (inflation is near 4% per the engine's macro data); Ciena before the open, Costco after the close."
+      "Fed decision at 2:00 PM ET, followed by Chair Warsh's press conference. Futures price about a 95% chance of a quarter-point hike to 4.00-4.25%. The focus is the new dot plot (Fed officials' rate projections) and whether it signals more hikes.",
+      "History says (52 past Fed hikes): the S&P 500's median move 10 days later was +0.09%, up 52% of the time. That is close to a coin flip. It is a historical tendency, not a forecast, and today's mix of hikes with shrinking payrolls is rare in the sample.",
+      "After the close: Broadcom (EPS est. 3.89), Adobe (6.46) and Lululemon (1.13). Broadcom is the week's main test of AI-chip demand. Nvidia's delayed quarterly filing is also reportedly due Wednesday.",
+      "Thursday: November CPI at 8:30 AM ET, Ciena before the open and Costco after the close. Costco is in a 28-week cup base near its 1,062 pivot (buy point), per the engine."
      ]
     }
    ],
    "sources": [
     {
-     "title": "The Library: US markets closing report, Nasdaq falls 1.5% as Tesla and chipmakers slide ahead of the Fed (Dec 7)",
-     "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
+     "title": "Yahoo Finance: Stock market today, Dec 8",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
     },
     {
-     "title": "Vista Partners: Daily market summary for Monday, December 7, 2026",
-     "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+     "title": "Unusual Whales: Software and cable stocks lift QQQ as investors await the Fed",
+     "url": "https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08"
     },
     {
-     "title": "StockTitan: Stock market today live, December 7, 2026",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
+     "title": "Vista Partners: Daily market summary, Dec 8, 2026",
+     "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
     },
     {
-     "title": "Investrade: Market review, December 7, 2026",
-     "url": "https://investrade.com/market-review-december-07-2026/"
+     "title": "Eurasia Business News: Stocks edge higher before the Fed",
+     "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
     },
     {
-     "title": "StockTitan: Sector performance",
-     "url": "https://www.stocktitan.net/sector-performance"
+     "title": "TLDR Daily News: Cybersecurity shares surge ahead of Fed decision",
+     "url": "https://tldrdailynews.com/news/business/markets/stocks-rebound-as-cybersecurity-shares-surge-ahead-of-fed-rate-decision-jsw20rlss4"
+    },
+    {
+     "title": "Synopsys Q4 and fiscal 2026 results (release)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-posts-financial-results-fourth-210500430.html"
+    },
+    {
+     "title": "Investing.com: Synopsys surges on Q4 beat and raised outlook",
+     "url": "https://www.investing.com/news/stock-market-news/synopsys-surges-67-on-strong-q4-beat-and-raised-outlook-5074658"
+    },
+    {
+     "title": "GuruFocus: Casey's Q2 and raised EBITDA guidance",
+     "url": "https://www.gurufocus.com/news/9245747/caseys-casy-beats-q2-revenue-estimates-and-raises-fy2027-ebitda-guidance"
+    },
+    {
+     "title": "Gallagher: softening insurance rates and growth outlook",
+     "url": "https://api.finexus.net/api/news/earnings/131113/html"
     }
    ],
-   "generated_at": "2026-12-07T23:33:46+00:00"
+   "generated_at": "2026-12-08T23:33:17+00:00"
   },
   "monthly": {
    "type": "monthly",
@@ -702,6 +718,13 @@
  "history": [
   {
    "date": "2026-12-08",
+   "type": "close",
+   "title": "Close \u00b7 Tue Dec 8",
+   "headline": "A software and cybersecurity rebound lifted the S&P 500 0.5% and the Nasdaq 0.8% the day before an expected Fed hike. That falls short of a follow-through day, but engine names Fortinet and Okta each jumped about 10%.",
+   "file": "2026-12-08-close.json"
+  },
+  {
+   "date": "2026-12-08",
    "type": "premarket",
    "title": "Premarket \u00b7 Tue Dec 8",
    "headline": "Futures bounce as chipmakers steady after Nvidia's four-day slide, but the engine's day-10 rally attempt still has no follow-through day going into Wednesday's expected Fed hike and Thursday's CPI.",
@@ -820,5 +843,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-08T13:50:36+00:00"
+ "generated_at": "2026-12-08T23:33:17+00:00"
 }
