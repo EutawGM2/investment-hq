@@ -1,0 +1,84 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Thu Dec 10",
+ "date": "2026-12-10",
+ "headline": "Stocks had their worst day in weeks: the S&P 500 fell 2.9% and the Dow lost about 1,590 points as worries about more Fed hikes, a paused AI data-center project and Nvidia's delayed filing hit at once. The engine's day-12 rally attempt is under real strain.",
+ "bullets": [
+  "Close: S&P 500 -2.9% (7,046.57), Dow -3.1%, Nasdaq -3.0%, Russell 2000 -3.0%. The VIX (Wall Street's fear gauge) jumped about 27% to roughly 26.",
+  "Three drivers: November CPI matched forecasts, but core inflation is 2.9% a year after the Fed's hike and 'two more in 2027' signal, and futures now price a January hike as likely. Nscale paused its West Virginia AI campus over financing, which hit Caterpillar, CoreWeave and Nebius. Nvidia fell about 5% after a delayed 10-Q flagged government probes and key-person risk.",
+  "Likely a distribution day (a big index drop on heavy volume, a sign institutions are selling): NYSE volume ran about 3% above its one-month average, though Nasdaq volume was below it. This is not a follow-through day; the engine's rally attempt fails only if SPY undercuts its Nov 20 low of 689.81.",
+  "Sectors: a market-wide drop, with every S&P sector reportedly down more than 1%. Midday, only utilities and energy were green, while materials, health care and tech led losses. Gold, bitcoin and oil fell too, while the dollar hit its highest level since March 2025.",
+  "Engine data was late: tonight's evening run had not landed by 6:30 p.m. ET, so model lists and the ledger below reflect Wednesday's close."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "The newest engine entries (from Wednesday's data): CAN SLIM added Cisco (CSCO), with EPS up about 60% year over year, RS 87 and analysts turning more bullish after it guided about $9B in hyperscaler revenue.",
+    "Momentum added Franklin Resources (BEN) and Host Hotels (HST). Both are outside AI and tech, which fits a model rotating into names with steady recent strength.",
+    "Names on two lists (Momentum + CAN SLIM): SharkNinja, Stanley Black & Decker and Target. Target came under pressure today when Goldman cut it to Sell, citing higher labor and marketing costs; it was down about 4% early.",
+    "Context: with M at 'rally attempt' and a likely new distribution day, O'Neil's approach says wait for a follow-through day before acting on new breakouts."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "Through Wednesday's close, the laggards were Monolithic Power (CAN SLIM, -6.88%), Okta (Momentum, -6.67%), SharkNinja (CAN SLIM, -5.79%) and CrowdStrike (Momentum, -4.22%) since entry.",
+    "The leaders were Microsoft (Mean reversion, +1.75%) and Arista (CAN SLIM, +0.71%). Today's broad selloff isn't in these numbers yet.",
+    "No 20-day horizons have resolved yet, because the live ledger only started Nov 27. Every model is still 'collecting data'."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "Costco (on the engine's opportunity list, near its 1,062 cup pivot): comparable sales rose 11%, or 7.7% excluding gas and currency, and revenue was about $75.8B, above forecasts.",
+    "Costco's reported EPS of $5.66 includes about $0.73 of one-time tax and tariff-refund gains; without them it was roughly in line. Shares fell 1.4% in the session and were about flat after hours early on. Bear case: the beat is mostly one-time, and the stock already trades near its high.",
+    "Ciena (reported this morning) fell about 12% despite raising its 2027 revenue guide to about $8.6B, because an inventory charge cut gross margin. That's a cautionary read-across for AI networking names like Arista and Cisco on the CAN SLIM list."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "Friday Dec 11: no BLS release is scheduled. Watch whether the market can avoid a second heavy-volume down day; stacked distribution days usually end rally attempts.",
+    "Next week: Oracle earnings Mon Dec 14 after the close (its credit-default-swap cost is now above average junk-bond spreads, a stress sign for AI data-center funding). Producer prices (PPI) are Tue Dec 15. Micron and Accenture (on the research list, with two insider buyers) report Thu Dec 17.",
+    "About 303 million Anthropic shares (roughly 21% of the float) become eligible for sale Dec 15, a supply overhang for AI-linked stocks.",
+    "History (engine event study, n=52 Fed hikes): the S&P 500's median move 30 days after a hike was +0.5%, up 58% of the time, with energy and utilities leading. That's a historical tendency, not a forecast, and today's AI-funding shock isn't part of that pattern."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance: Stock market today, Dec 10 (live)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+  },
+  {
+   "title": "StockTitan: Stock market today live, Dec 10, 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+  },
+  {
+   "title": "Vista Partners: Dow falls 1,587 points (Dec 10, 2026)",
+   "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+  },
+  {
+   "title": "Motley Fool: Stock market midday, Dec 10 (Caterpillar)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+  },
+  {
+   "title": "TheStreet Pro: Doug's Daily Diary, Dec 10, 2026",
+   "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-10"
+  },
+  {
+   "title": "Costco: Q1 FY2027 operating results (release)",
+   "url": "https://www.stocktitan.net/news/COST/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-4f3ih522jjab.html"
+  },
+  {
+   "title": "StockAnalysis: Costco Q1 FY2027 earnings",
+   "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
+  },
+  {
+   "title": "BLS release schedule, 2026",
+   "url": "https://www.bls.gov/schedule/2026/home.htm"
+  }
+ ],
+ "generated_at": "2026-12-10T23:29:31+00:00"
+}

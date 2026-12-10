@@ -340,95 +340,87 @@
   },
   "close": {
    "type": "close",
-   "title": "Close \u00b7 Wed Dec 9",
-   "date": "2026-12-09",
-   "headline": "The Fed raised rates a quarter point and signaled at least two more hikes in 2027, and stocks fell as much as 1.4% before recovering to close flat. After the bell, Broadcom beat and guided above forecasts while Adobe's 2027 outlook disappointed.",
+   "title": "Close \u00b7 Thu Dec 10",
+   "date": "2026-12-10",
+   "headline": "Stocks had their worst day in weeks: the S&P 500 fell 2.9% and the Dow lost about 1,590 points as worries about more Fed hikes, a paused AI data-center project and Nvidia's delayed filing hit at once. The engine's day-12 rally attempt is under real strain.",
    "bullets": [
-    "Close: S&P 500 flat at 7,257.99, Dow flat at 50,734.94, Nasdaq +0.2% to 24,063.38. The S&P had been down as much as 1.4% during Chair Warsh's press conference before buyers stepped back in.",
-    "Fed: a unanimous 12-0 hike to 4.00-4.25%. The median official now sees rates near 4.6% by the end of 2027, up from 4.1% in September, and 17 of 18 expect at least two more hikes. The 10-year yield slipped to about 4.96%.",
-    "M read: a flat S&P and a 0.2% Nasdaq gain are neither a distribution day (a heavy-volume decline) nor a follow-through day (a 1.25%+ gain on higher volume). The rally attempt stays unconfirmed, so O'Neil's rule still says wait on new stock buys.",
-    "Leaders and laggards: chips and crypto-linked stocks rose (Nvidia +2.4%, Micron up about 8-11% as its buyback window opened). Software sank again: Adobe, Salesforce, Fortinet and CrowdStrike were each down roughly 4-6%, and Microsoft fell about 4%.",
-    "Engine data late: tonight's evening run had not posted by about 6:45 p.m. ET, so the model lists below are from Tuesday's close (no failed steps)."
+    "Close: S&P 500 -2.9% (7,046.57), Dow -3.1%, Nasdaq -3.0%, Russell 2000 -3.0%. The VIX (Wall Street's fear gauge) jumped about 27% to roughly 26.",
+    "Three drivers: November CPI matched forecasts, but core inflation is 2.9% a year after the Fed's hike and 'two more in 2027' signal, and futures now price a January hike as likely. Nscale paused its West Virginia AI campus over financing, which hit Caterpillar, CoreWeave and Nebius. Nvidia fell about 5% after a delayed 10-Q flagged government probes and key-person risk.",
+    "Likely a distribution day (a big index drop on heavy volume, a sign institutions are selling): NYSE volume ran about 3% above its one-month average, though Nasdaq volume was below it. This is not a follow-through day; the engine's rally attempt fails only if SPY undercuts its Nov 20 low of 689.81.",
+    "Sectors: a market-wide drop, with every S&P sector reportedly down more than 1%. Midday, only utilities and energy were green, while materials, health care and tech led losses. Gold, bitcoin and oil fell too, while the dollar hit its highest level since March 2025.",
+    "Engine data was late: tonight's evening run had not landed by 6:30 p.m. ET, so model lists and the ledger below reflect Wednesday's close."
    ],
    "sections": [
     {
      "title": "New signals today",
      "bullets": [
-      "None yet: tonight's engine run had not finished, so Wednesday's new entries are not available. Tuesday's lists stand: Momentum added CrowdStrike and Okta, CAN SLIM added Arista, and the sector model added the consumer discretionary ETF (XLY).",
-      "Two of those were hit today: CrowdStrike fell about 4% and fellow cybersecurity name Fortinet (CAN SLIM) about 5%, giving back part of Tuesday's rebound. Software is now the clearest weak spot inside the engine's new signals.",
-      "Names on 2+ model lists are unchanged: Okta, SharkNinja, Stanley Black & Decker and Target (each on Momentum and CAN SLIM)."
+      "The newest engine entries (from Wednesday's data): CAN SLIM added Cisco (CSCO), with EPS up about 60% year over year, RS 87 and analysts turning more bullish after it guided about $9B in hyperscaler revenue.",
+      "Momentum added Franklin Resources (BEN) and Host Hotels (HST). Both are outside AI and tech, which fits a model rotating into names with steady recent strength.",
+      "Names on two lists (Momentum + CAN SLIM): SharkNinja, Stanley Black & Decker and Target. Target came under pressure today when Goldman cut it to Sell, citing higher labor and marketing costs; it was down about 4% early.",
+      "Context: with M at 'rally attempt' and a likely new distribution day, O'Neil's approach says wait for a follow-through day before acting on new breakouts."
      ]
     },
     {
      "title": "Signal ledger",
      "bullets": [
-      "Best since entry (through Tuesday): Fortinet +12.1% from its Dec 3 CAN SLIM entry (+14.1 pts vs the S&P), and Microsoft +6.0% from its Dec 4 mean-reversion entry (+6.5 pts). Fortinet's ~5% drop today will trim that lead.",
-      "Worst: Monolithic Power -10.9% (Dec 3, CAN SLIM) and Texas Instruments -6.3% (Dec 3, CAN SLIM), both chip names caught in the AI selloff. SharkNinja is -3.5% since its Dec 7 entry.",
-      "No 20-day horizons have resolved yet; the live ledger only started Nov 27, so every model is still collecting data."
+      "Through Wednesday's close, the laggards were Monolithic Power (CAN SLIM, -6.88%), Okta (Momentum, -6.67%), SharkNinja (CAN SLIM, -5.79%) and CrowdStrike (Momentum, -4.22%) since entry.",
+      "The leaders were Microsoft (Mean reversion, +1.75%) and Arista (CAN SLIM, +0.71%). Today's broad selloff isn't in these numbers yet.",
+      "No 20-day horizons have resolved yet, because the live ledger only started Nov 27. Every model is still 'collecting data'."
      ]
     },
     {
      "title": "After hours",
      "bullets": [
-      "Broadcom (fiscal Q4): revenue $35.4B (+97% y/y) vs about $34.9B expected, adjusted EPS $3.91 vs $3.81. AI chip revenue was $22.3B (+245%), above its own $21.7B guide. It guided next quarter to about $38.7B vs $37.2B expected, with $26B from AI, and raised the dividend 11%. Shares rose only about 0.4% after hours after a 1.4% gain in the session.",
-      "Why it matters for the engine: Broadcom's AI networking strength is supportive evidence for Arista, Tuesday's new CAN SLIM signal. The bear case is that a big beat barely moved the stock, a sign that strong AI numbers are already expected.",
-      "Adobe (fiscal Q4): revenue $6.87B vs $6.83B expected and adjusted EPS $6.38 vs $6.33, but its 2027 revenue outlook of $27.9-28.1B fell about $1B short of forecasts, with recurring-revenue growth slowing to about 3%. Shares fell another 5-6% after hours following a 5.7% drop in the session. It was the first report under new CEO Anil Chakravarthy.",
-      "Second-order: Adobe's slowdown feeds the worry that AI tools are eating into older software businesses. That is a headwind for the software names on the engine's lists and a question for Accenture (research list, reports Dec 17) about how much clients are spending."
+      "Costco (on the engine's opportunity list, near its 1,062 cup pivot): comparable sales rose 11%, or 7.7% excluding gas and currency, and revenue was about $75.8B, above forecasts.",
+      "Costco's reported EPS of $5.66 includes about $0.73 of one-time tax and tariff-refund gains; without them it was roughly in line. Shares fell 1.4% in the session and were about flat after hours early on. Bear case: the beat is mostly one-time, and the stock already trades near its high.",
+      "Ciena (reported this morning) fell about 12% despite raising its 2027 revenue guide to about $8.6B, because an inventory charge cut gross margin. That's a cautionary read-across for AI networking names like Arista and Cisco on the CAN SLIM list."
      ]
     },
     {
      "title": "Tomorrow",
      "bullets": [
-      "8:30 a.m. ET: November CPI. The WSJ survey expects headline -0.1% for the month (+3.7% y/y) and core +0.3% (+2.9% y/y). Continuum Economics leans a little hotter on headline. Jobless claims are expected around 190K. This morning's briefing has the engine's hot vs. cool CPI event studies.",
-      "A hot core number would test the Fed's new path of two-plus hikes next year. A cool one would be the first good inflation news since the hiking resumed.",
-      "Earnings: Ciena before the open (another AI networking read, relevant to Arista) and Costco after the close. Costco sits in the buy zone of a 28-week cup with a 1,062.22 pivot (O'Neil buy point), so the reaction matters for that setup.",
-      "Watch Nvidia: Wednesday was the end of its extension period to file its delayed quarterly report (10-Q) after flagging weaknesses in its financial controls. Confirm the filing and any new disclosures before reading too much into the chip bounce."
+      "Friday Dec 11: no BLS release is scheduled. Watch whether the market can avoid a second heavy-volume down day; stacked distribution days usually end rally attempts.",
+      "Next week: Oracle earnings Mon Dec 14 after the close (its credit-default-swap cost is now above average junk-bond spreads, a stress sign for AI data-center funding). Producer prices (PPI) are Tue Dec 15. Micron and Accenture (on the research list, with two insider buyers) report Thu Dec 17.",
+      "About 303 million Anthropic shares (roughly 21% of the float) become eligible for sale Dec 15, a supply overhang for AI-linked stocks.",
+      "History (engine event study, n=52 Fed hikes): the S&P 500's median move 30 days after a hike was +0.5%, up 58% of the time, with energy and utilities leading. That's a historical tendency, not a forecast, and today's AI-funding shock isn't part of that pattern."
      ]
     }
    ],
    "sources": [
     {
-     "title": "Investing.com (Reuters): US stocks end flat as Fed projects two rate hikes next year",
-     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+     "title": "Yahoo Finance: Stock market today, Dec 10 (live)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     },
     {
-     "title": "Yahoo Finance: Stock market today, Dec 9",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+     "title": "StockTitan: Stock market today live, Dec 10, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
     },
     {
-     "title": "Kiplinger: December Fed meeting 2026 updates",
-     "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+     "title": "Vista Partners: Dow falls 1,587 points (Dec 10, 2026)",
+     "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
     },
     {
-     "title": "Broadcom: Q4 and fiscal 2026 results",
-     "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+     "title": "Motley Fool: Stock market midday, Dec 10 (Caterpillar)",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
     },
     {
-     "title": "StockAnalysis: Broadcom forecasts $38.7B quarter",
-     "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+     "title": "TheStreet Pro: Doug's Daily Diary, Dec 10, 2026",
+     "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-10"
     },
     {
-     "title": "StockAnalysis: Adobe falls after hours as fiscal 2027 forecast misses",
-     "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
+     "title": "Costco: Q1 FY2027 operating results (release)",
+     "url": "https://www.stocktitan.net/news/COST/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-4f3ih522jjab.html"
     },
     {
-     "title": "Yahoo Finance: Adobe shares fall after Q4 beat as FY27 outlook disappoints",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-shares-fall-q4-beat-214330708.html"
+     "title": "StockAnalysis: Costco Q1 FY2027 earnings",
+     "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
     },
     {
-     "title": "Morningstar / Dow Jones: CPI seen down 0.1% over month, data week ahead",
-     "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
-    },
-    {
-     "title": "Continuum Economics: November CPI preview",
-     "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
-    },
-    {
-     "title": "Digg: Nvidia delayed 10-Q and control weaknesses",
-     "url": "https://digg.com/world-business/4ulljztd"
+     "title": "BLS release schedule, 2026",
+     "url": "https://www.bls.gov/schedule/2026/home.htm"
     }
    ],
-   "generated_at": "2026-12-09T23:34:01+00:00"
+   "generated_at": "2026-12-10T23:29:31+00:00"
   },
   "monthly": {
    "type": "monthly",
@@ -724,6 +716,13 @@
  "history": [
   {
    "date": "2026-12-10",
+   "type": "close",
+   "title": "Close \u00b7 Thu Dec 10",
+   "headline": "Stocks had their worst day in weeks: the S&P 500 fell 2.9% and the Dow lost about 1,590 points as worries about more Fed hikes, a paused AI data-center project and Nvidia's delayed filing hit at once. The engine's day-12 rally attempt is under real strain.",
+   "file": "2026-12-10-close.json"
+  },
+  {
+   "date": "2026-12-10",
    "type": "premarket",
    "title": "Premarket \u00b7 Thu Dec 10",
    "headline": "November inflation came in about as expected, with core prices a touch cooler, but futures were already down about 0.6% after the Fed's hike, and the engine's day-12 rally attempt still has no follow-through day.",
@@ -870,5 +869,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-10T13:51:40+00:00"
+ "generated_at": "2026-12-10T23:29:31+00:00"
 }
