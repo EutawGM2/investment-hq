@@ -1,0 +1,155 @@
+{
+ "type": "premarket",
+ "title": "Premarket \u00b7 Thu Dec 10",
+ "date": "2026-12-10",
+ "headline": "November inflation came in about as expected, with core prices a touch cooler, but futures were already down about 0.6% after the Fed's hike, and the engine's day-12 rally attempt still has no follow-through day.",
+ "bullets": [
+  "Futures: S&P 500 about -0.6% and Nasdaq-100 about -0.9% to -1% before the 8:30 data. Adobe fell after its outlook and Broadcom rose after its AI chip results. The 10-year yield was near 4.94%.",
+  "CPI: prices fell 0.1% in November as gasoline dropped 8.6%. The annual rate held at 3.7%. Core (excluding food and energy) rose 0.2%, below the 0.3% in the Dow Jones survey. Core is 2.9% from a year ago, and shelter rose a firmer 0.4%.",
+  "Also today: jobless claims rose to 193,000 from 181,000. Nvidia CEO Jensen Huang testifies at a closed House Intelligence hearing at 2 p.m. ET. Costco and Ciena report after the close.",
+  "M read: rally attempt on day 12, with 8 distribution days (heavy-volume down days) in the last 25 sessions. SPY is below its 50-day and 200-day averages. O'Neil's lean is to wait for a follow-through day before new stock buys.",
+  "Engine overnight: Cisco was the only new CAN SLIM name, and Franklin Resources (BEN) and Host Hotels (HST) were the new Momentum names. Target, SharkNinja and Stanley Black & Decker remain the only names on two model lists."
+ ],
+ "sections": [
+  {
+   "title": "Today's catalysts",
+   "bullets": [
+    "8:30 a.m.: November CPI. Headline -0.1% and 3.7% from a year ago, both in line. Core 0.2% and 2.9% from a year ago. The shutdown means there is no official October year-over-year rate, so the trend is noisier than usual.",
+    "History says: in 67 past 'cool core CPI' months, the S&P 500's median move was +0.16% the next day (64% rose) and +2.07% over 30 days (64% rose). Industrials and communication led. Caveat: some surveys expected 0.2% core, so today may not count as a true downside surprise. This is a historical tendency, not a forecast.",
+    "After yesterday's quarter-point hike to 4.00-4.25%, officials signaled at least two more hikes in 2027. In 52 past rate hikes, the S&P 500's median 30-day move was +0.52% (58% rose), led by energy and utilities. That is a small edge, not a signal.",
+    "After the close: Costco (engine estimate EPS $5.02, revenue about $76.0B) and Ciena. The engine calendar lists Ciena before the open, but Yahoo and Saxo list it after the close.",
+    "Midday: a $22B 30-year Treasury auction. The engine has the 30-year at 5.38% and the 10-year at 5.01% (Dec 8), so weak demand at the auction could push long rates higher again.",
+    "Macro regime (engine): stagflation, meaning growth is slowing while inflation rises. Payrolls averaged +47k over three months, and core PCE is 3.26%. Today's core print does not change that picture."
+   ]
+  },
+  {
+   "title": "Engine notes",
+   "bullets": [
+    "Breadth slipped: 58.8% of S&P 500 stocks are above their 50-day average, down from 65.5% five days ago. New highs (7) barely outnumber new lows (5).",
+    "Sector map: materials, energy, communication and industrials are Leading, and tech is Improving. Health care, staples and consumer discretionary are Weakening, yet those are the three ETFs on the rotation model's list.",
+    "Alerts: ICE broke out to a 52-week high on 1.5x normal volume. Northern Trust fell 6.5%, a 4.5-standard-deviation move. No stock scores 85 or higher on the opportunity score.",
+    "Early ledger: most entries since Dec 3 trail the S&P 500. Recent Momentum names Okta (-6.7%) and SharkNinja's CAN SLIM entry (-5.8%) took the biggest hits. That is under two weeks of data, too early to judge."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "TGT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On two model lists, RS 96, in the buy zone of a 15-week flat base (pivot 168.87, 1.7% away).",
+   "case_for": "Q3 sales rose 7.1% to $27.1B and comparable sales rose 5.6%, helped by 5 points of traffic growth. Adjusted EPS was $2.65 vs $1.78, and the full-year sales outlook was raised to about 6% growth.",
+   "case_against": "$0.50 of Q3 EPS came from a one-time IEEPA tariff refund, and growth was about 21% without it. The 3-year EPS growth fails CAN SLIM's 'A' test. Most analysts are at Hold (17 Buy, 24 Hold, 3 Sell).",
+   "catalyst": "Holiday sales trends; no dated event",
+   "risk": "Refund-driven earnings growth won't repeat, and the stagflation regime squeezes discretionary spending."
+  },
+  {
+   "ticker": "SN",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "CAN SLIM tier A (score 90, RS 99), 5.8% off its high, on two model lists.",
+   "case_for": "Q3 net sales rose 21.2% to $1.98B, and adjusted EPS rose 56% to $2.34. The full-year outlook was raised to 18-19% sales growth and adjusted EPS of $6.65-6.75.",
+   "case_against": "Adjusted results still include $134M of 2026 tariff refunds. Short interest is high at 11.7% of float. The CAN SLIM entry on Dec 7 is already down 5.8%, trailing the S&P 500 by 6.3 points.",
+   "catalyst": "Further tariff-refund recognition guided for Q4",
+   "risk": "High short interest plus a weak tape can mean sharp swings both ways."
+  },
+  {
+   "ticker": "SWK",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On two model lists, RS 94, 8.9% off its high.",
+   "case_for": "Q3 organic growth was +4%, and adjusted EPS was $2.31 vs $1.43. Full-year adjusted EPS guidance was raised to $5.95-6.25, and free-cash-flow guidance nearly doubled to $1.0-1.2B.",
+   "case_against": "Reported sales fell 1%. About $0.67 of Q3 EPS was tariff refunds, and growth was roughly 15% without it. The engine's 441% EPS jump compares against an impairment-hit quarter, and 3-year EPS is down 17%. Analysts lean Hold (7 Buy, 14 Hold).",
+   "catalyst": "Excel Industries sale completed (8-K Dec 7)",
+   "risk": "Housing and DIY demand are sensitive to 5% long rates. The Momentum entry from Dec 4 is down 2.4%."
+  },
+  {
+   "ticker": "CSCO",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM signal yesterday (entry 120.57). The engine flags analysts turning more bullish.",
+   "case_for": "Fiscal Q1 revenue rose 24% to $18.5B, product revenue rose 32% and networking rose 43%. Non-GAAP EPS rose 40% to $1.40, and full-year guidance was raised to $74.8-75.8B in revenue.",
+   "case_against": "Q2 revenue guidance of $18.0-18.2B is below Q1's level. The 3-year EPS growth is only 2.7%, failing the 'A' test. Short interest rose 19% in a month. AI-financing worries (Oracle credit, CoreWeave and Nebius falling) hit the group this week.",
+   "catalyst": "Huang hearing today and Micron (Dec 17) as AI-demand reads",
+   "risk": "Heavy reliance on hyperscaler AI spending if that cycle cools."
+  },
+  {
+   "ticker": "COST",
+   "models": [],
+   "why": "Reports tonight. Opportunity score 62.5, inside the buy zone of a 28-week cup (pivot 1062.22, 1.8% away).",
+   "case_for": "Underlying comparable sales have held at 6-7%, traffic growth picked up to 3.3%, and the U.S./Canada renewal rate rose to 92.3%.",
+   "case_against": "This is the first quarter without the membership-fee-hike boost, and paid member growth slowed to 3.8%. Shares rose about 21% after the last report while the S&P 500 fell, which leaves little room for a miss.",
+   "catalyst": "Fiscal Q1 results after the close today",
+   "risk": "Earnings can gap the stock either way. Buying into a report is a coin flip on top of a weak market."
+  },
+  {
+   "ticker": "ACN",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "Top opportunity score (66.6). Two insiders bought $3.2M on the open market (latest Oct 26), and earnings come Dec 17.",
+   "case_for": "Q4 revenue rose 7% in local currency to $18.7B, above its guided range. Bookings were $22.2B (1.2 times revenue), with 141 deals of $100M or more.",
+   "case_against": "Full-year 2027 guidance is only 3-6% revenue growth and mid-single-digit adjusted EPS growth. AI could shrink traditional consulting work. Analysts are split 16 Buy, 16 Hold, with net estimates trending down.",
+   "catalyst": "Fiscal Q1 earnings Dec 17",
+   "risk": "Slow-growth name. A gap on Dec 17 could erase the setup."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance: futures slide ahead of CPI report, Huang hearing",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html"
+  },
+  {
+   "title": "TipRanks: Stock Market Today, Dec. 10",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-10-futures-jittery-ahead-of-november-cpi-data"
+  },
+  {
+   "title": "Saxo: Options Brief, 10 December 2026",
+   "url": "https://www.home.saxo/en-mena/content/articles/options/the-front-of-the-curve-waits-for-cpi---options-brief---10-december-2026-10122026"
+  },
+  {
+   "title": "Morningstar/Dow Jones: Data Week Ahead",
+   "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
+  },
+  {
+   "title": "aktiencheck: US inflation November 2026",
+   "url": "https://aktiencheck.de/artikel/us-inflation-november-2026-cpi-3-7-percent-core-2-9-percent-en"
+  },
+  {
+   "title": "MAS Economics: US CPI November 2026",
+   "url": "https://maseconomics.com/us-cpi-november-2026/"
+  },
+  {
+   "title": "Target Q3 2026 earnings release",
+   "url": "https://corporate.target.com/press/releases/2026/11/target-corporation-reports-third-quarter-earnings"
+  },
+  {
+   "title": "SharkNinja Q3 2026 results",
+   "url": "https://www.morningstar.com/news/business-wire/20261104916217/sharkninja-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "Stanley Black & Decker Q3 2026 results",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261104ne88236/stanley-black-decker-reports-3q-2026-results"
+  },
+  {
+   "title": "Cisco Q1 FY2027 results",
+   "url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx"
+  },
+  {
+   "title": "Accenture Q4 FY2026 results (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000037/q4fy26earnings8-kexhibit.htm"
+  },
+  {
+   "title": "Earnings Whispers via Finviz: Costco Q1 preview",
+   "url": "https://finviz.com/news/429303/costcos-21-rally-faces-first-quarter-without-the-membership-fee-hike-tailwind"
+  }
+ ],
+ "generated_at": "2026-12-10T13:51:40+00:00"
+}
