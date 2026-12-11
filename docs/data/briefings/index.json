@@ -389,87 +389,89 @@
   },
   "close": {
    "type": "close",
-   "title": "Close \u00b7 Thu Dec 10",
-   "date": "2026-12-10",
-   "headline": "Stocks had their worst day in weeks: the S&P 500 fell 2.9% and the Dow lost about 1,590 points as worries about more Fed hikes, a paused AI data-center project and Nvidia's delayed filing hit at once. The engine's day-12 rally attempt is under real strain.",
+   "title": "Close \u00b7 Fri Dec 11",
+   "date": "2026-12-11",
+   "headline": "A chip rebound and a 6% oil plunge steadied stocks (S&P 500 +0.3%, Nasdaq +1.1%), but it was still the worst week since Nov. 20, and Friday's gain fell short of the follow-through day the engine's rally attempt is waiting for.",
    "bullets": [
-    "Close: S&P 500 -2.9% (7,046.57), Dow -3.1%, Nasdaq -3.0%, Russell 2000 -3.0%. The VIX (Wall Street's fear gauge) jumped about 27% to roughly 26.",
-    "Three drivers: November CPI matched forecasts, but core inflation is 2.9% a year after the Fed's hike and 'two more in 2027' signal, and futures now price a January hike as likely. Nscale paused its West Virginia AI campus over financing, which hit Caterpillar, CoreWeave and Nebius. Nvidia fell about 5% after a delayed 10-Q flagged government probes and key-person risk.",
-    "Likely a distribution day (a big index drop on heavy volume, a sign institutions are selling): NYSE volume ran about 3% above its one-month average, though Nasdaq volume was below it. This is not a follow-through day; the engine's rally attempt fails only if SPY undercuts its Nov 20 low of 689.81.",
-    "Sectors: a market-wide drop, with every S&P sector reportedly down more than 1%. Midday, only utilities and energy were green, while materials, health care and tech led losses. Gold, bitcoin and oil fell too, while the dollar hit its highest level since March 2025.",
-    "Engine data was late: tonight's evening run had not landed by 6:30 p.m. ET, so model lists and the ledger below reflect Wednesday's close."
+    "The S&P 500 rose 0.28% to 7,066 and the Nasdaq 1.09% to 23,588 as Broadcom jumped 8.7% on an upbeat AI-chip outlook; the Dow slipped 0.31% to 48,994. For the week, the S&P lost about 3.2% after the Fed's hike and Thursday's rout.",
+    "Oil fell about 6% (US crude near $77, lowest since August) on hopes of Middle East de-escalation. Energy stocks dropped 4.8% and utilities 2.5%, while airlines soared on cheaper fuel (United +10.8%).",
+    "Market direction (M): no follow-through day. That needs a gain of 1.25% or more on higher volume, and neither the S&P nor the Nasdaq got there. With the index up, it was not a distribution day either. The rally attempt (day 14) holds, with SPY about 2% above its Nov. 20 low.",
+    "Stock-specific hits: GameStop fell 17.6% after filing to sell up to 600 million new shares, Dell fell about 8.8% on supply-chain reports, and Principal Financial kept sliding as a cyber incident locked retirement-plan accounts for a ninth day.",
+    "The engine's evening run had not posted by about 6:30 p.m. ET, so the signal sections below use the latest engine data (Thursday's close)."
    ],
    "sections": [
     {
      "title": "New signals today",
      "bullets": [
-      "The newest engine entries (from Wednesday's data): CAN SLIM added Cisco (CSCO), with EPS up about 60% year over year, RS 87 and analysts turning more bullish after it guided about $9B in hyperscaler revenue.",
-      "Momentum added Franklin Resources (BEN) and Host Hotels (HST). Both are outside AI and tech, which fits a model rotating into names with steady recent strength.",
-      "Names on two lists (Momentum + CAN SLIM): SharkNinja, Stanley Black & Decker and Target. Target came under pressure today when Goldman cut it to Sell, citing higher labor and marketing costs; it was down about 4% early.",
-      "Context: with M at 'rally attempt' and a likely new distribution day, O'Neil's approach says wait for a follow-through day before acting on new breakouts."
+      "Engine data is late tonight. These are the most recent new entries (Thursday's close); Friday's signals will show up in the next run.",
+      "Momentum added CPAY, GWW, HAS and TRGP. All four are also on the CAN SLIM list, which makes them the engine's 2+ model names along with SN and TGT.",
+      "CAN SLIM added Cardinal Health (CAH) and Clorox (CLX): steady earners in health care distribution and consumer staples, both screening tier A.",
+      "Mean reversion bought the dip in MetLife (MET) and Prudential (PRU) after the engine flagged unusually large one-day drops (about 7\u20138%) in life insurers on Thursday. That model's backtest is its weakest: about -0.7% vs the S&P at 20 days, a 44% hit rate.",
+      "Sector rotation added Energy (XLE) at 61.79 on Thursday, and Friday's 4.8% energy drop as oil plunged is an immediate test. History is on its side over a month: after Fed hikes, energy has been the best sector 30 days out (median +2.4 pts vs the S&P, n=52). That is a historical tendency, not a forecast.",
+      "Targa (TRGP), a pipeline and processing company, is the Momentum name most exposed to Friday's oil move; watch whether it holds up better than the energy group in the next run."
      ]
     },
     {
      "title": "Signal ledger",
      "bullets": [
-      "Through Wednesday's close, the laggards were Monolithic Power (CAN SLIM, -6.88%), Okta (Momentum, -6.67%), SharkNinja (CAN SLIM, -5.79%) and CrowdStrike (Momentum, -4.22%) since entry.",
-      "The leaders were Microsoft (Mean reversion, +1.75%) and Arista (CAN SLIM, +0.71%). Today's broad selloff isn't in these numbers yet.",
-      "No 20-day horizons have resolved yet, because the live ledger only started Nov 27. Every model is still 'collecting data'."
+      "The biggest laggards since entry (as of Thursday's close) are Momentum's Okta (-12.2%, -9.3 pts vs the S&P) and CrowdStrike (-8.8%, -5.9 pts), both added Dec. 8 just before software sold off again.",
+      "CAN SLIM's SharkNinja is -6.6% since Dec. 7 (-4.1 pts vs the S&P); Roper and Gallagher are both about 1\u20132 pts behind.",
+      "The engine's risk warnings: Prudential (11%), Stanley Black & Decker (10%), MetLife (9%), Synchrony (9%), Okta (9%) and CSX (8%) are each below a signal entry.",
+      "Host Hotels (+1.5 pts vs the S&P) and Arista (about even) are the only recent entries holding their ground against the index.",
+      "The live ledger only started Nov. 27, so no model has any scored 20-day signals yet. Every model is still 'collecting data'.",
+      "In this tape, Bogle-style broad index funds took the week's 3% drop without any single-stock blowup like GameStop's or Principal's, which is the point of a diversified core."
      ]
     },
     {
      "title": "After hours",
      "bullets": [
-      "Costco (on the engine's opportunity list, near its 1,062 cup pivot): comparable sales rose 11%, or 7.7% excluding gas and currency, and revenue was about $75.8B, above forecasts.",
-      "Costco's reported EPS of $5.66 includes about $0.73 of one-time tax and tariff-refund gains; without them it was roughly in line. Shares fell 1.4% in the session and were about flat after hours early on. Bear case: the beat is mostly one-time, and the stock already trades near its high.",
-      "Ciena (reported this morning) fell about 12% despite raising its 2027 revenue guide to about $8.6B, because an inventory charge cut gross margin. That's a cautionary read-across for AI networking names like Arista and Cisco on the CAN SLIM list."
+      "No names on the engine's earnings list reported tonight. The next big one is Oracle on Monday after the close, a read on AI data-center spending after this week's funding worries.",
+      "Principal Financial (PFG): the outage began with suspicious activity spotted Dec. 2, and the company has given no restoration timeline. It says customer savings are secure. The second-order risk is lawsuits, client-firm frustration and possible regulatory scrutiny for retirement-plan record-keepers more broadly."
      ]
     },
     {
      "title": "Tomorrow",
      "bullets": [
-      "Friday Dec 11: no BLS release is scheduled. Watch whether the market can avoid a second heavy-volume down day; stacked distribution days usually end rally attempts.",
-      "Next week: Oracle earnings Mon Dec 14 after the close (its credit-default-swap cost is now above average junk-bond spreads, a stress sign for AI data-center funding). Producer prices (PPI) are Tue Dec 15. Micron and Accenture (on the research list, with two insider buyers) report Thu Dec 17.",
-      "About 303 million Anthropic shares (roughly 21% of the float) become eligible for sale Dec 15, a supply overhang for AI-linked stocks.",
-      "History (engine event study, n=52 Fed hikes): the S&P 500's median move 30 days after a hike was +0.5%, up 58% of the time, with energy and utilities leading. That's a historical tendency, not a forecast, and today's AI-funding shock isn't part of that pattern."
+      "Weekend. Monday after the close: Oracle earnings.",
+      "Tuesday: November producer prices (PPI), forecast to dip 0.2%. General Mills reports (time TBA) and Nordson after the close.",
+      "Wednesday: November retail sales, forecast flat. Nike and Lennar report after the close, plus Jabil before the open.",
+      "Thursday: Accenture (on the engine's research list, with cluster insider buying) and Cintas report before the open, and Micron after the close. The Bank of England and the ECB are both expected to raise rates.",
+      "Friday: the Bank of Japan is expected to hike. Darden and Carnival also report.",
+      "History check on the Fed: in the 52 past hikes, the S&P 500's median move a week later was about flat (-0.04%, up 46% of the time) and +0.5% after 30 days (up 58%). The sample mixes very different cycles, so treat it as a loose guide."
      ]
     }
    ],
    "sources": [
     {
-     "title": "Yahoo Finance: Stock market today, Dec 10 (live)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     "title": "Motley Fool: Stock Market Today, Dec. 11 (Broadcom jumps, Dow slips)",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
     },
     {
-     "title": "StockTitan: Stock market today live, Dec 10, 2026",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+     "title": "Unusual Whales: Energy stocks sink as oil drops, QQQ rises",
+     "url": "https://unusualwhales.com/news/stock-market-close-oil-slide-energy-gamestop-2026-12-11"
     },
     {
-     "title": "Vista Partners: Dow falls 1,587 points (Dec 10, 2026)",
-     "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+     "title": "Yahoo Finance: Dow, S&P 500, Nasdaq post weekly losses",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
     },
     {
-     "title": "Motley Fool: Stock market midday, Dec 10 (Caterpillar)",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
+     "title": "Investing.com: Fed hikes and AI funding doubts drag indexes 3% lower",
+     "url": "https://uk.investing.com/news/stock-market-news/weekly-market-drivers-fed-hikes-and-ai-funding-doubts-drag-indexes-3-lower-93CH-5032915"
     },
     {
-     "title": "TheStreet Pro: Doug's Daily Diary, Dec 10, 2026",
-     "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-10"
+     "title": "GuruFocus: Principal Financial falls as security incident locks accounts",
+     "url": "https://www.gurufocus.com/news/9252489/principal-financial-pfg-falls-as-security-incident-locks-retirement-plan-accounts"
     },
     {
-     "title": "Costco: Q1 FY2027 operating results (release)",
-     "url": "https://www.stocktitan.net/news/COST/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-4f3ih522jjab.html"
+     "title": "investingLive: Next week, US retail sales and three central bank decisions",
+     "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
     },
     {
-     "title": "StockAnalysis: Costco Q1 FY2027 earnings",
-     "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
-    },
-    {
-     "title": "BLS release schedule, 2026",
-     "url": "https://www.bls.gov/schedule/2026/home.htm"
+     "title": "Federal Reserve press release, Dec. 9, 2026",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     }
    ],
-   "generated_at": "2026-12-10T23:29:31+00:00"
+   "generated_at": "2026-12-11T23:29:12+00:00"
   },
   "monthly": {
    "type": "monthly",
@@ -765,6 +767,13 @@
  "history": [
   {
    "date": "2026-12-11",
+   "type": "close",
+   "title": "Close \u00b7 Fri Dec 11",
+   "headline": "A chip rebound and a 6% oil plunge steadied stocks (S&P 500 +0.3%, Nasdaq +1.1%), but it was still the worst week since Nov. 20, and Friday's gain fell short of the follow-through day the engine's rally attempt is waiting for.",
+   "file": "2026-12-11-close.json"
+  },
+  {
+   "date": "2026-12-11",
    "type": "premarket",
    "title": "Premarket \u00b7 Fri Dec 11",
    "headline": "Futures are steady after Thursday's near-3% rout, but the engine's rally attempt now sits only about 2% above its November low, so today's list is research only while the market direction says wait.",
@@ -925,5 +934,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-11T13:52:49+00:00"
+ "generated_at": "2026-12-11T23:29:12+00:00"
 }
