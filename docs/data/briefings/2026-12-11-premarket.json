@@ -1,0 +1,204 @@
+{
+ "type": "premarket",
+ "title": "Premarket \u00b7 Fri Dec 11",
+ "date": "2026-12-11",
+ "headline": "Futures are steady after Thursday's near-3% rout, but the engine's rally attempt now sits only about 2% above its November low, so today's list is research only while the market direction says wait.",
+ "bullets": [
+  "Overnight: US futures roughly flat this morning, with Nasdaq futures a touch firmer, after Thursday's drop (S&P 500 -2.9%, Dow -3.1%, Nasdaq -3.0%). Asia sold off hard (Kospi -5.4%, Taiwan -5.3%, Nikkei -3.8%) and oil fell more than 4% (Brent near $86) on hopes of easing Middle East tensions.",
+  "Calendar: no major US economic data and no earnings from engine names today. Next week's big ones: Oracle Monday after the close; Micron and Accenture (on the engine's research list) Thursday.",
+  "Market direction (M): the rally attempt is on day 13 with no follow-through day (a big up day on heavier volume that confirms a new uptrend). SPY closed at 703.5 against its 689.81 low from Nov 20; a close below that low would reset the count. Distribution days (heavy-volume down days) stand at 9 in the last 25 sessions.",
+  "Breadth was very weak Thursday: only 5.8% of S&P 500 stocks rose, 0 new highs vs 12 new lows, and 42.9% are above their 50-day average, down from 64.9% five days ago.",
+  "Engine flags overnight: Momentum added Corpay, Grainger, Hasbro and Targa; CAN SLIM added Clorox and Cardinal Health; Sector rotation added Energy (XLE), which faces oil's drop this morning. Mean reversion flagged Prudential and MetLife after life insurers fell about 7% with no company news."
+ ],
+ "sections": [
+  {
+   "title": "Today's catalysts",
+   "bullets": [
+    "No notable US economic releases are on today's schedule, so trading is likely to key off Thursday's Fed-and-AI-funding selloff, oil and overseas markets.",
+    "History says (engine event study, Fed rate hikes, n=52): after a hike the S&P 500's median move was about flat at 5 and 10 days (-0.04% and +0.09%) and +0.52% at 30 days, up in 58% of cases. Energy and utilities did best at 30 days. This is a historical tendency, not a forecast, and the Dec 9 hike is not yet in the sample.",
+    "Macro backdrop (engine): regime reads Stagflation (growth slowing, inflation rising). The 2-year Treasury is at 4.78% and the 10-year at 4.92% (Dec 9); November payrolls were -6k and CPI inflation is 3.73% y/y.",
+    "Next week for engine names: Accenture reports Thursday Dec 17 before the open (2 insiders bought about $3.2M in October); Cintas the same morning. Oracle (Mon) and Micron (Thu) are the AI-spending tests after this week's data-center funding scare."
+   ]
+  },
+  {
+   "title": "Overnight alerts worth knowing",
+   "bullets": [
+    "United Rentals fell 10.2% Thursday with no company news, filing or rating change found; it looks like part of a broad construction and infrastructure selloff. That matters for Grainger, which shares its industry group.",
+    "Ciena fell 11.6% after missing earnings estimates by about 11%.",
+    "Risk warnings on older signals: Prudential 11%, Synchrony 9%, MetLife 9%, Stanley Black & Decker 10%, Okta 9% and CSX 8% below their signal entries.",
+    "Live track records are still too new to judge: no model has a scored 20-day signal yet (ledger started Nov 27)."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "GWW",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model name; leading industry group (Trading Companies & Distributors, #5); opportunity score 63.9.",
+   "case_for": "Q3 sales rose 11.3% (14.9% daily organic, constant currency) and adjusted EPS rose 22.8% to $12.54. Grainger raised 2026 guidance to $47.00-48.00 adjusted EPS and $19.8-20.0B sales.",
+   "case_against": "Its group is down 5.3% over the past month, and peer United Rentals just fell 10% in one day on a construction selloff with no company news. Analysts are mostly neutral (6 buy, 16 hold, 2 sell), so there is little upgrade fuel.",
+   "catalyst": "No scheduled event; watch industrial and construction sentiment.",
+   "risk": "Market direction: rally attempt without a follow-through day."
+  },
+  {
+   "ticker": "TRGP",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model name; new Momentum signal at 307.60; opportunity score 62.5.",
+   "case_for": "Q3 revenue rose 35%, adjusted EBITDA rose 18% to $1.50B on record Permian volumes (inlet +14%, NGL pipeline +15%). It expects to lift its 2027 dividend 20% to $6.00 a share and guides 2026 adjusted EBITDA to at least $6.0B.",
+   "case_against": "Oil fell more than 4% this morning; Targa earns mostly fees, but Permian volumes depend on producers keeping drilling, which lower prices can slow. It is also spending about $5B on growth projects this year, and analyst estimates have been edging down (net -2).",
+   "catalyst": "Oil and Middle East headlines; Energy (XLE) is the newest sector-rotation signal.",
+   "risk": "Commodity-driven swings on a weak tape."
+  },
+  {
+   "ticker": "CPAY",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model name; new Momentum signal at 447.43.",
+   "case_for": "Q3 revenue rose 18% (11% organic) and adjusted EPS rose 32% to $7.54; corporate payments spend volume jumped 45%. Corpay raised 2026 adjusted EPS guidance to $27.90-28.10.",
+   "case_against": "Reported growth is flattered by acquisitions (organic 11% vs 18% reported). Its fleet fuel-card business is sensitive to fuel prices and business activity, and oil is falling while payrolls just came in negative.",
+   "catalyst": "No scheduled event.",
+   "risk": "Payments stocks tend to fall with the economy's outlook."
+  },
+  {
+   "ticker": "HAS",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model name; relative strength 96; opportunity score 62.9.",
+   "case_for": "Q3 revenue rose 15% (4th straight double-digit quarter) and adjusted EPS jumped to $2.90 from $1.68. Magic: The Gathering grew 34%, and Hasbro raised its margin and EBITDA outlook and roughly doubled its buyback target.",
+   "case_against": "Growth is concentrated in one franchise: Magic is about 39% of revenue while toys grew only 4%. The engine's CAN SLIM check fails the 'I' (institutional sponsorship) letter, and holiday-season toy demand is still unreported.",
+   "catalyst": "Holiday sales season; Q4 report in early 2027.",
+   "risk": "A cooler Magic release cycle would hit the main growth engine."
+  },
+  {
+   "ticker": "SN",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Top CAN SLIM score (tier A, 90) with relative strength 99; 6.6% off its high.",
+   "case_for": "Q3 net sales rose 21% and adjusted EPS 56% to $2.34; SharkNinja raised 2026 guidance to $6.65-6.75 adjusted EPS. Analysts are almost all positive (23 buy, 1 hold).",
+   "case_against": "It is already 6.6% below its CAN SLIM signal entry from Dec 7. Reported margins got a lift from one-time tariff refunds, short interest is high at 11.7% of float, and the engine rates consumer discretionary as weakening.",
+   "catalyst": "Holiday sales season.",
+   "risk": "High-expectation consumer stock in a falling market."
+  },
+  {
+   "ticker": "TGT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Two-model name; relative strength 95.",
+   "case_for": "Q3 comparable sales rose 5.6% (digital +9.8%) and EPS rose to $2.65; Target lifted its 2026 sales outlook to about 6% growth.",
+   "case_against": "$0.50 of Q3 EPS came from one-time tariff refunds; without them adjusted EPS grew about 21%, not 49%. Its 3-year EPS growth is weak (the CAN SLIM 'A' letter fails), and the engine rates consumer discretionary as weakening.",
+   "catalyst": "Holiday sales season.",
+   "risk": "Tariff-refund boost will not repeat in 2027 comparisons."
+  },
+  {
+   "ticker": "PRU",
+   "models": [
+    "Mean reversion",
+    "Value"
+   ],
+   "why": "Two-model name after a 7.3% one-day drop to 109.08 with no company news.",
+   "case_for": "Shares closed near adjusted book value of $102.39 a share (Q3), and PGIM's operating income rose 8%. The drop came with the whole life-insurance group on rate worries, not a company event.",
+   "case_against": "Q3 adjusted operating EPS fell 6.9% to $3.77, and the Japan business shrank after the Prudential of Japan sales suspension. The mean-reversion model's backtest is weak (20-day average 0.73 points behind the S&P, 44% hit rate), and the engine already flags PRU 11% below an earlier signal entry.",
+   "catalyst": "Rate path after the Fed's hike; no scheduled company event.",
+   "risk": "Falling knife: rate and credit worries can keep pressing insurers."
+  },
+  {
+   "ticker": "CLX",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM tier A signal (score 90); an insider bought about $400K on Nov 4.",
+   "case_for": "Fiscal Q1 sales rose 33% (organic +18%) and adjusted EPS 82% to $1.55. Short interest fell about 20% in a month, and staples is a classic defensive group in a stagflation regime.",
+   "case_against": "Growth is flattered by an easy comparison (last year's system-change inventory disruption) and the GOJO acquisition. Clorox now expects the low end of its $5.70-5.99 EPS range, gross margin fell 1.3 points, and analysts lean negative (1 buy, 17 hold, 8 sell).",
+   "catalyst": "No scheduled event.",
+   "risk": "Growth slows sharply once the easy comparison passes."
+  },
+  {
+   "ticker": "CAH",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM tier A signal (score 80) at 267.83.",
+   "case_for": "Fiscal Q1 non-GAAP EPS rose 28% to $3.26 on revenue up 5%; pharma segment profit rose 17%. Cardinal raised its fiscal 2027 EPS guidance to $12.80-13.00.",
+   "case_against": "Revenue growth is only 5% and drug distribution runs on thin margins. Big holders are trimming (2 adding vs 5 trimming in 13F filings), and the engine rates health care as weakening.",
+   "catalyst": "No scheduled event.",
+   "risk": "Drug-pricing policy headlines can hit distributors quickly."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance: Stock market today, Dec 11",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+  },
+  {
+   "title": "TipRanks: Stock Market Today, Dec. 11",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-11-ai-concerns-and-rising-rates-rattle-investors"
+  },
+  {
+   "title": "Quartz: Stock futures flat after Dow's worst day since early November",
+   "url": "https://qz.com/stock-futures-little-changed-dow-worst-day-121126"
+  },
+  {
+   "title": "Asian stocks extend selloff after Fed hike",
+   "url": "https://unbiasedheadlines.com/article/kospi-falls-54-taiex-53-as-asian-stocks-extend-selloff-after-fed-hike-and-wall"
+  },
+  {
+   "title": "Kalkine: Why Prudential slid as life insurers retreated",
+   "url": "https://kalkine.com/news/financial/why-prudential-financial-nysepru-slid-on-the-sp-500-life-insurers-retreated-on-rate-hike-fears"
+  },
+  {
+   "title": "Quantisnow: Rental stocks fell hardest in construction selloff",
+   "url": "https://www.quantisnow.com/articles/rental-stocks-fell-hardest-in-construction-selloff-and-no-filing-says-why"
+  },
+  {
+   "title": "Grainger Q3 2026 release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000277135/000027713526000088/gww8kex991q32026.htm"
+  },
+  {
+   "title": "Targa Resources Q3 2026 release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526448401/trgp-ex99_1.htm"
+  },
+  {
+   "title": "Corpay Q3 2026 release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001175454/000117545426000054/ex991q3_2026.htm"
+  },
+  {
+   "title": "Hasbro Q3 2026 release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000046080/000004608026000058/exhibit991q32026.htm"
+  },
+  {
+   "title": "SharkNinja Q3 2026 results",
+   "url": "https://www.morningstar.com/news/business-wire/20261104916217/sharkninja-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "Target Q3 2026 results",
+   "url": "https://corporate.target.com/press/releases/2026/11/target-corporation-reports-third-quarter-earnings"
+  },
+  {
+   "title": "Prudential Q3 2026 release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001137774/000113777426000219/exhibit991-3q26earningspre.htm"
+  },
+  {
+   "title": "Clorox Q1 fiscal 2027 results",
+   "url": "https://finviz.com/news/413562/clorox-reports-q1-fiscal-year-2027-results-updates-outlook"
+  },
+  {
+   "title": "Cardinal Health Q1 fiscal 2027 release (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000721371/000072137126000042/a27q1_x093026xex991xnewsre.htm"
+  }
+ ],
+ "generated_at": "2026-12-11T13:52:49+00:00"
+}
