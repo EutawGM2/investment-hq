@@ -1,0 +1,167 @@
+{
+ "type": "outlook",
+ "title": "Week ahead \u00b7 Sun Dec 13",
+ "date": "2026-12-13",
+ "headline": "Oracle (Mon) and Micron (Thu) put the AI-spending worries that drove last week's 3% drop to a direct test, while the engine's rally attempt, now on day 14, still has no follow-through day.",
+ "bullets": [
+  "Last week: S&P 500 -3.2%, Nasdaq -2.5%, Dow -3.5%, the second losing week in a row. All 11 sectors fell, with energy, utilities and materials worst.",
+  "Causes: a quarter-point Fed hike with at least two more signaled for 2027, Thursday's inflation-driven rout, and doubts about funding for AI data centers. Friday's chip rebound and a roughly 6% oil drop only steadied things.",
+  "Regime is still Stagflation (CPI 3.7% y/y in Nov, payrolls -6k). M is a day-14 rally attempt with 8 distribution days (heavy-volume down days) and SPY below its 50- and 200-day averages. O'Neil's lean is to wait for a follow-through day before new stock buys.",
+  "Breadth is thin: 42% of S&P stocks sit above their 50-day average, down from 65% a week earlier, with 1 new high vs 12 new lows on Friday.",
+  "Matters most this week: (1) Oracle and Micron results; (2) November PPI (Tue) and retail sales (Wed) as Fed speakers talk up more hikes; (3) Friday's triple witching (quarterly options and futures expiry) plus the S&P rebalance and Nasdaq-100 reshuffle."
+ ],
+ "sections": [
+  {
+   "title": "Calendar",
+   "bullets": [
+    "Mon: Oracle after the close (engine EPS est. 1.93). The read on AI cloud payback and data-center debt.",
+    "Tue: November PPI (wholesale inflation) and Empire State manufacturing at 8:30 a.m. Nordson and HEICO report after the close.",
+    "Wed: November retail sales at 8:30 a.m. (consensus roughly flat), then industrial production and flash PMIs. Jabil reports before the open, Lennar after.",
+    "Thu: ECB and Bank of England decisions; jobless claims, housing starts and Philly Fed. Before the open: Accenture (engine research list, insider cluster buy) and Cintas (engine opportunity score 66.6). After the close: Micron (engine EPS est. 39.39).",
+    "Nike reports after a close this week; the engine lists Wednesday and other calendars list Thursday.",
+    "Fri: Bank of Japan decision (overnight), triple witching, S&P quarterly rebalance and Nasdaq-100 reconstitution, effective at Monday's open. Darden and Carnival report before the open.",
+    "Off the table: a stopgap signed Dec 12 funds the government through Mar 19, 2027, so there's no shutdown risk this week."
+   ]
+  },
+  {
+   "title": "History says",
+   "bullets": [
+    "After a Fed hike (engine study, n=53): the S&P 500's median move is +0.09% at 10 days (52% of cases up) and +0.52% at 30 days (58% up). Energy and utilities have led by about 2.4 and 1.3 points over 30 days. In short, close to a coin flip.",
+    "After the S&P 500 enters a correction (n=17; the latest started Nov 20): median 30-day move -1.39%, with only 38% of cases higher. Utilities (+4.3 pts) and staples (+1.8 pts) did best. That 30-day window runs into early January.",
+    "After the VIX tops 30 (n=37, also Nov 20): median 30-day move +1.52%, 58% higher, with tech leading. The two Nov 20 studies point opposite ways, which fits waiting on a follow-through day.",
+    "These are historical tendencies, not forecasts, and the correction sample is small. No engine study covers PPI or retail sales."
+   ]
+  },
+  {
+   "title": "Sectors & themes",
+   "bullets": [
+    "Engine sector map: real estate, communication and industrials are leading; technology is improving; energy is lagging; the rest are weakening. The sector-rotation model holds health care, staples and discretionary (added Friday).",
+    "Top industry groups by relative strength are biotech, life-science tools, communications equipment (MSI, CSCO, ANET), industrial conglomerates and trading companies (GWW, URI, FAST). All ten top groups are down over the past month and none has new highs, so this leadership is relative.",
+    "Theme, cheaper oil: hopes for Iran de-escalation pushed crude down about 8% on the week. Airlines jumped Friday (United +10.8%), and Delta is a new CAN SLIM signal right at its 85.67 cup-with-handle pivot. Carnival reports Friday. The losers are energy: the engine's Dec 10 XLE signal is -5.1% vs the S&P.",
+    "Oil caveat: speculators' crude futures position sits at the 2nd percentile of 3 years (crowded short, CFTC as of Dec 8). If Iran talks stall, a sharp rebound could hit the airline trade.",
+    "Theme, AI split: funding stress (a report of Texas delaying 18 AI grid hookups, Dell -8.9% Friday) vs strong chip and networking demand (Broadcom revenue +97%). Oracle and Micron decide which side gets this week's evidence; engine name Arista (ANET) sits on the demand side.",
+    "Watch: cyber incidents at Principal Financial and Huntington. The engine flagged HBAN's -6.6% move and unusual PFG volume, and regional banks (KRE) have fallen 10 days in a row."
+   ]
+  },
+  {
+   "title": "Insider buying",
+   "bullets": [
+    "Accenture (ACN): the engine's only cluster buy, with 2 insiders buying about $3.2M in the open market (latest Oct 26). It reports Thursday, so the buy gets an earnings test.",
+    "Clorox (CLX): 1 insider bought about $400K on Nov 4. A single buyer is a weaker signal than a cluster.",
+    "On the other side, SharkNinja's CEO sold roughly $190M of stock over three days this month. That's not an engine buy signal, but it matters for SN below."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "ACN",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "Reports Thursday, has the only insider cluster buy on the engine's list, and an opportunity score of 66.2.",
+   "case_for": "Fiscal Q4 revenue was $18.7B (+6%, +7% in local currency), above its guided range, with EPS of $3.29. Bookings were $22.2B (book-to-bill 1.2) with a record 141 deals over $100M. It guides FY27 local-currency growth to 3-6%.",
+   "case_against": "AI coding agents could shrink the outsourcing work that is Accenture's core, and a recent headline cited a big bank cutting outsourcing spend by 30%. Growth is single-digit, it fails CAN SLIM's 'A' (3-year EPS growth about 8%), it is 14.8% off its high, and analyst revisions are net negative.",
+   "catalyst": "Fiscal Q1 results Thu Dec 17 before the open (guided revenue $18.95-19.60B).",
+   "risk": "Earnings can gap the stock either way, and M is still only a rally attempt."
+  },
+  {
+   "ticker": "CBOE",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On 2 model lists. CAN SLIM tier A (score 90, RS 96), 3.7% off its high.",
+   "case_for": "Q3 net revenue was $712M (+18%) and adjusted EPS $3.63 (+36%). Options net revenue rose 23% on record zero-day options trading, and full-year organic growth guidance was raised to the high teens. Choppy markets tend to lift its trading volumes.",
+   "case_against": "It is a volatility beneficiary, so a calm stretch would slow volumes. Its options market share slipped to 30.5%. Top 13F holders were trimming 8 to 1 adding. Analysts are split (12 buy, 12 hold), and rivals' push into 23-hour trading is an open question.",
+   "catalyst": "Friday's triple witching and index reshuffles; no earnings this week.",
+   "risk": "Crowding into defensive financials could reverse if risk appetite returns."
+  },
+  {
+   "ticker": "GWW",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On 2 model lists and has the engine's top opportunity score (67.2). Its group, trading companies, ranks #5.",
+   "case_for": "Q3 sales were $5.18B (+11.3%, +14.9% daily organic) and adjusted EPS $12.54 (+22.8%), with a 16.1% adjusted operating margin. Full-year adjusted EPS guidance was raised to $47-48.",
+   "case_against": "An industrial distributor is exposed to a Stagflation regime with negative payrolls. Part of the growth is price inflation that may fade, analysts lean hold (6 buy, 16 hold, 2 sell), its group is down 5.7% in a month, and the Dec 10 Momentum entry trails the S&P by 0.5%.",
+   "catalyst": "Empire State (Tue), industrial production (Wed) and Philly Fed (Thu) as reads on factory demand.",
+   "risk": "A weak factory print or a failed rally attempt would hit cyclical leaders first."
+  },
+  {
+   "ticker": "SN",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On 2 model lists. CAN SLIM tier A with RS 99, the screen's strongest relative strength.",
+   "case_for": "Q3 net sales were $1.98B (+21%) and adjusted EPS $2.34 (+56%), on strength in espresso, skincare and air products. Full-year guidance was raised to adjusted EPS of $6.65-6.75, and top 13F holders were adding 8 to 2 trimming.",
+   "case_against": "The CEO sold about $190M of stock in three days. GAAP margins were flattered by one-time tariff refunds, inventory is up 42% since year-end, and short interest is 11.7% of float. It is a consumer-spending bet heading into a soft retail-sales print.",
+   "catalyst": "November retail sales Wed Dec 16.",
+   "risk": "Holiday demand disappoints, or the insider selling continues."
+  },
+  {
+   "ticker": "HAS",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On 2 model lists. Its Dec 10 Momentum entry is +1.0% vs the S&P, one of the few early signals ahead.",
+   "case_for": "Q3 revenue was $1.60B (+15%) and adjusted EPS $2.90. Magic: The Gathering topped $600M in a quarter for the first time (+34%). It raised full-year guidance and doubled its buyback target.",
+   "case_against": "Q3 included about $55M of one-time tariff refunds. Consumer Products grew only 4% (Europe flat), Magic depends on hit set releases, and toy manufacturing is concentrated in China, which keeps it exposed to tariff shifts.",
+   "catalyst": "Retail sales Wed Dec 16 and holiday toy sell-through.",
+   "risk": "A hit-driven quarter that is hard to repeat; the consumer slows."
+  }
+ ],
+ "sources": [
+  {
+   "title": "TheStreet Pro: A tech bounce and an oil plunge can't rescue a rough week",
+   "url": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks"
+  },
+  {
+   "title": "TipRanks: The week that was, the week ahead (Dec 13)",
+   "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-13"
+  },
+  {
+   "title": "Finviz/Schaeffer's: Tech helps S&P 500, Nasdaq finish the week strong",
+   "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+  },
+  {
+   "title": "FXEmpire: The week ahead, Oracle, Micron and retail sales",
+   "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
+  },
+  {
+   "title": "TradingKey: Week ahead, PPI, retail sales, Micron, Oracle, triple witching",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262346788-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey"
+  },
+  {
+   "title": "Vanderbilt Report: The week ahead, Dec 14-20, 2026",
+   "url": "https://vanderbiltreport.com/week-ahead-december-14-20-2026/"
+  },
+  {
+   "title": "Accenture Q4 FY2026 results (SEC 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000037/q4fy26earnings8-kexhibit.htm"
+  },
+  {
+   "title": "Cboe Q3 2026 results (SEC 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001374310/000162828026068432/cboe-20261030xex991.htm"
+  },
+  {
+   "title": "Grainger Q3 2026 results (SEC 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000277135/000027713526000088/gww8kex991q32026.htm"
+  },
+  {
+   "title": "SharkNinja Q3 2026 results (SEC 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001957132/000195713226000055/exhibit991pressreleaseofsh.htm"
+  },
+  {
+   "title": "Hasbro Q3 2026 results (Business Wire via Morningstar)",
+   "url": "https://www.morningstar.com/news/business-wire/20261019779869/hasbro-reports-third-quarter-2026-financial-results"
+  },
+  {
+   "title": "247 Wall St: SharkNinja's CEO sold $190 million of stock in 3 days",
+   "url": "https://247wallst.com/investing/2026/12/11/sharkninjas-ceo-just-sold-190-million-of-stock-in-3-days/"
+  }
+ ],
+ "generated_at": "2026-12-13T22:47:06+00:00"
+}
