@@ -1,0 +1,166 @@
+{
+ "type": "premarket",
+ "title": "Premarket \u00b7 Mon Dec 14",
+ "date": "2026-12-14",
+ "headline": "Futures are up about 0.6% as cheaper oil eases inflation worries, but Oracle's results tonight are the real test of the AI-spending fears that sank stocks last week, and the engine's day-14 rally attempt still has no follow-through day.",
+ "bullets": [
+  "S&P 500 futures were up about 0.6% early Monday after a 3.2% weekly loss that left the index about 9.6% below its peak. Oil (WTI) sits near $77-78 after Friday's roughly 6% drop on hopes for an end to the Iran conflict; the 10-year yield is near 4.90%.",
+  "No major US data today. Fed Governor Musalem is on CNBC at 8:30 a.m. ET, and Oracle reports after the close. Later this week: producer prices (PPI) Tue, retail sales Wed, Accenture and Micron Thu, quarterly options expiration Fri.",
+  "Market direction (M) is still a rally attempt, day 14: the S&P 500 ETF is below its 50- and 200-day averages, with 8 distribution days (heavy-volume declines) in 25 sessions. It needs a follow-through day (a 1.25%+ gain on higher volume), and O'Neil's lean until then is to wait on new stock buys.",
+  "Breadth is thin: only 41.8% of S&P 500 stocks are above their 50-day average, down from 65.1% five days earlier, with 1 new high vs 12 new lows. The sector map shows real estate, communication and industrials leading and energy lagging.",
+  "Overnight, the engine added AMGN, CBOE and MAR to Momentum; ANET, DAL, HLT, MMM and WELL to CAN SLIM; TRV to Value; and consumer discretionary (XLY) to Sector rotation. WTW broke out of a 16-week cup base at its 349.93 buy point."
+ ],
+ "sections": [
+  {
+   "title": "Today's catalysts",
+   "bullets": [
+    "Oracle (after the close): analysts expect about $1.88-1.89 a share on about $21.3B of revenue, roughly 33% growth. The numbers to watch are RPO (signed contracts not yet billed, $664B last quarter), capital spending (a $90-95B plan this fiscal year) and free cash flow, which was about -$5.4B last quarter.",
+    "Oracle shares have fallen about 42% since its September report. A calm report would help AI-hardware suppliers such as Arista (new on the CAN SLIM list) ahead of Micron on Thursday; a new funding worry would likely hit the same group. Oracle itself is not on any engine list.",
+    "Fed: Musalem's 8:30 a.m. interview is one of the first comments since last week's hike to 4.00-4.25%. Some reports say Governor Waller has signaled another hike could come in January. Bowman and Williams speak Tuesday.",
+    "Data later this week: November PPI Tuesday (consensus -0.2% headline, +0.2% core) and November retail sales Wednesday (flat expected, +0.4% excluding autos and gas). The retail number is the direct read on TGT, SN, HAS and the newly listed XLY.",
+    "History says: after 53 past Fed rate hikes, the S&P 500's median move was +0.52% over the next 30 days and it rose 58% of the time, with energy and utilities the best sectors. That is a historical tendency, not a forecast, and few of those hikes came with payrolls already shrinking, as they are now.",
+    "Thursday: Accenture (on the research list, with 2 insider buyers) reports before the open; Micron reports after the close."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "CBOE",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Top opportunity score in the engine (68), CAN SLIM tier A, 3.7% off its high, and a new Momentum signal Friday.",
+   "case_for": "Q3 net revenue rose 18% to $712M and adjusted EPS rose 36% to $3.63; management raised its organic growth target to high teens. Index options volume was up 24%.",
+   "case_against": "It earns most when markets are jumpy, and the VIX (fear gauge) has already eased from 26 on Dec 10 to about 23 this morning; a calm stretch slows trading. Futures revenue fell 5%, Q3 carried a $14M reserve tied to funding the Consolidated Audit Trail, and growth leans on very short-dated (0DTE) options that regulators could target.",
+   "catalyst": "Fri Dec 18 quarterly options expiration usually brings heavy volume.",
+   "risk": "M is a rally attempt, not an uptrend; leaders often get sold if the November low (SPY 689.81) gives way."
+  },
+  {
+   "ticker": "GWW",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Leads the #5 industry group (trading companies and distributors) with the best risk/reward factor of the two-list names.",
+   "case_for": "Q3 sales rose 11.3% to $5.18B (14.9% organic in constant currency) and adjusted EPS rose 22.8% to $12.54. It raised full-year adjusted EPS guidance to $47-48.",
+   "case_against": "Gross margin in its main North American business slipped 0.3 points on freight and mix, and the finance chief role is filled on an interim basis. The engine's Stagflation regime and November payrolls of -6k are a poor backdrop for industrial demand. The signal is 0.2% below its entry.",
+   "catalyst": "Empire State manufacturing Tue (consensus 10.0); industrial production Wed (consensus +0.1%).",
+   "risk": "Price increases, not volume, may be carrying part of the growth, and that fades if inflation cools."
+  },
+  {
+   "ticker": "HAS",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Up 1.3% since its Momentum entry on Dec 10, the best of the recent open signals.",
+   "case_for": "Q3 revenue rose about 15% to roughly $1.6B and adjusted EPS jumped 73% to $2.90, led by Magic: The Gathering ($616M, +34%). It raised 2026 guidance and doubled its buyback target to $400M.",
+   "case_against": "The growth comes from one franchise; the toy business grew only 4%. About $48-55M of one-time tariff refunds flattered Q3 profit, and holiday toy spending depends on shoppers facing 3.7% inflation.",
+   "catalyst": "November retail sales Wed Dec 16.",
+   "risk": "If Magic sales cool after a heavy release year, earnings estimates fall quickly."
+  },
+  {
+   "ticker": "SN",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "CAN SLIM tier A (score 90) with relative strength 99, the highest on the screen.",
+   "case_for": "Q3 net sales rose 21.2% to $1.98B and adjusted EPS rose 56% to $2.34; it raised 2026 adjusted EPS guidance to $6.65-6.75.",
+   "case_against": "A headline in the engine's news feed says the CEO sold about $190M of stock over three days. Inventory is up 42.5% since year-end while sales grew 21%, GAAP results included $109.6M of one-time tariff refunds, and 11.7% of the float is sold short.",
+   "catalyst": "Retail sales Wed Dec 16; holiday sell-through.",
+   "risk": "The inventory build forces discounting if holiday demand disappoints."
+  },
+  {
+   "ticker": "TGT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Relative strength 94, 8.1% off its high, and its sector (consumer discretionary, XLY) just joined the Sector rotation list.",
+   "case_for": "Q3 comparable sales rose 5.6%, mostly from more shopper visits, with digital up 9.8%. It raised its full-year sales outlook to about 6% growth.",
+   "case_against": "Tariff refunds added $0.50 to Q3 EPS; without them, adjusted EPS growth was about 21%, not about 49%. Analysts lean hold (17 buy, 24 hold, 3 sell), a Goldman note says shoppers are less upbeat than sales suggest, and the sector map rates XLY 'Weakening'.",
+   "catalyst": "November retail sales Wed Dec 16 (flat expected).",
+   "risk": "Next year's comparisons get harder once refunds stop."
+  },
+  {
+   "ticker": "ANET",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM tier A signal (EPS +82.7% q/q) in the #3 group (communications equipment), 12.5% off its high.",
+   "case_for": "Q3 revenue rose 58.5% to $3.66B, well above its own ~$3.3B guide; non-GAAP EPS rose 56% to $1.20. It guided Q4 revenue to $3.9-4.0B.",
+   "case_against": "A few large cloud and AI buyers make up much of its revenue, and last week's selloff was about exactly those buyers pausing projects. Inventory rose to $3.2B from $2.2B at year-end, and short interest is up 16% in a month.",
+   "catalyst": "Oracle tonight and Micron Thu Dec 17 are direct reads on AI data-center spending.",
+   "risk": "An Oracle spending cut or financing scare could gap AI-networking stocks lower overnight."
+  }
+ ],
+ "sources": [
+  {
+   "title": "PremarketDaily: Oracle earnings test AI trade as crude's drop lifts futures (Dec 14)",
+   "url": "https://premarketdaily.com/2026/12/14/oracle-earnings-test-ai-trade-while-crude-oils-collapse-lifts-futures/"
+  },
+  {
+   "title": "Stocktwits via Yahoo Finance: futures climb after weekly loss",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-032456981.html"
+  },
+  {
+   "title": "BeInCrypto: stock futures rise as Oracle earnings test AI debt fears",
+   "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/"
+  },
+  {
+   "title": "TD Economics: upcoming economic releases",
+   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm"
+  },
+  {
+   "title": "Newsquawk weekly economic release, Dec 13-18",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+  },
+  {
+   "title": "Investrade weekly event calendar, Dec 14-18",
+   "url": "https://investrade.com/weekly-event-calendar-12-14-2026-12-18-2026"
+  },
+  {
+   "title": "Finviz/Earnings Whispers: Oracle's cloud surge faces cash flow test",
+   "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report"
+  },
+  {
+   "title": "Oracle Q2 FY27 preview: RPO and OpenAI",
+   "url": "https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai"
+  },
+  {
+   "title": "Morningstar: what to watch in Oracle earnings",
+   "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+  },
+  {
+   "title": "Cboe Q3 2026 results (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001374310/000162828026068432/cboe-20261030xex991.htm"
+  },
+  {
+   "title": "Grainger Q3 2026 results (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000277135/000027713526000088/gww8kex991q32026.htm"
+  },
+  {
+   "title": "Motley Fool: why Hasbro stock jumped",
+   "url": "https://www.fool.com/investing/2026/10/20/why-hasbro-stock-jumped-today/"
+  },
+  {
+   "title": "Merca2.0: Hasbro Q3 and raised forecast",
+   "url": "https://www.merca20.com/hasbro-earns-395-million-in-3-months-and-raises-its-2026-forecasts-driven-by-magic-marvel-and-transformers/"
+  },
+  {
+   "title": "SharkNinja Q3 2026 results",
+   "url": "https://www.morningstar.com/news/business-wire/20261104916217/sharkninja-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "Target Q3 2026 results",
+   "url": "https://corporate.target.com/press/releases/2026/11/target-corporation-reports-third-quarter-earnings"
+  },
+  {
+   "title": "Arista Networks Q3 2026 results",
+   "url": "https://www.morningstar.com/news/business-wire/20261103862513/arista-networks-inc-reports-third-quarter-2026-financial-results"
+  }
+ ],
+ "generated_at": "2026-12-14T13:53:01+00:00"
+}
