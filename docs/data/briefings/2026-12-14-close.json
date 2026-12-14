@@ -1,0 +1,107 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Mon Dec 14",
+ "date": "2026-12-14",
+ "headline": "An early rally faded into a 1.2% S&P 500 loss as tech and banks slid, leaving the index 10.7% below its October record. After the bell, Oracle beat forecasts and rose about 3-4%, but its cash burn and shrinking backlog keep the AI-spending question open.",
+ "bullets": [
+  "The S&P 500 fell 1.15% to 6,984.58, the Dow 494 points (-1.01%) to 48,499.55, the Nasdaq 1.18% to 23,308.75 and the Russell 2000 0.97%. The S&P had been up nearly 1% in the morning.",
+  "Two drivers: AI and tech names gave back early gains (Meta, Nvidia and Apple each down 2%+, the chip index -3.1%), and banks fell again (JPMorgan about -3%) on worries that the Fed's hikes will slow the economy. St. Louis Fed's Musalem said more hikes are needed. Boeing dropped 5.4%.",
+  "Sectors: communication services (-1.9%) and tech (-1.8%) were worst, then materials and financials; utilities (+0.8%) were the only real gainer and consumer discretionary was flat. Treasuries rallied: the 10-year yield closed near 4.86% and the 30-year at 5.24%, its lowest close since late August.",
+  "Market direction (M): not a follow-through day. A 1%+ drop counts as a distribution day (a heavy-volume decline) only if volume beat Friday's; no report gave volume, so the engine's next run will score it. SPY closed at 697.43, about 1.1% above the 689.81 November low that anchors the rally attempt; a break below it would reset the count.",
+  "The engine's evening run had not posted by about 6:45 p.m. ET, so the signal sections below use the latest engine data (Friday's close)."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "Engine data is late tonight, so there are no new signals for today yet. The latest entries (Friday's close, covered in this morning's premarket) were AMGN, CBOE and MAR in Momentum; ANET, DAL, HLT, MMM and WELL in CAN SLIM; TRV in Value; and consumer discretionary (XLY) in Sector rotation.",
+    "Early read for the newest picks: XLY held about flat on a day the S&P fell 1.2%, a good first day relative to the index. The Value list leans on insurers and lenders (SYF, ALL, HIG, PRU, ACGL, TRV, FIS), and financials fell 1.2% as bank stocks extended their slide.",
+    "The engine's sector map had communication services as 'Leading'; it was the worst sector today. One day doesn't change a trend, but watch whether its rank slips in the next run.",
+    "Quant context: the engine's scorecard puts the market in a 'Downtrend, volatile' regime. In the backtest, Momentum signals in that regime trailed the S&P by 2.7 points at 20 days and worked 31% of the time (n=51), versus +2.2 points across all regimes. That is a historical tendency on a small sample, not a forecast.",
+    "No stock has an opportunity score of 70 or more; the top names (CBOE 68, GWW 67, LLY 67) are all at 'Continue monitoring', held back by the market-direction factor."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "As of Friday's close, the weakest recent entries are Targa (TRGP, Momentum, Dec. 10) at -5.5% (-5.7 points vs the S&P) and the energy ETF (XLE, Sector rotation) at -4.8% after Friday's oil plunge. US crude edged up only about 0.5% today, so there is little relief yet.",
+    "Mean reversion's two life insurers are both underwater: MetLife -3.1% and Prudential -2.9% since Dec. 10. Life insurers sit inside today's weak financials group.",
+    "Holding up best: Hasbro (HAS, Momentum) +1.3% (+1.0 point vs the S&P) and Clorox (CLX, CAN SLIM) +0.9% (+0.65), both defensive or consumer names.",
+    "Last Monday's entries hit their 5-day mark today; those scores will post with the next engine run. No model has a scored 20-day signal yet, so every model is still 'collecting data'."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "Oracle (on the engine's earnings calendar, not on any model list): adjusted EPS $2.04 vs about $1.89 expected; revenue $22.1B, up 38%, vs about $21.3B. Cloud infrastructure revenue topped $10B (+146%) and total cloud rose 80% to $14.3B. Shares rose roughly 3-4% after hours from a $98.61 close.",
+    "The case against: free cash flow was about -$24.4B for the quarter, much worse than the roughly -$14.4B expected, as capital spending hit $30.8B. RPO (signed contracts not yet billed) fell to $638B from $664B in August even though Oracle signed about $42B of new deals, and the release didn't explain the drop.",
+    "Oracle guided next-quarter revenue growth to 36-40% and EPS to $2.03-2.11 (consensus about $2.02), kept its $90-95B capex plan for the year, and says $20B raised from stock and bonds funds it through fiscal 2030.",
+    "Second-order: an unchanged spending plan supports the chip, memory and networking suppliers that depend on data-center orders, including Arista (new on the CAN SLIM list) and Micron (reports Thursday). The shrinking backlog and heavy cash burn keep the AI-funding worry alive, and Oracle's bond spreads are the gauge to watch."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "8:30 a.m. ET: November producer prices (PPI), consensus -0.2% headline and +0.2% core (excluding food and energy). The Empire State manufacturing survey is also out, and New York Fed President Williams speaks.",
+    "Earnings: General Mills (time TBA) and Nordson after the close.",
+    "Wednesday: November retail sales (consensus flat, -0.1% excluding autos), the direct read on TGT, SN, HAS and the newly listed XLY. Lennar and Nike report after the close, Jabil before the open.",
+    "Thursday: Accenture (research list, two insider buyers) and Cintas before the open, Micron after the close. The Bank of England and ECB are expected to raise rates. Friday: the Bank of Japan decision and quarterly options expiration (triple witching)."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "AP via Yahoo Finance: How major US stock indexes fared Monday 12/14/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+  },
+  {
+   "title": "CEO Economy: S&P 500 sinks 1.15% to 6,984.58",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
+  },
+  {
+   "title": "TipRanks: U.S. market closes lower as comeback rally fails",
+   "url": "https://www.tipranks.com/news/u-s-market-closes-lower-as-comeback-rally-fails"
+  },
+  {
+   "title": "Unusual Whales: Tech drags stocks lower; Oracle rises after the bell",
+   "url": "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14"
+  },
+  {
+   "title": "FinancialJuice: US market wrap, Dec 14",
+   "url": "https://features.financialjuice.com/2026/12/14/with-an-emphasis-on-the-oracle-report-stocks-close-the-day-lower-us-market-wrap/"
+  },
+  {
+   "title": "Yahoo Finance live: Stock market today, Dec 14",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+  },
+  {
+   "title": "StockAnalysis: Oracle Q2 FY2027 results",
+   "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat"
+  },
+  {
+   "title": "Yahoo Finance: Oracle beats on earnings and revenue",
+   "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
+  },
+  {
+   "title": "investingLive: Four things Oracle's results tell markets about a bruised AI trade",
+   "url": "https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade/"
+  },
+  {
+   "title": "TipRanks: Oracle stock jumps after Q2 earnings",
+   "url": "https://www.tipranks.com/news/oracle-stock-orcl-jumps-after-q2-earnings-impress-investors"
+  },
+  {
+   "title": "investingLive: What's on tap next week",
+   "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+  },
+  {
+   "title": "Finviz/Schaeffer's: The week ahead",
+   "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+  },
+  {
+   "title": "Newsquawk: Weekly economic release, 13-18 December 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+  }
+ ],
+ "generated_at": "2026-12-14T23:33:39+00:00"
+}
