@@ -1,0 +1,201 @@
+{
+ "type": "premarket",
+ "title": "Premarket \u00b7 Tue Dec 15",
+ "date": "2026-12-15",
+ "headline": "Futures are up about 0.6% on Oracle's beat, but November producer prices ran hot underneath (core +0.4% vs +0.2% expected), so the engine's rally attempt, now about 1% above its November low, still needs a follow-through day before new buys make sense.",
+ "bullets": [
+  "Futures: S&P 500 and Nasdaq-100 about +0.6%, Dow +0.5% before the data. The 10-year yield is near 4.86%, US crude near $77, the VIX (fear gauge) about 23.6. Bitcoin fell below $45,000 for the first time in over two years.",
+  "November PPI (wholesale prices): headline fell 0.1% and the yearly rate eased to 5.7% (5.9% expected), but only because gasoline dropped about 16%. Core prices rose 0.4%, twice the forecast. That is the wrong mix for a Fed that just hiked.",
+  "Market direction (M): rally attempt, still waiting for a follow-through day (a day-4+ gain of 1.25% or more on higher volume). Monday's 1.15% drop left SPY at 697.43, about 1.1% above the 689.81 November low; a close below it resets the count.",
+  "Engine data note: the model lists and CAN SLIM screen are from Friday's close (about 32 hours old), so Monday's selloff isn't in them yet. Macro and earnings data refreshed this morning.",
+  "Engine flags: breadth was weak going into Monday (41.8% of S&P stocks above their 50-day average vs 65.1% five days earlier, 1 new high vs 12 new lows), and no stock scores 70+ on opportunity. The macro regime still reads Stagflation."
+ ],
+ "sections": [
+  {
+   "title": "Today's catalysts",
+   "bullets": [
+    "8:30 a.m. ET: November PPI out (above) and the December Empire State factory survey (consensus about 10, prior 7.8). Hot core producer prices feed into the core PCE measure the Fed targets (3.26% in the engine's latest reading).",
+    "Fed speakers: Governor Bowman testifies to the Senate Banking Committee at 10:00; New York Fed President Williams speaks at 1:15. After last week's hike, any hint about a January move matters for rate-sensitive names like WELL and the insurers on the Value list.",
+    "Earnings: General Mills (time TBA) and Nordson after the close. Neither is on a model list; General Mills is a read on how packaged-food shoppers are handling 3.7% inflation.",
+    "Next up: November retail sales Wed 8:30 (consensus flat, ex-autos and gas +0.4%), the direct read for TGT, SN, HAS and the XLY sector pick. Accenture reports Thu before the open, Micron Thu after the close; triple witching (quarterly options expiration) Fri."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "CBOE",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Highest opportunity score in the engine (68) and CAN SLIM tier A, 3.7% off its high.",
+   "case_for": "Q3 net revenue rose 18% to $712M and adjusted EPS 36% to $3.63; options volume tends to swell into Friday's triple witching.",
+   "case_against": "It does best when markets are jumpy, and the VIX keeps easing (about 23.6 this morning). Futures revenue fell in Q3, growth leans on very short-dated (0DTE) options regulators could target, and 8 of its top 13F holders trimmed.",
+   "catalyst": "Triple witching Fri Dec 18.",
+   "risk": "A calm, grinding tape would slow the trading volume its earnings depend on."
+  },
+  {
+   "ticker": "GWW",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Leader of the #5 industry group (trading companies and distributors), opportunity score 67 with strong risk/reward.",
+   "case_for": "Q3 sales rose 11.3% and adjusted EPS 22.8%; full-year EPS guidance was raised to $47-48. Rising core producer prices let distributors pass through price increases.",
+   "case_against": "Part of that growth is pricing, not volume, and a Stagflation regime with negative November payrolls (-6k) is a weak backdrop for industrial demand. Its group fell 5.7% over the past month.",
+   "catalyst": "Empire State survey today; industrial production Wed (consensus +0.1%).",
+   "risk": "If factory activity shrinks, volume falls faster than price can cover."
+  },
+  {
+   "ticker": "HAS",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Best performer of the recent open signals, +1.3% since its Dec 10 Momentum entry as of Friday.",
+   "case_for": "Q3 adjusted EPS jumped 73% to $2.90 on Magic: The Gathering (+34%); 2026 guidance raised and buyback target doubled.",
+   "case_against": "One franchise drives the growth (toys grew about 4%), one-time tariff refunds flattered Q3, and hot core inflation pressures holiday budgets for discretionary items.",
+   "catalyst": "November retail sales Wed Dec 16.",
+   "risk": "A cooling Magic release cycle would cut estimates quickly."
+  },
+  {
+   "ticker": "SN",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Relative strength 99, the highest on the CAN SLIM screen, tier A.",
+   "case_for": "Q3 net sales rose 21% to $1.98B and adjusted EPS 56%; 2026 EPS guidance raised to $6.65-6.75. Short interest fell 8% over the month and 8 top holders added.",
+   "case_against": "The CEO sold about $190M of stock over three days, inventory grew much faster than sales, Q3 included about $110M of one-time tariff refunds, and 11.7% of the float is still sold short.",
+   "catalyst": "Retail sales Wed Dec 16; holiday sell-through.",
+   "risk": "Heavy inventory forces discounting if holiday demand is soft."
+  },
+  {
+   "ticker": "TGT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Relative strength 94, 8.1% off its high; consumer discretionary (XLY) is the Sector rotation model's newest pick.",
+   "case_for": "Q3 comparable sales rose 5.6%, mostly from more store visits, with digital up 9.8%; full-year sales outlook raised.",
+   "case_against": "Tariff refunds inflated Q3 EPS growth, analysts lean hold (17 buy, 24 hold, 3 sell), and a Goldman note says shoppers feel worse than sales suggest. The sector map rates XLY 'Weakening'.",
+   "catalyst": "Retail sales Wed Dec 16 (flat expected).",
+   "risk": "Comparisons get harder once refunds stop."
+  },
+  {
+   "ticker": "ACN",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "Earnings Thursday plus the engine's only insider cluster buy (2 insiders, about $3.2M, latest Oct 26); opportunity score 66.",
+   "case_for": "Last quarter grew 7% in local currency with $22.2B of bookings, including a record $12.8B in managed services. Insiders bought with their own money.",
+   "case_against": "Consensus expects Q1 EPS of about $3.90, slightly below a year ago. Fiscal 2027 growth guidance of 3-6% includes 2-2.5 points from acquisitions, leaving about 1-3.5% organic; consulting book-to-bill fell to 1.0 and AI is squeezing renewal pricing. The stock is 14.8% off its high.",
+   "catalyst": "Q1 FY27 results Thu Dec 17 before the open.",
+   "risk": "A weak bookings number can gap the stock either way; O'Neil's rule is to avoid buying right before earnings."
+  },
+  {
+   "ticker": "LLY",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "Opportunity score 67 (third-highest), relative strength 94, 4.8% off its high; biotech/pharma is the top-ranked industry area.",
+   "case_for": "Q3 revenue rose 39% to $24.4B; Mounjaro +65% to $10.7B and Zepbound +49% to $5.35B. Full-year revenue guidance raised to $91-92B.",
+   "case_against": "Growth is all volume: realized prices fell 15% (US -7%, ex-US -29%), and Q3 had about $900M of one-time benefits. Non-GAAP EPS rose only 7%, and CAN SLIM's C (current earnings) letter fails. Weight-loss drug rivals and government pricing actions keep pressing.",
+   "catalyst": "None dated this week.",
+   "risk": "Further price cuts can outrun volume growth."
+  },
+  {
+   "ticker": "WELL",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM signal Friday and sitting in its buy zone, 0.3% from a 20-week flat-base pivot of 250.51.",
+   "case_for": "Q3 normalized FFO (the REIT earnings measure) rose 24.6% to $1.67 a share; senior housing same-store NOI rose 21% on occupancy gains; full-year guidance raised to $6.47-6.53.",
+   "case_against": "On Dec 11 it set up a program to sell up to $7.5B of new stock, which can dilute holders and cap the price. NAREIT FFO guidance was cut, cash fell sharply from a year ago, and REITs suffer if the Fed keeps hiking.",
+   "catalyst": "Bowman testimony today and Williams' remarks; any rate-path hint moves REITs.",
+   "risk": "Steady share sales under the new program could pin the stock near its pivot."
+  },
+  {
+   "ticker": "DAL",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM signal Friday; 0.1% above the pivot of a 23-week cup-with-handle base (85.67).",
+   "case_for": "Record September-quarter revenue, non-GAAP EPS of $1.72, and guidance for about 20% December-quarter revenue growth; full-year EPS guided to $5.10-5.60 with more than $2B of debt paydown.",
+   "case_against": "Pre-tax profit only matched last year as fuel costs rose about $6B; oil near $77 keeps that pressure on. Airlines are cyclical, and November payrolls were negative.",
+   "catalyst": "Holiday travel demand; no earnings until January.",
+   "risk": "A fuel spike or a slowdown in corporate travel hits margins quickly."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance live: futures gain as Oracle rises, bitcoin drops (Dec 15)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+  },
+  {
+   "title": "PremarketDaily: November PPI falls 0.1%, core up 0.4%",
+   "url": "https://premarketdaily.com/2026/12/15/november-ppi-falls-0-1-as-gasoline-slides-but-core-producer-prices-rise-0-4/"
+  },
+  {
+   "title": "FXStreet: US PPI rises 5.7% y/y vs 5.9% expected",
+   "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335"
+  },
+  {
+   "title": "Markets Unpacked: PPI December 2026 update",
+   "url": "https://www.marketsunpacked.com/2026/12/ppi-december-2026-release-date.html"
+  },
+  {
+   "title": "BLS PPI release schedule",
+   "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
+  },
+  {
+   "title": "TD Economics: upcoming economic releases",
+   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm"
+  },
+  {
+   "title": "Investrade weekly event calendar, Dec 14-18",
+   "url": "https://investrade.com/weekly-event-calendar-12-14-2026-12-18-2026"
+  },
+  {
+   "title": "Finviz: week ahead, inflation data and triple witching",
+   "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+  },
+  {
+   "title": "Earnings Whispers via Finviz: Accenture's first test",
+   "url": "https://finviz.com/news/432697/accentures-rally-meets-its-first-test-can-organic-growth-hold-without-acquisitions"
+  },
+  {
+   "title": "Welltower Q3 2026 results (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000766704/000076670426000043/a3q26pressreleaseprnnewswi.htm"
+  },
+  {
+   "title": "Delta September quarter 2026 results",
+   "url": "https://news.delta.com/delta-air-lines-announces-september-quarter-2026-financial-results"
+  },
+  {
+   "title": "Eli Lilly Q3 2026 results (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm"
+  },
+  {
+   "title": "Cboe Q3 2026 results (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001374310/000162828026068432/cboe-20261030xex991.htm"
+  },
+  {
+   "title": "Grainger Q3 2026 results (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000277135/000027713526000088/gww8kex991q32026.htm"
+  },
+  {
+   "title": "SharkNinja Q3 2026 results",
+   "url": "https://www.morningstar.com/news/business-wire/20261104916217/sharkninja-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "Target Q3 2026 results",
+   "url": "https://corporate.target.com/press/releases/2026/11/target-corporation-reports-third-quarter-earnings"
+  },
+  {
+   "title": "Motley Fool: why Hasbro stock jumped",
+   "url": "https://www.fool.com/investing/2026/10/20/why-hasbro-stock-jumped-today/"
+  }
+ ],
+ "generated_at": "2026-12-15T13:57:07+00:00"
+}
