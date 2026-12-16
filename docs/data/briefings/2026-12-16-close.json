@@ -1,0 +1,102 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Wed Dec 16",
+ "date": "2026-12-16",
+ "headline": "Chips staged a comeback: the semiconductor index jumped about 6% on Apple's memory deal with Micron and talk of more US chip sales to China, lifting the S&P 500 1.2%. That fell just short of the 1.25% gain a follow-through day needs, and Lennar sank about 9% after hours on a big miss.",
+ "bullets": [
+  "The S&P 500 rose 1.17% to 6,974.08, its best day since the Friday after Thanksgiving. The Nasdaq gained 1.48% to 23,448.50, the Dow 0.43% to 47,916.42 (ending a five-day slide) and the Russell 2000 about 0.8%. The VIX (the market's fear gauge) fell to about 23.5.",
+  "Drivers: Apple committed about $8.5B to US-made Micron memory chips (Micron rose about 5-8%), and China's account of the Trump-Xi dinner said the US is open to selling more chips there. Jabil's beat-and-raise, with AI-related revenue up 92%, also helped. Nvidia still touched a new 52-week low early before closing up about 3%.",
+  "Sectors: tech (+3.0%) was the only sector fund up more than 1%; eight of 11 rose. Materials, consumer staples and consumer discretionary slipped. Oil jumped about 3-4% (WTI near $78-79) on a tanker attack in the Gulf and a surprise US inventory drop, which hit airlines. The 10-year Treasury yield rose to about 4.90% and the dollar hit a 21-month high.",
+  "Market direction (M): not a distribution day (the market rose). Not a follow-through day by the engine's rule either: the S&P's 1.17% gain was below the 1.25% bar, even though the Nasdaq's 1.48% cleared it. If Tuesday's close undercut the 689.81 SPY low from Nov. 20, today is day 1 of a new rally attempt and can't count until day 4. O'Neil's lean stays: wait on new stock buys.",
+  "The engine's evening run had not posted by about 6:30 p.m. ET (its last run posted mid-afternoon in morning mode, with model prices as of Monday's close). Signal and ledger figures below come from that run."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "No new model entries since this morning's briefing: the latest engine run still shows Momentum's MSI and TRGP and Mean reversion's CVX as the newest signals. Today's evening signals will appear with the next run.",
+    "Second-order for those names: today's oil jump (Gulf tanker attack plus a 2.1M-barrel US crude draw against an expected build) is a tailwind for Chevron (CVX) and pipeline operator Targa (TRGP, on Momentum and CAN SLIM). The case against: energy is still 'Lagging' on the engine's sector map, and oil moves driven by one-off attacks often fade.",
+    "Motorola Solutions (MSI) leads the #3 industry group, Communications, alongside Cisco and Arista. The group is down 7.9% over the past month, so its leadership is relative, not absolute.",
+    "Quant: every model is still 'Collecting data' with no scored 20-day signal (live ledger began Nov. 27), so no model's live record can be judged against its backtest yet."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "As of the latest engine run (prices through Monday), the weakest recent entries are energy (XLE, Sector rotation, Dec. 10) at -5.7% (-4.8 points vs the S&P) and Delta (DAL, CAN SLIM, Dec. 11) at -4.5% (-3.4 points). Today's moves pull them in opposite directions: higher oil helps XLE but hurt airlines like Delta.",
+    "Holding up best: Welltower (WELL, CAN SLIM) at +1.0% (+2.1 points vs the S&P, and sitting near its 250.51 flat-base pivot), Amgen (AMGN, Momentum) at +0.5% (+1.7 points) and Arista (ANET, CAN SLIM) at +0.9 points vs the S&P. Arista's data-center networking business is a direct read-through from today's AI-chip rally.",
+    "Today's tech-led rally, with staples slipping, ran against the engine's sector map, where health care, staples, utilities and real estate lead and tech is only 'Improving'. One day doesn't make a rotation; watch whether the map shifts on the next run, which matters for the CAN SLIM list's defensive names (CLX, CAH, WELL) versus its tech names (ANET, FTNT, CSCO).",
+    "No 20-day horizons have resolved yet."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "Lennar (LEN, on the engine's earnings calendar, not a model name): fiscal Q4 adjusted EPS of $0.79 against about $1.41-1.43 expected, on revenue of $7.65B vs about $8.7B. New orders fell 20% and deliveries 16%; gross margin on homes dropped to 12.2% from 17.0% a year ago, with $163M of land write-downs. Shares fell about 9% after hours.",
+    "Lennar guided Q1 gross margin to about 11% and average selling price down to about $350,000, so it is cutting prices to move homes. Second-order: a weak read for other builders and for building-products and home-furnishing suppliers. Homebuilder sentiment (NAHB) sits at 24, its lowest in about 15 years, with the 10-year yield near 4.90%.",
+    "Correction to the engine calendar: Nike reports fiscal Q2 on Thursday, Dec. 17, after the close (per Nike's own notice), not tonight.",
+    "Jabil (JBL) reported this morning: core EPS $4.96 vs about $4.05 expected, and it raised its full-year outlook to about $50.4B in revenue and $22.25 in core EPS. Contract manufacturers Celestica, Flex and Sanmina rose in sympathy."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "8:30 a.m. ET: weekly jobless claims (about 195K expected vs 193K), Philly Fed manufacturing (about 12 vs 6.3), housing starts and building permits. 10 a.m.: pending home sales. Commerce Secretary Lutnick testifies on chip export controls. The ECB and Bank of England also decide on rates, with hikes expected.",
+    "Before the open: Accenture, Cintas (CTAS, engine opportunity score 66.7, in a leading group; earnings can gap the stock either way), FactSet, General Mills and CarMax.",
+    "After the close: Micron (options price in about a \u00b113.6% move; the test of whether AI memory demand justified today's chip rally), Nike (China sales and margins) and BlackBerry. Friday: Carnival and Darden before the open, final University of Michigan sentiment, and triple witching (quarterly options and futures expiration, usually heavy volume)."
+   ]
+  }
+ ],
+ "candidates": [],
+ "sources": [
+  {
+   "title": "AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/16/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
+  },
+  {
+   "title": "The Company Chronicle: Stocks close higher as chip stocks jump 6% (Dec 16, 2026)",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+  },
+  {
+   "title": "Vista P Global: Stocks rebound as chips roar back, S&P 500 +1.17% (Dec 16, 2026)",
+   "url": "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
+  },
+  {
+   "title": "Investrade: Market review, December 16, 2026",
+   "url": "https://investrade.com/market-review-december-16-2026/"
+  },
+  {
+   "title": "TMGM: Dow snaps losing streak on a chip rebound",
+   "url": "https://www.tmgm.com/en-in/analysis/market-news/article/dow-jones-industrial-average-snaps-losing-streak-on-a-chip-rebound-202612162150"
+  },
+  {
+   "title": "Babypips: Market recap and Dec. 17 calendar",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16"
+  },
+  {
+   "title": "Lennar Reports Fourth Quarter and Fiscal 2026 Results (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/lennar-reports-fourth-quarter-and-fiscal-2026-results-302969831.html"
+  },
+  {
+   "title": "Investing.com: Lennar stock drops 9% after Q4 miss",
+   "url": "https://ca.investing.com/news/earnings/lennar-stock-drops-9-after-q4-earnings-and-revenue-miss-5017590"
+  },
+  {
+   "title": "TipRanks: Lennar sinks after big miss on Q4 results",
+   "url": "https://www.tipranks.com/news/lennar-stock-len-sinks-after-big-miss-on-q4-results"
+  },
+  {
+   "title": "Nike: Second Quarter Fiscal 2027 earnings and conference call notice",
+   "url": "https://investors.nikeinc.com/investors/news-events-and-reports/investor-news/investor-news-details/2026/NIKE-Inc--Announces-Second-Quarter-Fiscal-2027-Earnings-and-Conference-Call/default.aspx"
+  },
+  {
+   "title": "Meta Trading Club: Oracle and Micron earnings week setup (Dec 14-18, 2026)",
+   "url": "https://www.metatradingclub.com/sunday-setup-dec-14-2026-oracle-micron-earnings/"
+  },
+  {
+   "title": "Gotrade: Weekly economic outlook, Dec 14, 2026",
+   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
+  }
+ ],
+ "generated_at": "2026-12-16T23:32:59+00:00"
+}
