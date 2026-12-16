@@ -102,3 +102,6 @@ date,model,ticker,entry,score,ret1,ret5,ret20,ret60,ex1,ex5,ex20,ex60
 2026-12-15,canslim,EL,107.9,65.0,,,,,,,,
 2026-12-15,canslim,TRGP,296.25,65.0,,,,,,,,
 2026-12-15,canslim,YUM,170.68,65.0,,,,,,,,
+2026-12-14,momentum,MSI,554.59,45.8,,,,,,,,
+2026-12-14,momentum,TRGP,294.98,62.5,,,,,,,,
+2026-12-14,meanrev,CVX,196.88,71.0,,,,,,,,
