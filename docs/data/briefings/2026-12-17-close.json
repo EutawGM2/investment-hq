@@ -1,0 +1,93 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Thu Dec 17",
+ "date": "2026-12-17",
+ "headline": "A chip-led surge lifted the S&P 500 3.2% (its second-best day of 2026) and the Nasdaq 4.1%, but it came on day 2 of a new rally attempt, too early to count as a follow-through day. After the bell, Micron beat and guided above forecasts yet slid about 5-6% as investors sold the news.",
+ "bullets": [
+  "The S&P 500 rose 3.19% to 7,196.60, the Nasdaq 4.14% to 24,420.18, the Dow 2.21% (+1,057 points) to 48,973.79 and the Russell 2000 2.34%. The VIX (the market's fear gauge) fell about 14% to near 20.4. The S&P is still about 8% below its October 6 record.",
+  "Drivers: chips extended Wednesday's rebound, with the Philadelphia semiconductor index up about 8.7% and Nvidia up nearly 12%, helped by Apple's Micron memory deal and talk of wider US AI-chip sales to China. Jobless claims fell to 181,000. The catch: November import prices jumped 0.8% (a drop was expected), and the 10-year Treasury yield rose to about 4.97%.",
+  "Sectors: tech led by a wide margin and energy rose with oil (WTI near $81 after more tanker attacks near the Strait of Hormuz). Consumer staples, health care and real estate lagged, the same groups the engine's sector map rates 'Leading'. The ECB raised rates and the Bank of England held on a 5-4 vote.",
+  "Market direction (M): not a distribution day (the market rose). Not a follow-through day either: Tuesday's fresh low makes today day 2 of the new rally attempt, and O'Neil's rule needs day 4 or later, so Monday is the earliest a confirming day can come. The engine still reads 'market in correction'; O'Neil's lean stays: wait on new stock buys.",
+  "Engine data was late: the evening run had not posted by about 6:45 p.m. ET (last update was the mid-day run, with model lists from the prior evening). Signals and ledger figures below come from that run."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "No new entries since this morning. The newest signals in the latest run: CAN SLIM added Okta (OKTA, RS 99, latest-quarter EPS up 177%) and Mean reversion added Arch Capital (ACGL), which also sits on the Value list, making it one of four names on two model lists (with CBOE, HAS and SN). Sector rotation added real estate (XLRE).",
+    "Today worked against the defensive tilt: XLRE, health care (XLV) and staples (XLP) were among the weakest sector funds as money chased chips. One day doesn't flip a rotation, but watch whether the next run's sector map moves tech up from 'Improving'.",
+    "The engine flagged Arista (ANET, CAN SLIM, #3 industry group Communications) up 6.6% intraday, a direct read-through from the AI-chip rally. The case against: it's a data-center spending play, so it moves with the same AI-capex worries that sank chips last week.",
+    "Quant: every model is still 'Collecting data' (live ledger began Nov. 27) with no scored 20-day signal, so no live record can be judged against its backtest yet."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "As of the latest run, the weakest recent entries are Delta (DAL, CAN SLIM, Dec. 11) at -6.1% (-3.7 points vs the S&P), Marriott (MAR, Momentum) at -4.7% and 3M (MMM, CAN SLIM) at -4.5%. Higher oil today is another headwind for Delta.",
+    "Holding up best vs the S&P: Arista (ANET) +2.9 points, Welltower (WELL) +2.4 points (near its 250.51 flat-base pivot) and Cboe (CBOE, Momentum + CAN SLIM) +2.2 points. Today's rally likely widened Arista's lead and narrowed Welltower's, but the ledger won't show that until the next run.",
+    "Risk warnings from the engine: Roper (ROP) is 8-9% below its signal entry. No 20-day horizons have resolved yet."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "Micron (MU, on the engine's earnings calendar, not a model name): fiscal Q1 revenue of about $63.6B (up about 366% from a year ago) vs about $62.2B expected, and adjusted EPS of $39.93 vs about $38.44. Adjusted gross margin hit 87%, and the board added $36B to its buyback.",
+    "Guidance: fiscal Q2 revenue of $66.5B-$69.5B (about $68B midpoint vs about $67.4B expected) and EPS around $43.50 vs about $42.25. Shares still fell about 5-6% after hours from a close near $860, after rising about 7% in the session: the beat was smaller than the run-up implied.",
+    "Second-order: Micron is the bellwether for AI memory demand, so a sell-the-news reaction could cool Friday's open for Nvidia, AMD and storage names (Seagate, Western Digital, Sandisk) that led today, while a fresh record outlook supports the longer AI-spending case.",
+    "Earlier today, Accenture beat on Q1 but cut its full-year EPS range below forecasts and fell about 3%. FactSet and Cintas both beat EPS estimates per the engine's earnings feed."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "Overnight: Bank of Japan decision (a hike to 1.5% is expected) and Japan's November CPI. 10 a.m. ET: final University of Michigan sentiment and inflation expectations, and the Leading Economic Index.",
+    "Before the open: Carnival (CCL) and Darden (DRI). Also quarterly options and futures expiration ('quad witching') plus S&P 500 and Nasdaq-100 rebalancing, which usually means heavy volume and choppy late trading.",
+    "M watch: Friday is day 3 of the rally attempt, so even a big gain wouldn't qualify as a follow-through day; Monday is the first day that can. A close below Tuesday's low would reset the count."
+   ]
+  }
+ ],
+ "candidates": [],
+ "sources": [
+  {
+   "title": "AP via Yahoo Finance: How major US stock indexes fared Thursday 12/17/2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
+  },
+  {
+   "title": "The Company Chronicle: S&P 500 jumps 3.2%, Nasdaq 4.1% as chip stocks surge",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+  },
+  {
+   "title": "Motley Fool: Stock market today, Dec. 17",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/"
+  },
+  {
+   "title": "Eurasia Business News: Nasdaq jumps as chip rally powers Wall Street",
+   "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
+  },
+  {
+   "title": "Investrade: Market review, December 17, 2026",
+   "url": "https://investrade.com/market-review-december-17-2026/"
+  },
+  {
+   "title": "Benzinga: Consumer staples only sector lower as cyclicals lead",
+   "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64258388/consumer-staples-only-sector-lower-as-cyclicals-lead"
+  },
+  {
+   "title": "Benzinga: Crude oil rises sharply; Accenture shares fall after Q1 results",
+   "url": "https://www.benzinga.com/markets/market-summary/26/12/64265714/crude-oil-rises-sharply-accenture-shares-fall-after-q1-results"
+  },
+  {
+   "title": "Finwire: Micron shares slip 5% despite record quarter, strong outlook",
+   "url": "https://finwire.io/news/stock-markets-news/micron-shares-slip-5-despite-record-quarter-strong-outlook"
+  },
+  {
+   "title": "GlobalEye24: Micron beats and guides above $68B, shares slip after hours",
+   "url": "https://globaleye24.com/news/micron-beats-and-guides-above-68b-but-shares-slip-5-pct-after-hours-5869"
+  },
+  {
+   "title": "StockHub: December 14-18 economic calendar",
+   "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+  }
+ ],
+ "generated_at": "2026-12-17T23:34:18+00:00"
+}
