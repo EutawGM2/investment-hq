@@ -1,0 +1,72 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Mon Dec 21",
+ "date": "2026-12-21",
+ "headline": "Stocks rose a fourth straight day in thin holiday trade (S&P 500 +0.66%), Wall Street's longest winning streak since October, led by Alphabet and energy while chips slipped. It was day 4 of the rally attempt, but the gain fell short of the 1.25% a follow-through day needs.",
+ "bullets": [
+  "The S&P 500 rose 0.66% to 7,349.16, the Dow 224.61 points (+0.45%) to 49,799.24, the Nasdaq about 0.5% to roughly 25,017 and the Russell 2000 about 0.3%.",
+  "Drivers: AI news lifted megacaps (Alphabet +2.7% on its new Gemini Helium model), Vistra jumped about 6.5% on an energy deal with Amazon, and Cars.com soared about 32% on Capital One's $17-a-share cash offer (about $993 million). The 10-year Treasury yield closed near 5.02%, back above 5%, with Fed officials sounding hawkish on inflation.",
+  "Sectors: nearly all 11 S&P sectors rose; large-cap tech and energy led (oil rose about 1.2% to near $81.7 on attacks on Persian Gulf shipping), consumer staples lagged, and chips fell almost 2%.",
+  "Market direction (M): not a distribution day (the market rose), and not a follow-through day either: day 4 of the rally attempt, but well under the 1.25% gain on higher volume the rule needs. The engine's lean to wait on new stock buys stands; Tuesday is day 5.",
+  "Engine data was late: the evening run had not posted by about 6:50 p.m. ET. Model lists, ledger and breadth figures below are from Friday's close."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "No new model entries yet: today's evening run hadn't posted. The newest signals are still Friday's: Momentum added CrowdStrike (CRWD) and Texas Instruments (TXN); CAN SLIM added Quest Diagnostics (DGX), Grainger (GWW), Nucor (NUE) and Roper (ROP); Value added Lululemon (LULU); Sector rotation added communication services (XLC).",
+    "Two-list names (Momentum + CAN SLIM) are unchanged: FTNT, OKTA, SN, TGT, TRGP and TXN. The engine's main caution on most of them is the market itself (rally attempt, no follow-through day yet); FTNT is also flagged as extended about 22% above its 50-day average.",
+    "Macro check: the engine's regime is still 'stagflation' (growth slowing, inflation rising), and today's news fits it: a 10-year yield above 5% and a source putting the odds of a January Fed hike near 83%. The engine's Fed-hike event study (n=53) shows a flat S&P 500 median five days after a hike and +0.5% after 30 days; a historical tendency, not a forecast."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "Best since entry (through Friday): Fortinet (FTNT, Momentum, in Dec 17) +5.8%, 4.3 points ahead of the S&P 500; Everpure (P, CAN SLIM) +5.2%, +3.8 points; Palantir (PLTR, CAN SLIM) +4.9%, +3.4 points.",
+    "Laggards: Monolithic Power (MPWR, CAN SLIM) -0.2%, 1.6 points behind the S&P; Expeditors (EXPD) and Becton Dickinson (BDX), each about 1.2-1.4 points behind.",
+    "All models are still 'collecting data': none has a scored 20-day signal yet (the live ledger began Nov 27), so no horizons can be judged until tonight's run updates the ledger."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "No engine-list names report tonight, and the engine's calendar shows no earnings from its research names until Constellation Brands (STZ) on Jan 5."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "Tuesday: December consumer confidence and the Richmond Fed index (10 a.m. ET), a $16 billion 20-year Treasury auction (1 p.m.), Paychex (PAYX) before the open and KB Home (KBH) after the close. None are on the engine's lists.",
+    "Wednesday is the week's big day: November PCE inflation (forecast flat m/m; core +0.2%), durable goods, final Q3 GDP (expected to confirm 4.3% annualized) and new home sales.",
+    "Holiday schedule: stocks close early at 1 p.m. ET on Thursday (bonds at 2 p.m.), and markets are closed Friday for Christmas."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Investrade: Market Review, Dec 21, 2026",
+   "url": "https://investrade.com/market-review-december-21-2026/"
+  },
+  {
+   "title": "Daily Letter: S&P 500 gains 0.66% to 7,349.16 for a fourth straight day",
+   "url": "https://dailyletter.us/story/s-p-500-gains-0-66-percent-7349-16-fourth-straight-day-cars-com-soars-32"
+  },
+  {
+   "title": "AP via Toledo Blade: US stocks roll to another gain, longest winning streak since October",
+   "url": "https://www.toledoblade.com/business/stock-market/2026/12/21/us-stocks-roll-another-gain-wall-street-longest-winning-streak-since-oct/stories/20261221101"
+  },
+  {
+   "title": "Motley Fool: Stock Market Midday, Dec 21",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
+  },
+  {
+   "title": "Investrade: Weekly Event Calendar, Dec 21-25, 2026",
+   "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+  },
+  {
+   "title": "Trading Economics: Week Ahead, Dec 21",
+   "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+  }
+ ],
+ "generated_at": "2026-12-21T23:33:52+00:00"
+}

@@ -470,78 +470,75 @@
   },
   "close": {
    "type": "close",
-   "title": "Close \u00b7 Fri Dec 18",
-   "date": "2026-12-18",
-   "headline": "Stocks shrugged off Micron and Nike to rise a third straight day (S&P 500 +1.5%, Nasdaq +1.9%), capping the S&P's best three-day run since April 2025. It came on day 3 of the rally attempt, so it can't count as a follow-through day; Monday is the first day that can.",
+   "title": "Close \u00b7 Mon Dec 21",
+   "date": "2026-12-21",
+   "headline": "Stocks rose a fourth straight day in thin holiday trade (S&P 500 +0.66%), Wall Street's longest winning streak since October, led by Alphabet and energy while chips slipped. It was day 4 of the rally attempt, but the gain fell short of the 1.25% a follow-through day needs.",
    "bullets": [
-    "The S&P 500 rose 1.46% to 7,301.33, the Nasdaq 1.92% to 24,888.18, the Dow 1.23% (+601 points) to 49,574.63 and the Russell 2000 about 0.7%. For the week: S&P +3.3%, Nasdaq +5.5%, Dow +1.2%. AP puts the S&P about 6.6% below its record after being nearly 12% below it earlier this week.",
-    "Drivers: oversold stocks kept bouncing as year-end tax-loss selling eased, and the final December University of Michigan survey showed sentiment improving with one-year inflation expectations easing. The catch: New York Fed President Williams said shifting inflation drivers argue for tighter policy, and markets still price more Fed hikes next year.",
-    "Sectors: all 11 S&P sectors rose, led by consumer discretionary (+2.1%) on cruise lines and Darden. Chips stalled: the semiconductor index was up just 0.1% after a 15% two-day surge, as Micron fell 6.2% and Nike 6.7% after their reports. Carnival rose about 6.5% on record bookings and a 33% dividend raise.",
-    "Market direction (M): not a distribution day (the market rose). Volume was heavy, but much of it came from record-size quarterly options expiration ('quad witching'), and today was only day 3 of the rally attempt that began Wednesday. O'Neil's rule needs a 1.25%+ gain on higher volume on day 4 or later, so the engine's lean to wait on new stock buys stands until one comes.",
-    "Engine data was late: the evening run had not posted by about 6:35 p.m. ET. Model lists, ledger figures and breadth below come from Thursday's close; intraday alerts are from today."
+    "The S&P 500 rose 0.66% to 7,349.16, the Dow 224.61 points (+0.45%) to 49,799.24, the Nasdaq about 0.5% to roughly 25,017 and the Russell 2000 about 0.3%.",
+    "Drivers: AI news lifted megacaps (Alphabet +2.7% on its new Gemini Helium model), Vistra jumped about 6.5% on an energy deal with Amazon, and Cars.com soared about 32% on Capital One's $17-a-share cash offer (about $993 million). The 10-year Treasury yield closed near 5.02%, back above 5%, with Fed officials sounding hawkish on inflation.",
+    "Sectors: nearly all 11 S&P sectors rose; large-cap tech and energy led (oil rose about 1.2% to near $81.7 on attacks on Persian Gulf shipping), consumer staples lagged, and chips fell almost 2%.",
+    "Market direction (M): not a distribution day (the market rose), and not a follow-through day either: day 4 of the rally attempt, but well under the 1.25% gain on higher volume the rule needs. The engine's lean to wait on new stock buys stands; Tuesday is day 5.",
+    "Engine data was late: the evening run had not posted by about 6:50 p.m. ET. Model lists, ledger and breadth figures below are from Friday's close."
    ],
    "sections": [
     {
      "title": "New signals today",
      "bullets": [
-      "No new model entries yet: today's evening run hadn't posted. Thursday's adds (10 CAN SLIM names including AMD, MPWR, TXN and PLTR, plus Momentum's FTNT and TRGP) were covered this morning and remain the newest signals.",
-      "Today's intraday scan flagged Fortinet (FTNT, Momentum + CAN SLIM) up 5.3% and Okta (OKTA, Momentum + CAN SLIM) up 5.1%, in line with Reuters' note that investors leaned into cybersecurity. Both are two-list names. The case against: the engine already rates FTNT 16% extended above its 50-day average, a stretched spot to start from by O'Neil's rules.",
-      "The chip adds face a test: with the semiconductor index flat and Micron down 6%, watch whether AMD, MPWR and TXN hold above Thursday's entry prices when the ledger updates. A slip back would say Thursday's chip surge was mostly a squeeze.",
-      "Sector rotation still holds defensive funds (XLV, XLP, XLRE), but today's leadership was cyclical (discretionary) and Thursday's was chips. Watch whether the next run moves tech up from 'Improving' and real estate off 'Leading'."
+      "No new model entries yet: today's evening run hadn't posted. The newest signals are still Friday's: Momentum added CrowdStrike (CRWD) and Texas Instruments (TXN); CAN SLIM added Quest Diagnostics (DGX), Grainger (GWW), Nucor (NUE) and Roper (ROP); Value added Lululemon (LULU); Sector rotation added communication services (XLC).",
+      "Two-list names (Momentum + CAN SLIM) are unchanged: FTNT, OKTA, SN, TGT, TRGP and TXN. The engine's main caution on most of them is the market itself (rally attempt, no follow-through day yet); FTNT is also flagged as extended about 22% above its 50-day average.",
+      "Macro check: the engine's regime is still 'stagflation' (growth slowing, inflation rising), and today's news fits it: a 10-year yield above 5% and a source putting the odds of a January Fed hike near 83%. The engine's Fed-hike event study (n=53) shows a flat S&P 500 median five days after a hike and +0.5% after 30 days; a historical tendency, not a forecast."
      ]
     },
     {
      "title": "Signal ledger",
      "bullets": [
-      "As of Thursday's close, the weakest recent entries vs the S&P 500: Yum Brands (YUM, CAN SLIM, Dec 15) -2.7% (-7.1 points vs SPY), Est\u00e9e Lauder (EL, CAN SLIM, Dec 15) -0.7% (-5.2 points), Chevron (CVX, Mean reversion) -3.2 points and Motorola Solutions (MSI, Momentum) -3.2 points.",
-      "Best of the recent batch: Okta (OKTA, CAN SLIM) +3.0% and Targa (TRGP, Momentum and CAN SLIM, several entries) +1.3% to +2.8%, though both still trailed the S&P since entry. Today's 5% gain likely puts Okta ahead of the index when the ledger updates.",
-      "Engine risk warnings: Accenture (ACN) is 12% below its signal entry and Est\u00e9e Lauder (EL) 9% below an earlier entry. All models are still 'Collecting data' (live ledger since Nov 27); no 20-day signal has been scored, so no live record can be judged against its backtest yet."
+      "Best since entry (through Friday): Fortinet (FTNT, Momentum, in Dec 17) +5.8%, 4.3 points ahead of the S&P 500; Everpure (P, CAN SLIM) +5.2%, +3.8 points; Palantir (PLTR, CAN SLIM) +4.9%, +3.4 points.",
+      "Laggards: Monolithic Power (MPWR, CAN SLIM) -0.2%, 1.6 points behind the S&P; Expeditors (EXPD) and Becton Dickinson (BDX), each about 1.2-1.4 points behind.",
+      "All models are still 'collecting data': none has a scored 20-day signal yet (the live ledger began Nov 27), so no horizons can be judged until tonight's run updates the ledger."
      ]
     },
     {
      "title": "After hours",
      "bullets": [
-      "No engine research-list name reports tonight. Quarterly S&P 500 and Nasdaq-100 rebalancing took effect at the close, which can bring some give-back early next week after a heavy expiration day.",
-      "Today's earnings reactions (engine earnings feed, not model names): Carnival (CCL) beat EPS (0.24 vs 0.224) and rose about 6.5%, lifting Norwegian (+7%) and Royal Caribbean (+5.9%). Darden (DRI) missed EPS by about 3% yet rose about 6% on sales and an exclusive Uber Eats delivery deal: second-order, delivery platforms gain restaurant reach while rival chains face pressure to match.",
-      "Micron's 6.2% drop despite beating shows how high AI-memory expectations ran; its CEO flagged pressure on demand for NAND flash (storage chips), a caution for storage names like Western Digital and Sandisk. Nike's revenue miss and China slump weigh on the athletic-wear supply chain."
+      "No engine-list names report tonight, and the engine's calendar shows no earnings from its research names until Constellation Brands (STZ) on Jan 5."
      ]
     },
     {
      "title": "Tomorrow",
      "bullets": [
-      "Monday Dec 21: no major US economic releases. It is day 4 of the rally attempt, the first day a 1.25%+ gain on higher volume could count as a follow-through day. A close below Tuesday's low (SPY 688.57) would reset the count.",
-      "Rest of a holiday-shortened week: Tuesday, Conference Board consumer confidence (10 a.m. ET). Wednesday, 8:30 a.m.: November PCE inflation (the Fed's preferred gauge; October core was 3.3% y/y) with personal income and spending, plus the final Q3 GDP estimate (prior +4.3%), durable goods and new home sales.",
-      "Thursday Dec 24: markets close early at 1 p.m. ET. Friday Dec 25: closed for Christmas. Expect thin volume, which makes a follow-through day this week easier to fake and harder to trust."
+      "Tuesday: December consumer confidence and the Richmond Fed index (10 a.m. ET), a $16 billion 20-year Treasury auction (1 p.m.), Paychex (PAYX) before the open and KB Home (KBH) after the close. None are on the engine's lists.",
+      "Wednesday is the week's big day: November PCE inflation (forecast flat m/m; core +0.2%), durable goods, final Q3 GDP (expected to confirm 4.3% annualized) and new home sales.",
+      "Holiday schedule: stocks close early at 1 p.m. ET on Thursday (bonds at 2 p.m.), and markets are closed Friday for Christmas."
      ]
     }
    ],
    "sources": [
     {
-     "title": "Reuters via WSAU: Equities climb in broad rally but Micron warning weighs on semis",
-     "url": "https://wsau.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+     "title": "Investrade: Market Review, Dec 21, 2026",
+     "url": "https://investrade.com/market-review-december-21-2026/"
     },
     {
-     "title": "AP via Rock FM: The Closing Bell, Dec 18",
-     "url": "https://www.rockfmtriangle.com/2026/12/18/20112/"
+     "title": "Daily Letter: S&P 500 gains 0.66% to 7,349.16 for a fourth straight day",
+     "url": "https://dailyletter.us/story/s-p-500-gains-0-66-percent-7349-16-fourth-straight-day-cars-com-soars-32"
     },
     {
-     "title": "Yahoo Finance: Stock market today, Friday Dec 18",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+     "title": "AP via Toledo Blade: US stocks roll to another gain, longest winning streak since October",
+     "url": "https://www.toledoblade.com/business/stock-market/2026/12/21/us-stocks-roll-another-gain-wall-street-longest-winning-streak-since-oct/stories/20261221101"
     },
     {
-     "title": "FinancialJuice: Week ahead, US indicators Dec 21-25",
-     "url": "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us"
+     "title": "Motley Fool: Stock Market Midday, Dec 21",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
     },
     {
-     "title": "Newsquawk: Week in focus, Dec 21-24",
-     "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+     "title": "Investrade: Weekly Event Calendar, Dec 21-25, 2026",
+     "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
     },
     {
-     "title": "ICE: NYSE 2026-2028 holiday and early closings calendar",
-     "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
+     "title": "Trading Economics: Week Ahead, Dec 21",
+     "url": "https://tradingeconomics.com/articles/12182026183700.htm"
     }
    ],
-   "generated_at": "2026-12-18T23:34:57+00:00"
+   "generated_at": "2026-12-21T23:33:52+00:00"
   },
   "monthly": {
    "type": "monthly",
@@ -836,6 +833,13 @@
  "history": [
   {
    "date": "2026-12-21",
+   "type": "close",
+   "title": "Close \u00b7 Mon Dec 21",
+   "headline": "Stocks rose a fourth straight day in thin holiday trade (S&P 500 +0.66%), Wall Street's longest winning streak since October, led by Alphabet and energy while chips slipped. It was day 4 of the rally attempt, but the gain fell short of the 1.25% a follow-through day needs.",
+   "file": "2026-12-21-close.json"
+  },
+  {
+   "date": "2026-12-21",
    "type": "premarket",
    "title": "Premarket \u00b7 Mon Dec 21",
    "headline": "Futures are modestly higher (S&P 500 about +0.4% to +0.5%) to start a holiday-short week, and today is day 4 of the engine's rally attempt: the first day a follow-through day can count, though futures point to a gain well short of the 1.25% bar.",
@@ -1108,5 +1112,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-21T13:55:00+00:00"
+ "generated_at": "2026-12-21T23:33:52+00:00"
 }
