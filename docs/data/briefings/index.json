@@ -418,75 +418,80 @@
   },
   "close": {
    "type": "close",
-   "title": "Close \u00b7 Mon Dec 21",
-   "date": "2026-12-21",
-   "headline": "Stocks rose a fourth straight day in thin holiday trade (S&P 500 +0.66%), Wall Street's longest winning streak since October, led by Alphabet and energy while chips slipped. It was day 4 of the rally attempt, but the gain fell short of the 1.25% a follow-through day needs.",
+   "title": "Close \u00b7 Tue Dec 22",
+   "date": "2026-12-22",
+   "headline": "A 4.6% chip selloff, sparked by a congressional crackdown on AI chip exports to China, snapped the four-day winning streak (S&P 500 -0.42%, Nasdaq -1.08%) even though most S&P stocks rose. Day 5 of the rally attempt was a down day, so still no follow-through day.",
    "bullets": [
-    "The S&P 500 rose 0.66% to 7,349.16, the Dow 224.61 points (+0.45%) to 49,799.24, the Nasdaq about 0.5% to roughly 25,017 and the Russell 2000 about 0.3%.",
-    "Drivers: AI news lifted megacaps (Alphabet +2.7% on its new Gemini Helium model), Vistra jumped about 6.5% on an energy deal with Amazon, and Cars.com soared about 32% on Capital One's $17-a-share cash offer (about $993 million). The 10-year Treasury yield closed near 5.02%, back above 5%, with Fed officials sounding hawkish on inflation.",
-    "Sectors: nearly all 11 S&P sectors rose; large-cap tech and energy led (oil rose about 1.2% to near $81.7 on attacks on Persian Gulf shipping), consumer staples lagged, and chips fell almost 2%.",
-    "Market direction (M): not a distribution day (the market rose), and not a follow-through day either: day 4 of the rally attempt, but well under the 1.25% gain on higher volume the rule needs. The engine's lean to wait on new stock buys stands; Tuesday is day 5.",
-    "Engine data was late: the evening run had not posted by about 6:50 p.m. ET. Model lists, ledger and breadth figures below are from Friday's close."
+    "Closes: S&P 500 7,318.07 (-0.42%), Dow 49,781.23 (-0.04%), Nasdaq 24,745.98 (-1.08%), Russell 2000 2,676.87 (-0.70%). The Philadelphia chip index fell 4.57%; the equal-weight S&P 500 was only about -0.1%.",
+    "Driver 1: Congress sent the President a package tightening AI chip exports to China (location tracking on exported chips, tighter limits on advanced AI chips, closer allied coordination on chipmaking equipment), and Beijing warned of countermeasures. Driver 2: S&P Global cut Nvidia's credit rating to AA- with a negative outlook over governance and controls.",
+    "Chip-design software got hit hardest: Cadence -13.9% and Synopsys -10.7%, with no single confirmed cause. Marvell -7.6%, AMD -5.8%, Applied Materials -5.6%, Nvidia -4.6%, Micron -3.3%.",
+    "Leaders: energy (XLE +1.5%) as oil jumped about 3% to near $84.50, and staples (XLP +0.8%); Meta and Amazon gained. Laggard: technology (XLK -2.3%). The 10-year yield held near 5.02%; gold slipped about 0.6%.",
+    "M read: a down day on day 5 doesn't end the rally attempt unless the Dec 15 low (SPY 686.33) breaks, and SPY is well above it. The Nasdaq's -1.08% would count as a distribution day (a heavy-volume decline) only if volume rose; today's sources didn't report volume."
    ],
    "sections": [
     {
      "title": "New signals today",
      "bullets": [
-      "No new model entries yet: today's evening run hadn't posted. The newest signals are still Friday's: Momentum added CrowdStrike (CRWD) and Texas Instruments (TXN); CAN SLIM added Quest Diagnostics (DGX), Grainger (GWW), Nucor (NUE) and Roper (ROP); Value added Lululemon (LULU); Sector rotation added communication services (XLC).",
-      "Two-list names (Momentum + CAN SLIM) are unchanged: FTNT, OKTA, SN, TGT, TRGP and TXN. The engine's main caution on most of them is the market itself (rally attempt, no follow-through day yet); FTNT is also flagged as extended about 22% above its 50-day average.",
-      "Macro check: the engine's regime is still 'stagflation' (growth slowing, inflation rising), and today's news fits it: a 10-year yield above 5% and a source putting the odds of a January Fed hike near 83%. The engine's Fed-hike event study (n=53) shows a flat S&P 500 median five days after a hike and +0.5% after 30 days; a historical tendency, not a forecast."
+      "Engine data was late: the evening run had not posted by about 6:35 PM ET, so these are the newest signals the engine has, from Monday's close.",
+      "Momentum added MRNA (Moderna), a biotech riding the #3-ranked industry group (biotechnology); it entered at 245.66.",
+      "CAN SLIM added FOX and FOXA (Fox Corp). FOX is sitting at the pivot (buy point) of a 49-week cup-with-handle base, with about 34% depth.",
+      "Five names sit on 2+ model lists (Momentum + CAN SLIM): FTNT, OKTA, SN, TRGP and TXN. TXN, a chipmaker, is right at the pivot of a 26-week cup with handle, so today's chip selloff is a direct test of that setup.",
+      "Mean reversion and Opportunity score 85+ have no names. No stock scores above 66.6 (CBOE is the top score), because the market factor is held down while M is only a rally attempt."
      ]
     },
     {
      "title": "Signal ledger",
      "bullets": [
-      "Best since entry (through Friday): Fortinet (FTNT, Momentum, in Dec 17) +5.8%, 4.3 points ahead of the S&P 500; Everpure (P, CAN SLIM) +5.2%, +3.8 points; Palantir (PLTR, CAN SLIM) +4.9%, +3.4 points.",
-      "Laggards: Monolithic Power (MPWR, CAN SLIM) -0.2%, 1.6 points behind the S&P; Expeditors (EXPD) and Becton Dickinson (BDX), each about 1.2-1.4 points behind.",
-      "All models are still 'collecting data': none has a scored 20-day signal yet (the live ledger began Nov 27), so no horizons can be judged until tonight's run updates the ledger."
+      "Best since entry (as of the last engine run): P (Everpure) +8.0% (+5.9 points vs the S&P 500) and PLTR +6.3% (+4.2 vs SPY), both CAN SLIM entries from Dec 17. TRGP +3.2% and TXN +2.8% (CAN SLIM, Dec 17) are also ahead.",
+      "Worst: TGT -2.5% (-4.5 vs SPY, CAN SLIM Dec 17), and the engine flagged HAS 10% below its signal entry. Most Dec 18 entries (DGX, ROP, GWW, NUE, LULU) are slightly negative.",
+      "Intraday hits today: the alert scan caught SN down 7.1% and AMD down 6.9% at about 3:30 PM ET. SN is a two-list name (Momentum + CAN SLIM), so this is a real test for both models. Today's sources didn't give a reason for SN's drop.",
+      "No 20-day horizons have resolved yet (the live ledger began Nov 27), so every model is still collecting data."
      ]
     },
     {
      "title": "After hours",
      "bullets": [
-      "No engine-list names report tonight, and the engine's calendar shows no earnings from its research names until Constellation Brands (STZ) on Jan 5."
+      "No engine research names report tonight. The engine's next tracked reports are Constellation Brands (Jan 5), then Delta and BNY (Jan 11).",
+      "Homebuilder KB Home was scheduled to report fourth-quarter results today. It isn't on any model list, but after Lennar's big miss last week it's worth reading for housing demand."
      ]
     },
     {
      "title": "Tomorrow",
      "bullets": [
-      "Tuesday: December consumer confidence and the Richmond Fed index (10 a.m. ET), a $16 billion 20-year Treasury auction (1 p.m.), Paychex (PAYX) before the open and KB Home (KBH) after the close. None are on the engine's lists.",
-      "Wednesday is the week's big day: November PCE inflation (forecast flat m/m; core +0.2%), durable goods, final Q3 GDP (expected to confirm 4.3% annualized) and new home sales.",
-      "Holiday schedule: stocks close early at 1 p.m. ET on Thursday (bonds at 2 p.m.), and markets are closed Friday for Christmas."
+      "Wed Dec 23: November PCE inflation (the Fed's preferred gauge), the third estimate of Q3 GDP, durable goods orders, personal income and spending, and new home sales. One forecaster sees core PCE +0.2% for the month, keeping it at 3.3% y/y.",
+      "Macro read: the engine's Stagflation regime (CPI 3.7%, payrolls -6k in November, Fed funds 4.14% after a Dec 10 hike) fits today's oil jump and a 10-year near 5%. A hot PCE print would back the case for more hikes in 2027.",
+      "Wednesday is day 6 of the rally attempt. A follow-through day still needs a gain of 1.25% or more on higher volume.",
+      "Thu Dec 24: weekly jobless claims and an early close at 1 PM ET. Fri Dec 25: markets closed for Christmas."
      ]
     }
    ],
    "sources": [
     {
-     "title": "Investrade: Market Review, Dec 21, 2026",
-     "url": "https://investrade.com/market-review-december-21-2026/"
+     "title": "AP via Yahoo Finance: How major US stock indexes fared Tuesday 12/22/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
     },
     {
-     "title": "Daily Letter: S&P 500 gains 0.66% to 7,349.16 for a fourth straight day",
-     "url": "https://dailyletter.us/story/s-p-500-gains-0-66-percent-7349-16-fourth-straight-day-cars-com-soars-32"
+     "title": "The Company Chronicle: chip selloff snapped the four-day rally",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
     },
     {
-     "title": "AP via Toledo Blade: US stocks roll to another gain, longest winning streak since October",
-     "url": "https://www.toledoblade.com/business/stock-market/2026/12/21/us-stocks-roll-another-gain-wall-street-longest-winning-streak-since-oct/stories/20261221101"
+     "title": "AP via La Nacion: Congress rushes to tighten AI export controls",
+     "url": "https://www.lanacion.com.ar/usa/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations-nid20122026/"
     },
     {
-     "title": "Motley Fool: Stock Market Midday, Dec 21",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/"
+     "title": "SCMP: US Senate passes chip export restrictions",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
     },
     {
-     "title": "Investrade: Weekly Event Calendar, Dec 21-25, 2026",
-     "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+     "title": "Newsquawk: Week in focus, Dec 21-24, 2026",
+     "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
     },
     {
-     "title": "Trading Economics: Week Ahead, Dec 21",
-     "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+     "title": "Schaeffer's via Finviz: Inflation, GDP data close out Christmas week",
+     "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
     }
    ],
-   "generated_at": "2026-12-21T23:33:52+00:00"
+   "generated_at": "2026-12-22T23:35:11+00:00"
   },
   "monthly": {
    "type": "monthly",
@@ -781,6 +786,13 @@
  "history": [
   {
    "date": "2026-12-22",
+   "type": "close",
+   "title": "Close \u00b7 Tue Dec 22",
+   "headline": "A 4.6% chip selloff, sparked by a congressional crackdown on AI chip exports to China, snapped the four-day winning streak (S&P 500 -0.42%, Nasdaq -1.08%) even though most S&P stocks rose. Day 5 of the rally attempt was a down day, so still no follow-through day.",
+   "file": "2026-12-22-close.json"
+  },
+  {
+   "date": "2026-12-22",
    "type": "premarket",
    "title": "Premarket \u00b7 Tue Dec 22",
    "headline": "The four-day winning streak looks set to pause, with Nasdaq-100 futures down about 1% as chip stocks pull back (Nvidia about -4% premarket); today is day 5 of the engine's rally attempt, so a follow-through day is possible but futures point the wrong way.",
@@ -1067,5 +1079,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-22T13:53:24+00:00"
+ "generated_at": "2026-12-22T23:35:11+00:00"
 }
