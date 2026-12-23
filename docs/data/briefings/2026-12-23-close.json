@@ -1,0 +1,84 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Wed Dec 23",
+ "date": "2026-12-23",
+ "headline": "Chips bounced back and falling oil lifted airlines, so stocks rose (S&P 500 +0.8%, Nasdaq +1.1%) and the Dow closed back above 50,000. Day 6 of the rally attempt was an up day, but both gains fell short of the 1.25% a follow-through day needs.",
+ "bullets": [
+  "Closes: S&P 500 7,378.44 (+0.8%), Dow 50,106.46 (+0.7%, first close above 50,000 since Dec 9), Nasdaq 25,028.96 (+1.1%), Russell 2000 2,688.78 (+0.5%). The S&P 500 is up 1.1% for the holiday week and 7.8% for the year.",
+  "Driver 1: Trump said he has doubts about signing the AI chip export bill, and chips recovered part of Tuesday's drop: the Philadelphia chip index rose 1.7%, Nvidia 4.4%. Cadence and Synopsys barely moved after Tuesday's double-digit losses.",
+  "Driver 2: US crude fell about 3.8% to near $81 after Trump signaled no immediate military action against Iran. Airlines rallied (Southwest +3.8%, United +2.2%); energy (XLE) gained only 0.2%. Tech (XLK) and industrials (XLI) each rose about 1.3%.",
+  "Data: core PCE inflation (the Fed's preferred gauge) hit 3.4% a year, its highest since 2023 but as forecast; Q3 GDP held at 4.3%; jobless claims stayed low at 181,000. The 10-year yield edged up to 5.03% and the VIX fell to about 15.7.",
+  "M read: an up day can't be a distribution day, and neither index cleared the 1.25% follow-through bar. The rally attempt stays alive while SPY holds above its Dec 15 low (686.33), which it is well above."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "Engine data was late again: the evening run had not posted by about 6:30 PM ET, so no new model signals are out. The model lists are unchanged from yesterday's close briefing (latest adds: MRNA in Momentum, FOX and FOXA in CAN SLIM).",
+    "Two-list watch, chips: TXN (Momentum + CAN SLIM) sits near the pivot of a 26-week cup with handle (pivot 300.2), so today's chip rebound helps that setup. Its closing move will show up in the next engine run.",
+    "Two-list watch, SN: the engine's news feed now gives a reason for Tuesday's 7.1% drop: the FDA flagged SharkNinja's CryoGlow LED face mask over injury reports. That's a product-safety risk, not an earnings miss, so it's a real bear point for both models listing it.",
+    "AMD (CAN SLIM list): the engine's 3 PM alert showed it down 5.0%, but news sources had AMD slightly higher midday. The alert most likely measured from a stale prior close because the evening data hasn't refreshed."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "No ledger update tonight because the engine's evening run hasn't posted. Leaders and laggards are as of the last run (P and PLTR ahead; TGT and HAS behind), covered in yesterday's close.",
+    "No 20-day horizons have resolved yet (the live ledger began Nov 27), so every model is still collecting data."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "No engine research names report tonight. The next tracked reports are Constellation Brands (Jan 5), then Delta and BNY (Jan 11).",
+    "After the close, the administration said the US-China trade truce will be extended to July 10, 2027. China is also reported to be weighing new limits on rare-earth exports in response to the chip bill.",
+    "Second-order effects: a longer truce lowers tariff risk for importers and retailers. Rare-earth curbs would hit chipmakers, defense contractors and EV and electronics makers, which rely on those magnets and materials."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "Thu Dec 24: stocks close early at 1 PM ET and bonds at 2 PM ET. Fri Dec 25: markets closed for Christmas; trading resumes Monday Dec 28. Jobless claims came out a day early (today), so the next report is Dec 31.",
+    "Thursday is day 7 of the rally attempt. Holiday half-sessions usually trade light, so the higher-volume test for a follow-through day is hard to pass.",
+    "Watch for a decision on the chip export bill (the House passed it 331-0 and the Senate unanimously); signing it or not would move chip names on the CAN SLIM and Momentum lists.",
+    "Macro read: the engine's Stagflation regime still fits. Inflation is the highest since 2023 and November payrolls were -6k, even though Q3 GDP was strong. Markets price about an 85% chance of another Fed hike on Jan 27.",
+    "History says: across 53 past Fed hikes, the S&P 500's median move was about +0.5% over the next 30 days (58% of cases rose), with energy and utilities doing best. That's a historical tendency, not a forecast."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "AP via ABC News: How major US stock indexes fared Wednesday 12/23/2026",
+   "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+  },
+  {
+   "title": "The Company Chronicle: Nvidia bounces 4.4% and the Dow is back above 50,000",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+  },
+  {
+   "title": "Motley Fool: Dow tops 50,000 as falling oil fuels a holiday rebound",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/"
+  },
+  {
+   "title": "Babypips: Core PCE rose to 3.4% y/y; Q3 GDP holds at 4.3%",
+   "url": "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"
+  },
+  {
+   "title": "Global View: Evening wrap, chip stocks bounce back",
+   "url": "https://global-view.com/market-desk/evening-wrap-chip-stocks-bounce-back/"
+  },
+  {
+   "title": "FinanceCalendar: US initial jobless claims (released Dec 23)",
+   "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-24-2026/"
+  },
+  {
+   "title": "Benzinga: AMD forecast, tight CPU supply meets export-control risks",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64409306/amd-stock-forecast-tight-cpu-supply-meets-export-control-risks"
+  },
+  {
+   "title": "Coinpaper: NYSE and Nasdaq Christmas Eve 2026 hours",
+   "url": "https://coinpaper.com/40841/is-the-stock-market-open-on-christmas-eve-2026-nyse-and-nasdaq-holiday-hours"
+  }
+ ],
+ "generated_at": "2026-12-23T23:33:35+00:00"
+}
