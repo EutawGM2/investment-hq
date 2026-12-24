@@ -1,0 +1,68 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Thu Dec 24",
+ "date": "2026-12-24",
+ "headline": "The extended US-China trade truce and megacap gains lifted stocks in a thin half-day session (S&P 500 +0.71%, Dow +0.86% to 50,539, Nasdaq +0.63%), but the gain was too small and volume too light for a follow-through day.",
+ "bullets": [
+  "Drivers: Washington pushed the US-China trade truce deadline from January to July 2027, and Meta and Alphabet led megacaps higher. Communication services (+1.2%) was the best sector.",
+  "Chips stayed mixed (Nvidia +0.7%, AMD -1.3%, Marvell -2.4%) as China weighs a response to the new AI-chip export bill; the chip index lost 4.4% this week.",
+  "Not a follow-through day: the S&P's 0.71% gain was short of the 1.25% bar and volume was roughly half its 20-day average. Not a distribution day either (that needs a decline on higher volume).",
+  "Breadth was strong: NYSE gainers beat losers about 4 to 1. The 10-year yield held near 5.03%, and futures pricing still leans toward a quarter-point Fed hike in January, which fits the engine's stagflation regime.",
+  "Engine data is late: the evening run had not posted by this briefing, so models, signals and the ledger below are from the previous evening run."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "No new signals yet: today's evening engine run had not posted. The most recent entries (dated Dec 22) were LNG on Momentum and CAN SLIM, NUE on Momentum, and XLY (consumer discretionary) on Sector rotation.",
+    "Five names sit on two model lists (Momentum + CAN SLIM): FTNT, LNG, NUE, OKTA, TRGP. Note that M is still a rally attempt, not a confirmed uptrend, so O'Neil's lean is patience on new stock buys.",
+    "Sector rotation still holds XLC (communication services), and that sector led again today."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "Leaders since entry: PLTR (CAN SLIM, Dec 17) +5.6% (+4.0 pts vs S&P), TRGP (CAN SLIM, Dec 17) +4.5% (+2.8 pts), XLC (Sector, Dec 18) +2.3% (+2.1 pts), FOX/FOXA (CAN SLIM, Dec 21) about +1.9%.",
+    "Laggards: TXN (Momentum, Dec 18) -2.7% (-2.9 pts vs S&P), TGT (CAN SLIM, Dec 17) -1.6% (-3.2 pts), GWW (CAN SLIM, Dec 18) -1.1%.",
+    "No model has a scored 20-day result yet (all still 'collecting data'), so these are early, small-sample readings, not a track record."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "No engine-list names reported tonight. The next scheduled reports on the engine's calendar are STZ (Jan 5, before the open), then DAL, JPM, C, WFC and other banks Jan 11-14."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "Markets are closed Friday for Christmas. Trading resumes Monday, Dec 28.",
+    "Wednesday, Dec 30, 2 PM ET: minutes of the Fed's Dec 8-9 meeting, a read on how many officials want more hikes.",
+    "Markets close again Friday, Jan 1. The Santa Claus rally window (last five sessions of December plus the first two of January) began today; it is a seasonal tendency, not a forecast."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Reuters via Spokesman-Review: Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+  },
+  {
+   "title": "Archyde: Wall Street indexes rise after shortened session on trade truce extension",
+   "url": "https://www.archyde.com/wall-street-indexes-rise-shortened-session-trade-truce-extension/"
+  },
+  {
+   "title": "El Balad: Dow closes at 50,539 on Christmas Eve, market shut Friday",
+   "url": "https://el-balad.com/17079010"
+  },
+  {
+   "title": "Federal Reserve: December 2026 calendar (FOMC minutes)",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+  },
+  {
+   "title": "NYSE Group 2026-2028 holiday and early closings calendar",
+   "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
+  }
+ ],
+ "generated_at": "2026-12-24T23:28:17+00:00"
+}
