@@ -1,0 +1,105 @@
+{
+ "type": "weekly",
+ "title": "Weekly model review \u00b7 Fri Dec 25",
+ "date": "2026-12-25",
+ "headline": "Stocks posted a second straight weekly gain in a four-day holiday week (S&P 500 +1.8%) as the US-China trade truce was extended, but the models slipped further behind: their 5-day record against the S&P 500 went from +0.2 points last week to -0.3. CAN SLIM is still the only model ahead at 5 days, and every verdict remains \"too early to judge\".",
+ "bullets": [
+  "Markets: the S&P 500 rose about 1.8% for the week to 7,431, the Dow 1.9% to 50,539, the Nasdaq 1.2% and the Russell 2000 0.5%. The S&P ended about 5% below its October record. Markets were closed Friday for Christmas.",
+  "Drivers: a chip selloff early in the week over a congressional bill curbing AI chip exports to China, sticky inflation data (core PCE at 3.4% a year), then a six-month extension of the US-China trade truce. Futures markets largely price a quarter-point Fed rate hike in January, and the 10-year yield sat near 5.0%.",
+  "Engine backdrop: macro regime still 'stagflation'. Market direction (M) moved from a rally attempt to 'uptrend under pressure' after Thursday's run, with 6 distribution days (heavy-volume down days) in the last 25 sessions and the S&P below its 50-day average.",
+  "Models' week: 17 new signals Monday to Wednesday (10 CAN SLIM, 5 Momentum, 2 Sector rotation, none from Value or Mean reversion). Five were repeat entries of names a model had already logged.",
+  "Scorecard: 108 signals scored at 5 days now trail the S&P 500 by 0.3 points on average (43% beat it); 135 scored at 1 day trail by 0.4 (36% beat it). The first 20-day scores arrive Monday, Dec. 28.",
+  "Engine data runs through Wednesday's close (Dec. 23): Thursday's half-day session is not in the ledger yet, and there is no Friday run because of the holiday."
+ ],
+ "sections": [
+  {
+   "title": "Momentum",
+   "bullets": [
+    "Live record: 37 signals since Nov. 27. At 1 day (35 scored) the average trailed the S&P 500 by 0.5 points and 37% beat it. At 5 days (28 scored) it trailed by 1.1 points (median -1.9), with 36% beating it, down from -0.5 last week.",
+    "This week: Moderna (MRNA, a repeat) on Monday, Cheniere (LNG) and Nucor (NUE, a repeat) on Tuesday, Roivant (ROIV) and SharkNinja (SN) on Wednesday.",
+    "Best: Palo Alto Networks' Nov. 30 entry, still 14.3 points ahead of the S&P at 5 days; among recent entries, Fortinet (FTNT, Dec. 17) is 8.6 points ahead since entry. Worst: CrowdStrike's Dec. 3 entry, 8.8 points behind at 5 days, and Marriott (MAR, Dec. 11), 9.0 behind since entry.",
+    "Backtest (835 scored 20-day signals since Jan. 2025): beat the S&P by 2.3 points over 20 days, 52% beating it; at 5 days it was +0.8. As a 20-day portfolio it returned 80.8% vs 27.5% for the S&P, with a deeper worst drop (-29.2% vs -18.8%).",
+    "Live vs backtest: live 5-day results (-1.1) are well below the backtest (+0.8). The engine's price regime now reads 'uptrend, volatile', where the backtest's 28 signals beat the S&P by 5.1 points over 20 days, but 28 cases is a small sample.",
+    "Verdict: too early to judge (0 scored 20-day signals; the 30th signal, from Dec. 17, is scored around Jan. 19). Watch: its live 5-day edge has swung from +2.5 two weeks ago to -1.1."
+   ]
+  },
+  {
+   "title": "Mean reversion",
+   "bullets": [
+    "Live record: 5 signals, all now scored at 5 days: they trailed the S&P by 2.7 points on average, and only Microsoft (Dec. 4, +0.9) beat it. No new signals this week; its list is empty.",
+    "Best: Chevron (CVX, Dec. 14), 0.3 points ahead since entry. Worst: MetLife (MET, Dec. 10), 5.2 points behind at 5 days; Prudential (PRU) is 3.9 behind since entry.",
+    "Backtest (327 scored 20-day signals): trailed the S&P by 0.9 points over 20 days, with 43% beating it. As a portfolio it returned 13.6% vs 27.5% for the S&P, with a deeper worst drop (-26.3% vs -18.8%).",
+    "Verdict: too early to judge live. Backtest and live record agree, so it stays the leading candidate to adjust or retire when 20-day results arrive."
+   ]
+  },
+  {
+   "title": "Value",
+   "bullets": [
+    "Live record: 14 signals, none new this week. At 5 days (13 scored) the average trailed the S&P by 1.3 points (23% beat it, median -3.0). Short horizons say little about a months-to-years model.",
+    "Best: SanDisk (SNDK, Nov. 27), 20 points ahead at 5 days, but its entry price is still missing, so that figure can't be trusted. Among recent entries, Lululemon (LULU, Dec. 18) is 4.3 points ahead since entry. Worst: Universal Health (UHS, Nov. 27), 7.6 behind at 5 days, then FIS (6.4) and Comcast (6.2).",
+    "No backtest: a fair test needs fundamentals as they stood at each past date.",
+    "Verdict: too early to judge. Adjust (data), now urgent: SNDK's 20-day score is due Monday and will be wrong or missing without an entry price."
+   ]
+  },
+  {
+   "title": "Sector rotation",
+   "bullets": [
+    "Live record: 11 signals. At 1 day (10 scored) the average trailed the S&P by 0.6 points (40% beat it); at 5 days (8 scored) by 1.5 points (25% beat it).",
+    "This week: consumer discretionary (XLY, Dec. 22, its fifth entry) and consumer staples (XLP, Dec. 23). Today's list is health care, communication and staples.",
+    "Best: communication (XLC, Dec. 18), 1.7 points ahead since entry. Worst: energy (XLE, Dec. 10), 7.2 behind at 5 days; real estate (XLRE, Dec. 15) is 3.5 behind.",
+    "Backtest (137 scored 20-day signals): trailed the S&P by 0.3 points over 20 days and 0.9 over 60. As a portfolio it returned 6.5% vs 26.4%, with a slightly shallower worst drop (-15% vs -16.2%).",
+    "Verdict: too early to judge live. Watch: live and backtest still agree that it cushions rather than beats the market."
+   ]
+  },
+  {
+   "title": "CAN SLIM",
+   "bullets": [
+    "Live record: 78 signals. At 1 day (71 scored) the average trailed the S&P by 0.1 points (41% beat it). At 5 days (54 scored) it beat the S&P by 0.8 points (median +0.8), with 56% beating it, down from +1.3 last week.",
+    "This week: 10 signals, 7 of them on Wednesday alone (AbbVie, AMD, CrowdStrike, ICE, Moderna, Palo Alto, PTC), plus Fox (both share classes) and Cheniere earlier in the week. AbbVie and AMD were repeats.",
+    "Best: Arista Networks (ANET, Dec. 11), 16.2 points ahead at 5 days and 17.8 since entry; Everpure (P, Dec. 17) is 7.1 ahead since entry. Worst: Clorox (CLX, Dec. 10), 12.5 behind since entry; Yum Brands and Estee Lauder (both Dec. 15), each about 8.5 behind at 5 days.",
+    "No backtest yet. The screen's M letter now passes on 'uptrend under pressure', though 6 distribution days is a warning O'Neil readers watch closely.",
+    "Verdict: too early to judge. It should reach 30 scored 20-day signals around Dec. 31, the first model with a live record that can be judged."
+   ]
+  },
+  {
+   "title": "Opportunity score 85+",
+   "bullets": [
+    "Still no stock at 85 or higher, so no signals. The top score is Cboe (CBOE) at 70.3. The market-direction factor rose to 60 from 20 last week as M improved, but no name came close to the bar.",
+    "Verdict: too early to judge. If M improves further and names still can't clear 85, the threshold may need a look."
+   ]
+  },
+  {
+   "title": "Confluence",
+   "bullets": [
+    "Same-day signals from two models: Nucor (Nov. 27), Targa (Nov. 30 and Dec. 17) and now Cheniere (Dec. 22). At 1 day, 3 of the 4 beat the S&P (average +0.7 points) vs 34% of 127 single-model signals (average -0.5). At 5 days, the 2 scored ones averaged +7.6 vs -0.6 for 104 single-model signals.",
+    "That is four cases, two of them Targa, so it can't support a conclusion yet. Cheniere, the newest, is 1.4 points behind since entry.",
+    "Names on two lists today (all Momentum + CAN SLIM): CrowdStrike, Fortinet, Cheniere, Moderna, Okta, Palo Alto and SharkNinja, a list tilted toward cybersecurity."
+   ]
+  },
+  {
+   "title": "Biases to watch",
+   "bullets": [
+    "Small samples: no model has a 20-day result yet, and every live signal was logged during one correction-and-rebound stretch, so the record reflects one market mood.",
+    "Double counting: 43 of 145 ledger entries repeat a name the same model already logged; Targa has 7 entries across two models. Moderna, Cheniere and CrowdStrike were logged by both models this week. Averages look more independent than they are.",
+    "Regime: most backtest history is calm uptrends (705 of Momentum's 835 scored 20-day signals). The 'uptrend, volatile' figures that now apply rest on 28 or fewer cases per model.",
+    "Survivorship: backtests use today's S&P 500 and Nasdaq-100 members, so stocks that dropped out since 2025 are missing, which flatters Momentum most.",
+    "Look-ahead: the 'names on two lists' view uses today's lists, so only same-day two-model signals are a clean test. Data quality: SNDK's entry price is still missing, and Thursday's session is not yet scored."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Company Chronicle: Stocks end the Christmas Eve half-day higher (Dec. 24, 2026)",
+   "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+  },
+  {
+   "title": "Reuters via Yahoo Finance: Dow jumps 400 points, Wall Street on track for winning week",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jumps-400-points-wall-160424166.html"
+  },
+  {
+   "title": "Reuters via Yahoo Finance: US stock futures edge higher as US-China trade truce lifts sentiment",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
+  }
+ ],
+ "generated_at": "2026-12-26T00:23:28+00:00"
+}
