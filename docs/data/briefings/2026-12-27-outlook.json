@@ -1,0 +1,193 @@
+{
+ "type": "outlook",
+ "title": "Outlook \u00b7 Week of Dec 28",
+ "date": "2026-12-27",
+ "headline": "A four-day, year-end week with the Fed minutes on Wednesday as the main event: the market is in the Santa Claus window with breadth improving, but 5% Treasury yields, a Fed still hiking and the unsigned China chip bill keep the engine at \"uptrend under pressure.\"",
+ "bullets": [
+  "Last week: S&P 500 +1.8% to 7,430.93, Dow +1.9% to 50,539, Nasdaq +1.2% to 25,187 in a holiday-short week. The US-China trade truce was extended to July 10, 2027, but chip stocks (SOX index) fell 4.4% on the AI chip export bill.",
+  "The index is about 5% below its Oct 6 record close (7,818.93). The VIX (the market's fear gauge) closed Thursday near 14.8, its lowest since September.",
+  "Regime (engine, FRED data): Stagflation. Inflation is the clear part (CPI 3.73%, core PCE 3.41%); growth is mixed, with payrolls at -6k in November but jobless claims low at 181k and Q3 GDP revised to 4.3%.",
+  "Market direction (M): \"Uptrend under pressure\" with 6 distribution days (heavy-volume down days) in the last 25 sessions. Breadth is improving: 55% of S&P stocks are above their 50-day average, up from 36.7% five days earlier, with 21 new highs and 0 new lows.",
+  "What matters this week: (1) Wednesday's FOMC minutes and how many officials want more than two hikes in 2027; (2) whether the President signs the AI chip export bill and how Beijing answers; (3) 10-year yields holding above 5% during $183B of 2-, 5- and 7-year Treasury auctions.",
+  "Engine data is current (last run 3 h before this briefing, all steps ok). Model lists reflect Thursday's Dec 24 close."
+ ],
+ "sections": [
+  {
+   "title": "Calendar",
+   "bullets": [
+    "Mon Dec 28: November goods trade deficit 8:30 AM ET (forecast about -$145.8B); Dallas Fed manufacturing 10:30 AM; $69B 2-year and $70B 5-year Treasury auctions.",
+    "Tue Dec 29: October Case-Shiller and FHFA home prices 9:00 AM (FHFA forecast +2.3% y/y); $44B 7-year auction.",
+    "Wed Dec 30: Chicago PMI 9:45 AM; FOMC minutes from the Dec 8-9 meeting at 2:00 PM. That meeting raised rates a quarter point to 4.00-4.25%, unanimously, and the median official sees two more hikes in 2027.",
+    "Thu Dec 31: weekly jobless claims 8:30 AM. Stocks trade a full day; the bond market closes early at 2:00 PM. Fri Jan 1: markets closed.",
+    "Fed path: futures largely price another quarter-point hike at the January meeting, per Reuters.",
+    "Earnings: no major reports this week. Next engine-calendar names: Constellation Brands (STZ) Jan 5 before the open, then the big banks from Jan 14 (JPM, C, WFC, MS).",
+    "Engine name to flag: Viatris (VTRS, Momentum list) had an FDA decision date that fell on Sunday Dec 27, so news could land early in the week. Praxis (PRAX) is in the same position; Cogent (COGT) expects its Dec 30 date to slip.",
+    "Policy: the AI chip export bill is waiting for the President's signature (he has said he will sign; no deadline reported). Congress returns Jan 3; government funding runs to Mar 19, so there is no shutdown risk this week."
+   ]
+  },
+  {
+   "title": "History says",
+   "bullets": [
+    "Seasonal: the Santa Claus window (last five sessions of December plus the first two of January) runs through Tue Jan 5. CNBC puts the typical gain at about 1.6%; the reference level is the Dec 23 close of 7,378.44.",
+    "After a Fed rate hike (engine study, n=53): the S&P 500's median move 30 trading days later was +0.52%, up in 58% of cases; energy (+2.4 pts vs SPY) and utilities (+1.3) did best. The Dec 9 hike's 30-day window runs into late January. Limitation: the cases span very different past cycles, and the 30-day median is small relative to normal swings.",
+    "After the S&P 500 entered a correction (n=17; last on Nov 20): the 30-day median was -1.39%, up only 38% of the time, with utilities (+4.3 pts) and staples (+1.8) leading. Limitation: small sample, and the market has since recovered much of the drop.",
+    "After a VIX spike above 30 (n=37; last on Nov 20): the 30-day median was +1.52%, up 58% of the time, led by technology. The two November studies point in opposite directions, which is a reminder these are historical tendencies, not forecasts.",
+    "No CPI or Fed decision falls this week, so the hot/cool CPI studies don't apply until the January print."
+   ]
+  },
+  {
+   "title": "Sectors & themes",
+   "bullets": [
+    "Engine sector map: Communication services is the only sector Leading; Technology is Improving. Energy and materials are Lagging; everything else, including health care and staples, is Weakening.",
+    "The Sector rotation model holds XLC, XLV and XLP, a mix of the leader and two defensive groups that are losing momentum.",
+    "Theme with evidence: networking and AI data-center gear. Communications is the #1 industry group (RS 93, up 29.8% in a month) led by Arista (ANET), Cisco (CSCO) and Motorola Solutions; ANET and CSCO are CAN SLIM A names at new highs. The catch: ANET is 24% above its 50-day average, which O'Neil would call extended.",
+    "Second theme: life-science tools and biotech (groups #2 and #3), with Charles River, Revvity, Moderna and Regeneron leading. The rally is concentrated in a few names with big news, not the whole group.",
+    "The Value model's list is mostly insurers (ALL, HIG, ACGL, PRU and new entry TRV). Insurers earn more on their bond portfolios when yields are high, which fits a 5% 10-year.",
+    "Chips are the soft spot: semiconductors fell 4.4% last week on the export bill even as the Nasdaq rose. A signed bill and any Chinese retaliation would hit chipmakers' China sales first and could help US networking and security names less exposed to China.",
+    "Positioning (CFTC, as of Dec 21, delayed data): speculators are crowded long Nasdaq 100 futures (93rd percentile of 3 years) and crowded short crude oil (1st percentile). Crowded trades can unwind fast in either direction."
+   ]
+  },
+  {
+   "title": "Insider buying",
+   "bullets": [
+    "No cluster buys (several insiders buying together) in the engine's 90-day window this week; every name has a single buyer.",
+    "Palantir (PLTR): director Peter Thiel bought 850,100 shares (about $122M at $143.81) on Nov 20, held indirectly and made under a 10b5-1 pre-set trading plan. It's a large vote of confidence, but CEO Alex Karp sold option-linked shares the same week, and filings show 35 open-market insider sales in the prior six months.",
+    "Smaller single buys: United Rentals (URI, about $150K), VeriSign and Charles River (token amounts). Too small to read much into."
+   ]
+  },
+  {
+   "title": "Watch list beyond the top 5",
+   "bullets": [
+    "Also on two model lists (Momentum + CAN SLIM): Palo Alto Networks (PANW) and Okta (OKTA). With FTNT, that puts three cybersecurity names on both lists, so the theme is crowded.",
+    "Bases near buy points (engine): Amgen, Dollar Tree, Targa, ICE, Thermo Fisher, Waters, Mastercard and Visa are all in flat bases near their pivots. In an \"uptrend under pressure\" market, O'Neil's rule is that breakouts fail more often, so volume on the breakout matters."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "SN",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Top opportunity score in the engine (70.8), on two model lists, CAN SLIM tier A with RS 98 and 6.9% off its high.",
+   "case_for": "Q3 net sales rose 21% to $1.98B with international up 25%. Adjusted EPS rose 56% to $2.34, and full-year guidance was raised on sales, EPS and EBITDA. Big holders are adding (8 adding vs 2 trimming in the latest 13F filings).",
+   "case_against": "Much of the margin jump came from one-time tariff refunds (about $244M gross in Q3), so underlying margins are lower than the headline. Inventory is up 42% since year-end, short interest is high at 9.7% of float, and consumer discretionary is a Weakening sector. Any new tariffs hit an importer like SN directly.",
+   "catalyst": "No earnings date in the engine calendar yet; tariff headlines are the near-term swing factor.",
+   "risk": "Market direction is under pressure; a crowded short base can amplify moves either way."
+  },
+  {
+   "ticker": "FTNT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On two model lists, at a new high with RS 98; cybersecurity shows up on both lists three times (FTNT, PANW, OKTA).",
+   "case_for": "Q3 revenue rose 20% to $2.08B, product revenue rose 37% and billings rose 29% to $2.34B. Fortinet raised full-year billings guidance for the third time and now expects 20% revenue growth, with a 38% non-GAAP operating margin.",
+   "case_against": "The stock is 30% above its 50-day average, very extended by O'Neil standards (risk/reward score 12 of 100). Most analysts rate it Hold (12 Buy, 33 Hold, 6 Sell). Non-GAAP gross margin slipped to about 79.6% from 81.6%, and the product surge may be a firewall refresh cycle that fades.",
+   "catalyst": "No dated catalyst this week; Q4 guidance calls for $2.775-2.925B of billings.",
+   "risk": "Chasing an extended stock in a pressured market is where O'Neil-style losses usually come from."
+  },
+  {
+   "ticker": "CBOE",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "CAN SLIM tier A with all seven letters passing, RS 96 and 4% off its high; second-highest opportunity score (70.7) with a strong risk/reward score.",
+   "case_for": "Q3 net revenue rose 18% to $712M and adjusted EPS rose 36% to $3.63. Index options volume rose 24% and adjusted operating margin reached 71%. Guidance was raised to high-teens organic growth with lower expenses.",
+   "case_against": "Exchanges earn more when markets are jumpy, and the VIX is near its lowest since September. Big holders are mostly trimming (1 adding vs 8 trimming), US equity market share fell to 8.9% from 9.8%, and Cboe lists losing exclusive rights to some index options as a risk.",
+   "catalyst": "No dated catalyst; a volatility pickup around the minutes or the chip bill would help volumes.",
+   "risk": "Low-volatility stretches can slow trading revenue for a quarter or two."
+  },
+  {
+   "ticker": "CPAY",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "Broke out of a flat base at its 462.68 pivot on Dec 23 (engine alert); the engine's base check still has it in the buy zone.",
+   "case_for": "Q3 revenue of $1.38B grew about 18% and adjusted EPS of $7.54 grew 32%, its fifth straight beat, with corporate payments revenue up 41%. Full-year adjusted EPS guidance was raised to $27.90-28.10, and it bought back $747M of stock in the quarter.",
+   "case_against": "Part of the growth is from acquisitions; organic growth in corporate payments was 18%, not 41%. The Q4 outlook assumes fuel at $4.90 a gallon, so cheaper fuel would hurt fuel-card revenue. Heavy buybacks and a pending divestiture add balance-sheet moving parts, and breakouts fail more often when M is under pressure. Note: these quarterly figures come from a secondary summary, not the company release.",
+   "catalyst": "Dec 21 8-K filing (details on SEC.gov); next is the Q4 report, not yet dated.",
+   "risk": "A close back well below the 462.68 pivot would mean the breakout failed."
+  },
+  {
+   "ticker": "MRNA",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On two model lists after a roughly 750% gain in 2026; leads the #3 industry group (biotech).",
+   "case_for": "The FDA accepted the melanoma vaccine application (with Merck's Keytruda) with priority review, and the Phase 3 trial cut the risk of recurrence or death by 42%. Q3 revenue rose 29% to $1.31B with a $0.38 profit, and an interim bladder cancer readout cleared its bar on Dec 17.",
+   "case_against": "It trades at about 39 times trailing sales; the average analyst target is about 31% below the price, and JPMorgan is underweight. Trailing losses are still $2.8B with negative free cash flow, and it sold $3B of convertible notes. The bladder update gave no efficacy numbers, and the company president sold about $220M of stock on Dec 3 under a pre-set plan.",
+   "catalyst": "FDA decision on the melanoma vaccine targeted for June 28, 2027; kidney cancer readout expected early 2027.",
+   "risk": "Binary FDA and trial risk on a stock priced for success; the engine's Dec 23 entry is already 1.3 points behind the S&P 500."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Premarket Daily: Week ahead, Fed minutes, chip bill (Dec 27)",
+   "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+  },
+  {
+   "title": "Vanderbilt Report: Week ahead Dec 28, 2026 - Jan 3, 2027",
+   "url": "https://vanderbiltreport.com/week-ahead-december-28-2026-january-3-2027/"
+  },
+  {
+   "title": "TraderFactor: FOMC minutes and year-end trading",
+   "url": "https://traderfactor.com/outlook-this-week-fomc-minutes-year-end-trading/"
+  },
+  {
+   "title": "Reuters via Spokesman-Review: Wall Street ends higher on Christmas Eve",
+   "url": "https://spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-"
+  },
+  {
+   "title": "Kalkine: S&P 500 second straight weekly gain",
+   "url": "https://kalkine.com/news/general-news/did-wall-street-post-a-second-straight-weekly-gain-as-the-sp-500-rose-178"
+  },
+  {
+   "title": "Reuters via The Daily Record: Fed raises rates, sees 2027 hikes",
+   "url": "https://thedailyrecord.com/2026/12/09/federal-reserve-raises-rates-quarter-point-2027-hikes/"
+  },
+  {
+   "title": "Newsquawk: FOMC snap analysis, hawkish dots",
+   "url": "https://www.newsquawk.com/headlines/fomc-snap-analysis-fed-hikes-25bps-as-expected-decision-unanimous-hawkish-dot-plots"
+  },
+  {
+   "title": "SharkNinja Q3 2026 results (Business Wire)",
+   "url": "https://www.morningstar.com/news/business-wire/20261104916217/sharkninja-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "Fortinet Q3 2026 results",
+   "url": "https://finviz.com/news/410526/fortinet-reports-strong-third-quarter-2026-financial-results"
+  },
+  {
+   "title": "Cboe Q3 2026 results",
+   "url": "https://finviz.com/news/412485/cboe-global-markets-reports-results-for-third-quarter-2026"
+  },
+  {
+   "title": "24/7 Wall St.: Corpay Q3 2026",
+   "url": "https://247wallst.com/cards/corpay-q3-2026-earnings-cpay-01m6mbxg3z8d58n59xypgvdgfb"
+  },
+  {
+   "title": "24/7 Wall St.: Moderna closed up 9.6%",
+   "url": "https://247wallst.com/investing/2026/12/18/moderna-stock-closed-up-9-6-is-it-time-to-take-profits/"
+  },
+  {
+   "title": "FinanceFeeds: Moderna up 751% in 2026",
+   "url": "https://financefeeds.com/moderna-stock-up-751-percent-2026-melanoma/"
+  },
+  {
+   "title": "Motley Fool: Why Moderna soared (Dec 17)",
+   "url": "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/"
+  },
+  {
+   "title": "24/7 Wall St.: Peter Thiel's $122M Palantir purchase",
+   "url": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/"
+  },
+  {
+   "title": "Unusual Whales: Thiel Palantir purchase under trading plan",
+   "url": "https://unusualwhales.com/news/palantir-director-peter-thiel-reports-stock-purchase-under-trading-plan-2026-11-25"
+  }
+ ],
+ "generated_at": "2026-12-27T22:49:09+00:00"
+}
