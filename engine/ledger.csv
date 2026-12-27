@@ -147,3 +147,4 @@ date,model,ticker,entry,score,ret1,ret5,ret20,ret60,ex1,ex5,ex20,ex60
 2026-12-24,momentum,HUM,435.11,58.7,,,,,,,,
 2026-12-24,canslim,FOXA,74.13,75.0,,,,,,,,
 2026-12-24,canslim,GWW,1433.16,75.0,,,,,,,,
+2026-12-24,value,TRV,385.98,92.7,,,,,,,,
