@@ -1,0 +1,191 @@
+{
+ "type": "premarket",
+ "title": "Premarket \u00b7 Mon Dec 28",
+ "date": "2026-12-28",
+ "headline": "Futures are lower (S&P 500 about -0.6%, Nasdaq-100 about -1%) after a US military strike on Cuba and fresh chip-export friction, so the final week of 2026 opens with a test of the engine's \"uptrend under pressure\" market.",
+ "bullets": [
+  "Futures around 8:20 AM ET (Yahoo Finance): S&P 500 -0.6%, Nasdaq-100 -0.9%, Dow -0.4%, Russell 2000 -0.5%. The VIX (fear gauge) is up about 16% to 17.2. WTI crude is flat near $81, the 10-yr yield near 5.03%, gold -1% and bitcoin -2%.",
+  "Overnight: the US hit a military facility and shipyard in Havana's port, which the White House said was building drones; it says no more strikes are planned unless Cuba retaliates. The FAA closed Cuban airspace to US airlines until 2 PM ET, and American, Delta, United and JetBlue are down more than 2% premarket.",
+  "Chips: Yahoo reports Trump said Sunday he won't sign the AI chip export bill, but it still becomes law without his signature because his 10-day window ends before this Congress does on Jan 3. China has threatened countermeasures, and chip stocks are lower premarket.",
+  "Calendar: November goods trade balance (forecast about -$145.6B) and wholesale and retail inventories at 8:30 AM; Dallas Fed manufacturing (forecast 4.5) at 10:30 AM; $69B 2-yr and $70B 5-yr Treasury auctions. No major earnings. Fed minutes are Wednesday.",
+  "M read (engine): \"uptrend under pressure\" with 6 distribution days (heavy-volume down days) in 25 sessions; SPY is above its 50- and 200-day averages and 55% of S&P stocks are above their 50-day. A heavy-volume selloff today would add a 7th, so O'Neil's lean is to be very selective with new buys.",
+  "Engine: no run since Sunday's (all steps ok, 18 h old), so lists reflect the Dec 24 close. New signals: Humana (Momentum), Travelers (Value), Grainger and Fox (CAN SLIM). The five two-list names are all Momentum + CAN SLIM: FTNT, MRNA, OKTA, PANW, SN."
+ ],
+ "sections": [
+  {
+   "title": "Today's catalysts",
+   "bullets": [
+    "Cuba strike, second-order effects: airlines are the first hit (Cuban airspace closed until 2 PM ET, American cancelled its Cuba flights today). Caribbean travel names could feel it too if the conflict widens; Carnival (CCL) is one of the engine's leaders in the Hotels, Restaurants & Leisure group. Oil has barely moved, so markets are treating it as contained for now.",
+    "Chip export bill: if it becomes law, the most powerful AI chips can't be licensed to China, and allies get 150 days to align their chip-tool limits. Applied Materials got about 27% of fiscal 2026 revenue from China, and ASML and Tokyo Electron are exposed through the allied rules. Networking and security names on the engine lists (ANET, CSCO, FTNT, PANW) sell little to China, but a selloff in chips can drag tech broadly.",
+    "Rates: the 10-yr yield is holding near 5% into $139B of 2- and 5-yr auctions today (7-yr Tuesday). Weak demand would push yields up, which hits high-valuation software (OKTA, PANW, FTNT, PLTR) hardest; insurers like Travelers earn more on their bond portfolios when yields stay high.",
+    "Engine names with news: Viatris (VTRS, Momentum list) won FDA approval on Dec 22 for Kladglo, a fast-acting, non-opioid meloxicam pill for acute pain, launching early in Q1 2027. Next engine-calendar earnings: Constellation Brands (STZ) Jan 5 before the open.",
+    "History says: no engine event study matches today (no Fed decision, CPI release, oil spike or VIX spike above 30). The Fed-minutes day Wednesday is not a decision, so the rate-hike study does not apply."
+   ]
+  },
+  {
+   "title": "Signal ledger check (engine, through Dec 24)",
+   "bullets": [
+    "Early leaders: FOXA's Dec 21 CAN SLIM entry is +3.3% (+2.1 pts vs SPY) and NUE's Dec 22 Momentum entry +2.35% (+0.77 pts). Laggards: AMD (CAN SLIM, Dec 23) -1.34% (-2.13 pts) and MRNA (CAN SLIM, Dec 23) -0.5% (-1.29 pts).",
+    "Every model is still \"collecting data\": the live ledger began Nov 27 and no 20-day results exist, so these are anecdotes, not a track record."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "PANW",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On both lists; CAN SLIM entry Dec 23 at 496.60 is +0.88% (+0.09 pts vs SPY).",
+   "case_for": "Fiscal Q1 revenue rose 39% to $3.45B, next-gen security ARR (annual recurring revenue) rose 66% to $9.73B and RPO (contracted future revenue) rose 35% to $21.0B. Non-GAAP EPS was $1.05 vs $0.93, beating estimates, and full-year guidance was raised to $14.52-14.57B of revenue.",
+   "case_against": "Much of the jump comes from acquisitions: amortization of acquired assets rose to $282M from $39M, and GAAP operating margin fell to about 3% from 12%. Adjusted free-cash-flow margin dropped to 56% from 69%, another deal (Applied Compute) is pending, and three cybersecurity names on both lists means a crowded theme.",
+   "catalyst": "Fiscal Q2 results in February (guide: $3.53-3.55B revenue, ARR $10.20-10.22B).",
+   "risk": "Rising yields and any rotation out of software hit high-multiple names first; integration slips would show up in ARR."
+  },
+  {
+   "ticker": "OKTA",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On both lists; identity security is the third cyber name on both lists.",
+   "case_for": "Q3 revenue rose 12% to $834M, RPO rose 17% to $5.02B and non-GAAP EPS rose 27% to $1.04. Customers paying $1M+ a year rose 21% to 630, and full-year revenue and free-cash-flow guidance were raised.",
+   "case_against": "The Q4 guide was light: revenue growth slows to 10-11% and EPS of $0.97-0.99 was below the $1.03 expected, and shares fell about 8.5% after hours on the report. Growth near 10% is slow for a stock that more than doubled this year.",
+   "catalyst": "Q4 results in late February or early March; cRPO guide $2.818-2.828B.",
+   "risk": "Further deceleration would challenge the momentum case; a security incident would be a direct hit."
+  },
+  {
+   "ticker": "SN",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "Top opportunity score in the engine (70.8), CAN SLIM A with RS 98, 6.9% off its high.",
+   "case_for": "Q3 net sales rose 21% to $1.98B (international +25%), adjusted EPS rose 56% to $2.34 and guidance was raised. 13F filings show 8 big holders adding vs 2 trimming.",
+   "case_against": "About $244M of one-time tariff refunds flattered Q3 margins, inventory is up 42% since year-end and short interest is high at 9.7% of float. Consumer discretionary is a Weakening sector.",
+   "catalyst": "No dated catalyst; tariff headlines are the swing factor.",
+   "risk": "A risk-off day hits crowded consumer names; heavy short interest amplifies moves both ways."
+  },
+  {
+   "ticker": "FTNT",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On both lists, CAN SLIM A with RS 98 at a new high.",
+   "case_for": "Q3 revenue rose 20% to $2.08B, product revenue rose 37% and billings rose 29%; full-year guidance was raised for a third time.",
+   "case_against": "It is 30% above its 50-day average, very extended by O'Neil standards (engine risk/reward score 12 of 100). Most analysts rate it Hold (12 Buy, 33 Hold, 6 Sell), and the product surge may be a firewall refresh cycle that fades.",
+   "catalyst": "No dated catalyst; Q4 results in February.",
+   "risk": "Extended leaders tend to give back the most on market pullbacks like the one futures show this morning."
+  },
+  {
+   "ticker": "HUM",
+   "models": [
+    "Momentum"
+   ],
+   "why": "New Momentum signal Dec 24 (entry 435.11).",
+   "case_for": "Q3 revenue rose 26% to $41.2B as Medicare members rose to 11.2M from 8.3M, and Humana raised its 2026 adjusted EPS outlook to at least $9.50 from at least $9.00. Its CenterWell primary-care arm added about 147,000 patients this year.",
+   "case_against": "Growth is costly: the medical loss ratio (share of premiums paid out in care) rose to 93.9% from 91.1%, and the insurance segment swung to a $303M operating loss. New Medicare Advantage members run at higher costs, star-rating cuts are a revenue headwind, and health care is a Weakening sector.",
+   "catalyst": "Q4 results and 2027 guidance (date not yet in the engine calendar).",
+   "risk": "Medicare payment-rate decisions and medical-cost trends can move the stock 10-20% in a day."
+  },
+  {
+   "ticker": "TRV",
+   "models": [
+    "Value"
+   ],
+   "why": "New Value signal Dec 24 (entry 385.98); insurers make up half the Value list.",
+   "case_for": "Q3 core EPS rose to $9.18 from $8.14, the combined ratio (costs per premium dollar) improved to 86.8% and investment income hit a record $1.10B. Management expects fixed-income investment income above $3.6B in 2027, and it bought back $1.5B of stock in the quarter.",
+   "case_against": "Pricing is cooling: Business Insurance renewal rate change was 0.9% vs 4.3% a year ago, personal auto premiums fell 8% and management won't call a bottom. Book value per share fell 6% on bond losses, and Q4 auto loss ratios typically run higher.",
+   "catalyst": "Q4 results in mid to late January.",
+   "risk": "A soft market (falling insurance prices) plus a catastrophe-heavy quarter would squeeze earnings."
+  },
+  {
+   "ticker": "GWW",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM signal Dec 24 (entry 1433.16); engine risk/reward score 96, in the #4 industry group.",
+   "case_for": "Q3 sales rose 11.3% to $5.18B (organic, constant-currency +14.9%) and adjusted EPS rose 23% to $12.54. Full-year guidance was raised to $19.8-20.0B of sales and $47-48 adjusted EPS, with about $1B of buybacks.",
+   "case_against": "Analysts are cool (6 Buy, 16 Hold, 2 Sell) and the stock is up about 191% in five years. Freight and mix are pressuring gross margin in its core North American business, it has an interim CFO, and industrials is a Weakening sector.",
+   "catalyst": "Q4 results and 2027 guidance in early February.",
+   "risk": "An industrial slowdown would hit both volumes and the premium valuation."
+  },
+  {
+   "ticker": "MRNA",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "On both lists after a roughly 750% gain in 2026; leads the #3 industry group (biotech).",
+   "case_for": "The FDA accepted its melanoma vaccine application (with Merck's Keytruda) with priority review after Phase 3 cut recurrence or death risk by 42%. Q3 revenue rose 29% to $1.31B with a small profit.",
+   "case_against": "It trades at about 39 times trailing sales and the average analyst target is about 31% below the price. Trailing losses are still about $2.8B, it sold $3B of convertible notes, and the CAN SLIM entry is already 1.3 pts behind the S&P 500.",
+   "catalyst": "FDA decision targeted for June 28, 2027; kidney cancer readout early 2027.",
+   "risk": "Binary FDA and trial risk on a stock priced for success."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance: Stock market today, Dec 28 (Cuba strike, chip bill, futures)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+  },
+  {
+   "title": "AP: Asian shares and US futures slip, oil rises (Dec 28)",
+   "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+  },
+  {
+   "title": "Al Jazeera: Trump and the AI chip curbs bill",
+   "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+  },
+  {
+   "title": "StockAnalysis: chip export bill and chipmakers' China sales",
+   "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/"
+  },
+  {
+   "title": "Vanderbilt Report: Week ahead Dec 28 - Jan 3 (auctions)",
+   "url": "https://vanderbiltreport.com/week-ahead-december-28-2026-january-3-2027/"
+  },
+  {
+   "title": "Viatris: FDA approval of Kladglo",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261222ne25874/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management"
+  },
+  {
+   "title": "Palo Alto Networks fiscal Q1 2027 results",
+   "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results"
+  },
+  {
+   "title": "Okta Q3 fiscal 2027 results",
+   "url": "https://finviz.com/news/428822/okta-announces-third-quarter-fiscal-year-2027-financial-results"
+  },
+  {
+   "title": "StockAnalysis: Okta light Q4 forecast",
+   "url": "https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance"
+  },
+  {
+   "title": "Becker's Payer: Humana Q3 2026",
+   "url": "https://www.beckerspayer.com/financial/humana-raises-full-year-outlook-posts-162m-q3-profit/"
+  },
+  {
+   "title": "Insurance Business: Travelers Q3 2026",
+   "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/travelers-q3-2026-record-investment-income-masks-cooling-commercial-pricing-593915.aspx"
+  },
+  {
+   "title": "Grainger Q3 2026 results (SEC 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000277135/000027713526000088/gww8kex991q32026.htm"
+  },
+  {
+   "title": "SharkNinja Q3 2026 results",
+   "url": "https://www.morningstar.com/news/business-wire/20261104916217/sharkninja-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "Fortinet Q3 2026 results",
+   "url": "https://finviz.com/news/410526/fortinet-reports-strong-third-quarter-2026-financial-results"
+  },
+  {
+   "title": "FinanceFeeds: Moderna up 751% in 2026",
+   "url": "https://financefeeds.com/moderna-stock-up-751-percent-2026-melanoma/"
+  }
+ ],
+ "generated_at": "2026-12-28T13:52:24+00:00"
+}
