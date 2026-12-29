@@ -1,0 +1,180 @@
+{
+ "type": "premarket",
+ "title": "Premarket \u00b7 Tue Dec 29",
+ "date": "2026-12-29",
+ "headline": "Futures are slightly lower (S&P 500 about -0.15%, Nasdaq-100 about -0.3%) with the 10-yr yield back above 5% and chips soft again, while the engine's overnight run added two energy pipeline names (Cheniere, Targa) to Momentum and CrowdStrike, Monolithic Power and Generac to CAN SLIM.",
+ "bullets": [
+  "Futures before the open (TradingKey): S&P 500 -0.15%, Nasdaq-100 -0.34%, Dow -0.19% (about 97 points). Russell 2000 proxy IWM -0.2% (Unusual Whales). The 10-yr Treasury yield is above 5% and Brent crude is about $90. Asia rebounded from Monday's chip selloff (Nikkei +1.35%, KOSPI +1.93%).",
+  "Overnight: Cuba cut diplomatic ties with the US after Monday's strikes on Havana's port, and Trump warned of a stronger attack if Cuba moves against the US. Chipmakers (Intel, Micron, AMD, SanDisk) are about 1% lower premarket; quantum names (IonQ +7% on joining the S&P MidCap 400) are the bright spot.",
+  "Calendar: October FHFA and Case-Shiller home prices at 9 AM (Case-Shiller forecast 2.4% a year vs 2.6%), Dallas Fed services at 10:30, a $44B 7-yr note auction at 1 PM and API oil inventories at 4:30. Monday's 2-yr and 5-yr auctions cleared at 4.864% and 4.888%, both well above last month. Fed minutes are Wednesday at 2 PM.",
+  "M read (engine): \"uptrend under pressure\" with 6 distribution days (heavy-volume down days) in 25 sessions; SPY is above its 50- and 200-day averages. Breadth improved: 53.9% of S&P stocks are above their 50-day (43.3% five days ago) with 11 new highs and 0 new lows. O'Neil's lean in this state is to be selective with new buys.",
+  "Engine (fresh evening run, all steps ok): new signals are LNG and TRGP (Momentum), CRWD, MPWR and GNRC (CAN SLIM) and XLRE (Sector rotation). Seven names now sit on two lists, all Momentum + CAN SLIM: CRWD, FTNT, LNG, OKTA, PANW, SN, TRGP."
+ ],
+ "sections": [
+  {
+   "title": "Today's catalysts",
+   "bullets": [
+    "Rates: the 10-yr is back above 5% into today's $44B 7-yr auction after yesterday's 2- and 5-yr sales priced near 4.9%. Weak demand would push yields higher, which weighs on high-valuation software (CRWD, OKTA, PANW, FTNT) and rate-sensitive real estate, the sector the rotation model just added (XLRE).",
+    "China and rare earths: China's industry ministry (MIIT) published a tiered penalty schedule for rare-earth rule breaking on Dec 28, including suspension for producers more than 30% over quota (TradingKey). A Dec 23 Reuters report said Beijing is weighing broader rare-earth export curbs, possibly an outright ban on some, in response to the US chip law; no decision has been reported. US rare-earth miners have been jumping on each headline.",
+    "Second-order effects: China refines most of the world's magnet-grade rare earths, so tighter curbs would raise costs for EVs, robotics, wind and defense makers and help non-Chinese producers. Among engine names, Monolithic Power (MPWR) lists its China manufacturing base and export controls as risks, so it is the most exposed to a tit-for-tat.",
+    "Energy is one of only two 'improving' sectors on the engine's sector map (with technology), and the two new Momentum entries are both gas-infrastructure names. Speculators in WTI crude futures sit at the 1st percentile of the past 3 years (CFTC, as of Dec 21), a crowded short that can fuel sharp rallies on supply scares.",
+    "History says: no engine event study matches today (no Fed decision, CPI release, oil spike or VIX spike above 30). Wednesday's Fed minutes are not a decision, so the rate-hike study does not apply. Next engine-calendar earnings: Constellation Brands (STZ) Jan 5. US markets are closed Friday, Jan 1."
+   ]
+  },
+  {
+   "title": "Setups and ledger (engine)",
+   "bullets": [
+    "In or near O'Neil buy zones (within about 2% of a base's pivot): EXPD (flat base, pivot 203.68), TRGP (consolidation, 315.30), NUE (277.93), CTAS (228.74), TMO (721.85) and ICE (180.23).",
+    "Ledger since entry vs the S&P 500: SN (Momentum, Dec 23) +1.58% (+1.02 pts), HUM (Momentum, Dec 24) +1.1% (+1.33 pts), ROIV (Momentum, Dec 23) +1.41% (+0.85 pts). Laggard: MRNA (CAN SLIM, Dec 23) -6.86% (-7.43 pts).",
+    "Track records are still thin: Momentum has one scored 20-day signal, CAN SLIM's 23 scored 20-day signals trail the S&P by 1.85 pts on average, and Value's 11 trail by 4.89 pts. Every model is 'collecting data', so treat lists as research leads, not a proven edge.",
+    "PANW, OKTA, SN and FTNT are unchanged on both lists; see yesterday's premarket for their write-ups. FTNT is stretched 30% above its 50-day average, which O'Neil would treat as extended."
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "ticker": "CRWD",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM signal Dec 28 (entry 259.28) and now on two lists; its Dec 23 CAN SLIM entry is +0.86% (+0.3 pts vs SPY).",
+   "case_for": "Fiscal Q3 revenue rose 28% to $1.58B, ending ARR (annual recurring revenue) rose 27% to $6.26B and net new ARR hit a record $419M. Free cash flow was a record $474M, and the full-year net-new-ARR growth outlook was raised to about 45%.",
+   "case_against": "It agreed to buy Zscaler in an all-stock deal valued near $43.9B (1.135 CRWD shares per Zscaler share), which dilutes holders and brings a large integration job; the stock fell about 9% on the news. GAAP profit is thin ($25M), and four cybersecurity names on the two-model list is a crowded theme.",
+   "catalyst": "Zscaler shareholder vote and regulatory reviews (dates not set); fiscal Q4 results in March (guide $1.638-1.644B revenue).",
+   "risk": "Rising yields hit high-multiple software first; a deal hiccup or regulatory pushback would weigh on the stock."
+  },
+  {
+   "ticker": "LNG",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "New Momentum signal Dec 28 (entry 314.16); CAN SLIM B with RS 87, 4.7% off its high, in the 'improving' energy sector.",
+   "case_for": "Q3 revenue rose 39% to $6.17B and adjusted EBITDA rose 18% to $1.90B on 188 cargoes (+15%). 2026 EBITDA guidance was raised to $8.75-9.25B, Corpus Christi Stage 3 finished ahead of schedule, and it bought back about $731M of stock in the quarter while raising the dividend over 12%.",
+   "case_against": "Reported profit swings with derivative marks: nine-month net income fell to $736M from $3.0B on $3.6B of unfavorable fair-value changes. Growth beyond the current build depends on Sabine Pass and Corpus Christi expansions that still await final investment decisions and federal approvals, and analysts' net revisions are negative (net -2, engine).",
+   "catalyst": "Q4 results in February with 2027 guidance; any expansion FID announcement.",
+   "risk": "A drop in global gas prices or a widening of the Gulf/Caribbean conflicts that disrupts shipping."
+  },
+  {
+   "ticker": "TRGP",
+   "models": [
+    "Momentum",
+    "CAN SLIM"
+   ],
+   "why": "New Momentum signal Dec 28 (entry 315.61); the engine sees an 8-week consolidation with a 315.30 pivot, so it sits right at the buy point.",
+   "case_for": "Q3 adjusted EBITDA rose 18% to $1.50B on record Permian volumes (inlet +14%), 2026 EBITDA outlook was raised to at least $6.0B, and management plans a 20% dividend increase to $6.00 a share for 2027. It has since agreed to buy Kinetik for about $13.3B including debt, expanding in the Delaware basin.",
+   "case_against": "Adjusted free cash flow was only $34M in Q3 (down 81%) as growth capex ran near $5B for the year, and debt is about $19.8B before the Kinetik deal adds more. EBITDA fell 6% from Q2 as marketing gains faded, and analysts' net revisions are negative (net -2, engine).",
+   "catalyst": "Kinetik deal approvals and close; Q4 results in February with 2027 guidance.",
+   "risk": "Higher leverage at 5% Treasury yields; a slowdown in Permian drilling would hit volume growth."
+  },
+  {
+   "ticker": "MPWR",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM signal Dec 28 (entry 1444.68); a power-chip supplier to AI data centers.",
+   "case_for": "Q3 revenue rose 63% to a record $1.20B, led by Enterprise Data (AI and server power) +165% and Communications +135%. Non-GAAP EPS of $8.19 beat the $7.80 estimate, Q4 is guided to $1.315-1.385B, and it bought back $453M of stock.",
+   "case_against": "A large share of its manufacturing is in China and it names export controls and tariffs as risks, which is exactly where the chip-law fight is heading. Inventory rose to $765M (117 days of next-quarter sales), and the release mentions remediating a material weakness in internal controls.",
+   "catalyst": "Q4 results in early February; China's response to the US chip law.",
+   "risk": "Chips are lower again premarket; any China retaliation or AI-spending pause hits a 1,400-dollar momentum stock hard."
+  },
+  {
+   "ticker": "GNRC",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "New CAN SLIM signal Dec 28 (entry 242.21); a backup-power maker turning into a data-center supplier.",
+   "case_for": "Q3 sales rose 16% to a record $1.29B, with commercial and industrial up 28% on data-center ramps, and adjusted EPS of $2.54 beat the $2.43 estimate. Data-center backlog is about $4.5B, including an Amazon supply deal with about $2.4B of deliveries in 2027-28.",
+   "case_against": "Revenue missed the $1.33B estimate, receivables jumped to $846M from $603M at year-end 2025, and inventory is $1.29B. The company itself warns that data-center contracts carry cancellation rights and delivery penalties, and its home-standby business depends on storm seasons.",
+   "catalyst": "Q4 results and 2027 guidance in February.",
+   "risk": "A slowdown in data-center build-outs or a cancelled order would undercut the new growth story the stock is priced on."
+  },
+  {
+   "ticker": "CBOE",
+   "models": [
+    "CAN SLIM"
+   ],
+   "why": "Highest opportunity score in the engine (70.9, 'continue monitoring'); CAN SLIM A with RS 97, 3.4% off its high, risk/reward score 82.",
+   "case_for": "Q3 net revenue rose 18% to $712M with options up 23% on record 0DTE (same-day expiry) trading; adjusted EPS rose 36% to $3.63. It raised 2026 organic growth guidance to high teens and cut its expense outlook.",
+   "case_against": "GAAP EPS of $4.08 was flattered by a $71.5M gain on selling Cboe Australia, and its options market share slipped to 30.5% from 30.9%. Trading volume tends to rise with market stress, so a calm market (VIX near 15) can slow growth, and top 13F holders were trimming (8 trimming vs 1 adding, engine).",
+   "catalyst": "Monthly volume reports early in January; Q4 results in early February.",
+   "risk": "A long low-volatility stretch or new rules on 0DTE options would hit its fastest-growing business."
+  }
+ ],
+ "sources": [
+  {
+   "title": "TradingKey: US equity futures slip, quantum stocks rise premarket (Dec 29)",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262364118-us-equity-futures-slip-quantum-computing-cohort-bucks-weakness-tradingkey"
+  },
+  {
+   "title": "Unusual Whales: premarket brief, Cuba, yields, chips (Dec 29)",
+   "url": "https://unusualwhales.com/news/premarket-brief-stock-futures-cuba-yields-chips-2026-12-29"
+  },
+  {
+   "title": "Upstox: Dow, S&P 500, Nasdaq futures hint at a weak open (Dec 29)",
+   "url": "https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-hint-at-a-weak-open-on-dec-29-amid-cautious-wall-st-sentiment-key-things-to-know/article-205774/"
+  },
+  {
+   "title": "Finviz economic calendar, week of Dec 28",
+   "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
+  },
+  {
+   "title": "Investrade weekly event calendar, Dec 27-31",
+   "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+  },
+  {
+   "title": "Kalkine: the last four trading days of 2026",
+   "url": "https://kalkine.com/news/general-news/what-will-the-last-four-trading-days-of-2026-look-like-for-wall-street"
+  },
+  {
+   "title": "TradingKey: China tightens rare-earth oversight, US miners surge (Dec 28)",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262362912-china-tightens-rare-earth-oversight-us-miners-surge-tradingkey"
+  },
+  {
+   "title": "Stocktwits: China reportedly weighs broader rare-earth curbs (Dec 23)",
+   "url": "https://stocktwits.com/news-articles/markets/equity/mp-usar-crml-rise-as-china-reportedly-weighs-broader-rare-earth-curbs-over-us-chip-bill-including-possible-outright-ban/cNdKlqERaeQ"
+  },
+  {
+   "title": "Quiver: CrowdStrike Q3 FY2027 results and Zscaler deal",
+   "url": "https://www.quiverquant.com/news/CrowdStrike+Reports+%241.58+Billion+Revenue+and+Agreement+to+Acquire+Zscaler"
+  },
+  {
+   "title": "Beancount: CrowdStrike Q3 FY2027 analysis",
+   "url": "https://beancount.io/blog/2026/12/12/crowdstrike-fy2027-q3-earnings-analysis.md"
+  },
+  {
+   "title": "Cheniere Q3 2026 results (SEC 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000003570/000000357026000040/cei20263rdqtrerex991.htm"
+  },
+  {
+   "title": "Targa Resources Q3 2026 results (SEC 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001389170/000119312526448401/trgp-ex99_1.htm"
+  },
+  {
+   "title": "Earnings Whispers via Finviz: Targa Q3 review",
+   "url": "https://finviz.com/news/417919/targa-beats-as-record-permian-volumes-drive-fourth-2026-outlook-upgrade-but-fading-marketing-gains-and-higher-capex-temper-the-quarter"
+  },
+  {
+   "title": "StockAnalysis: Targa to buy Kinetik for $13.3B",
+   "url": "https://stockanalysis.com/news/targa-to-buy-kinetik-13-billion/"
+  },
+  {
+   "title": "Monolithic Power Q3 2026 results (SEC 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001280452/000162828026068202/mpwr-20260930xexx991.htm"
+  },
+  {
+   "title": "Generac Q3 2026 results (press release)",
+   "url": "https://www.morningstar.com/news/globe-newswire/9854730/generac-reports-third-quarter-2026-results"
+  },
+  {
+   "title": "StockStory: Generac misses Q3 2026 sales expectations",
+   "url": "https://stockstory.org/us/stocks/nyse/gnrc/news/earnings/generac-nysegnrc-misses-q3-2026-sales-expectations"
+  },
+  {
+   "title": "Cboe Q3 2026 results (SEC 8-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001374310/000162828026068432/cboe-20261030xex991.htm"
+  }
+ ],
+ "generated_at": "2026-12-29T13:53:00+00:00"
+}
