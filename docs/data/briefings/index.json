@@ -384,75 +384,92 @@
   },
   "close": {
    "type": "close",
-   "title": "Close \u00b7 Tue Dec 29",
-   "date": "2026-12-29",
-   "headline": "Chips dragged stocks lower again (S&P 500 -0.34% to 7,393, Nasdaq -0.61% to 24,936, Dow -0.05% to 50,456) as Micron slid and the 10-yr yield rose to about 5.06%, its highest since early December. Two engine names stood out: Cisco hit a record and Moderna jumped about 7%.",
+   "title": "Close \u00b7 Wed Dec 30",
+   "date": "2026-12-30",
+   "headline": "Hawkish Fed minutes stretched the slide to a third day (S&P 500 -0.84% to 7,331, Dow -0.98% to 49,961, Nasdaq -0.83% to 24,730). Cybersecurity bucked it: four names on the engine's lists (Okta, CrowdStrike, Palo Alto, Fortinet) rose on AI-hacking fears.",
    "bullets": [
-    "Drivers: Micron fell about 4.5% on worries that memory-chip price gains are slowing, and other memory names followed. The AI trade is still wobbling on two things: rising yields, and how China answers the new US chip-export law. Futures traders now put about 82% odds on another Fed hike in January (CME FedWatch via Yahoo).",
-    "Follow-through or distribution? No follow-through (indexes fell). S&P and Nasdaq losses were big enough to count as distribution days only if volume beat Monday's. Sources reported only that NYSE volume was 21% and Nasdaq 16% below their one-month averages, so no distribution day is confirmed. The engine's last read is 'uptrend under pressure' with 6.",
-    "Sectors: utilities and industrials did best, communication services worst (Motley Fool); about 58% of S&P 500 stocks fell (AP). Quantum stocks rallied, led by IonQ (+8.4%), which joins the S&P MidCap 400 on Jan 4. Gold fell about 1.4% and bitcoin about 1%.",
-    "Engine data is late: tonight's evening run had not posted by this briefing (only a midday macro/earnings refresh ran), so models, signals and the ledger below are from the Dec 28 close."
+    "Fed minutes: nearly all officials expect more rate hikes after December's quarter-point move to 4.00-4.25%. A couple wanted a half-point hike, and a couple said bigger steps could come if inflation doesn't improve. That fits the engine's 'stagflation' regime (slowing growth, rising inflation).",
+    "Rates and risk: the 10-yr yield ended near 5.06%, little changed. The Dow fell back below 50,000, small caps did worse (Russell 2000 about -1.6%), and the VIX fear gauge rose about 9% to roughly 16.9.",
+    "Sectors: energy was the only sector to gain even though oil fell 2-3%. Materials and communication services lagged, and Nvidia and Meta each lost about 2%.",
+    "Cyber rally: CrowdStrike closed +3.4%, and the engine's intraday scan flagged Okta +5.2%. The trigger was a Google report of code stolen from its Gemini AI models plus Wyoming's emergency over cyberattacks.",
+    "Distribution day? The engine already counts 6 in 25 sessions. Today's drop was big enough to add a 7th only if volume beat Tuesday's, and the sources describe thin holiday trade, so it is not confirmed. The engine's evening data was late, and this briefing uses its overnight run."
    ],
    "sections": [
     {
      "title": "New signals today",
      "bullets": [
-      "No new signals yet, because the evening run had not posted. The latest entries (Dec 28 close) were LNG and TRGP (Momentum), CRWD, MPWR and GNRC (CAN SLIM) and XLRE (Sector rotation); this morning's premarket covered them.",
-      "Cisco (CSCO, CAN SLIM list) rose about 2.1% to an all-time high on AI networking demand (Motley Fool). The engine had it in a 29-week consolidation about 2.3% below its 129.14 pivot as of Monday's close, so tonight's run should show whether it cleared that buy point.",
-      "Communication services was the worst sector today, and XLC is one of the three ETFs the sector rotation model holds (with XLV and XLRE). The engine's sector map already rates all three 'weakening'.",
-      "Rising yields remain the main risk for the high-valuation software names on both lists (CRWD, FTNT, OKTA, PANW). Today's selling was concentrated in memory chips, not security software."
+      "The engine's evening run had not posted when this was written, so there are no new entries for today yet. The lists below are from its last full run.",
+      "Momentum (strongest 6-12 month price trends) still lists OKTA, PANW, CRWD and FTNT. Those four cyber names did well today. The most recent adds were energy pipeline names LNG and TRGP.",
+      "CAN SLIM (O'Neil growth screen) last added GNRC and MPWR. Six names sit on both the Momentum and CAN SLIM lists: FTNT, LNG, OKTA, PANW, SN, TRGP.",
+      "Sector rotation added real estate (XLRE) alongside communication (XLC) and health care (XLV). The engine's sector map rates every one of those 'weakening'; only energy and tech are 'improving'.",
+      "Value and Mean reversion had no new entries."
      ]
     },
     {
      "title": "Signal ledger",
      "bullets": [
-      "Moderna (MRNA, CAN SLIM, Dec 23 entry at 252.12) jumped about 6.9% after a federal appeals court spared it an extra $1.3B patent payment (Motley Fool). It was the ledger's worst entry at -6.86% (-7.43 pts vs S&P) as of Monday, so today's move recovers much of that gap. Tonight's run will show the updated figure.",
-      "Other entries as of Dec 28: SN (Momentum, Dec 23) +1.58% (+1.02 pts vs S&P), HUM (Momentum, Dec 24) +1.1% (+1.33 pts), ICE (CAN SLIM, Dec 23) +0.99% (+0.42 pts). AMD (CAN SLIM, Dec 23) was -0.72% (-1.28 pts) before today's chip selling.",
-      "No horizons resolved: every model is still 'collecting data'. Only Value (11) and CAN SLIM (23) have more than one scored 20-day signal, and both trail the S&P, by 4.89 and 1.85 pts on average. Small samples, not a track record."
+      "Best since entry (vs the S&P 500, at the last scoring): Momentum's HUM +1.3 pts, SN +1.0, ROIV +0.9. These are tiny moves only days old.",
+      "Worst: CAN SLIM's MRNA at -7.4 pts. Tuesday's roughly 7% bounce in Moderna is not in the ledger yet.",
+      "20-day record so far: CAN SLIM trails the S&P 500 by 1.9 pts (23 signals, 35% beat it). Value trails by 4.9 pts (11 signals, 27% beat it). Momentum has only one scored signal. Every model is still 'collecting data'.",
+      "No horizons resolved today because the evening scoring run is still pending."
      ]
     },
     {
      "title": "After hours",
      "bullets": [
-      "No engine-list names reported tonight, and there were no notable after-close earnings. Next on the engine's calendar: Constellation Brands (STZ) Jan 5 before the open, then Delta (DAL) Jan 11 and the big banks Jan 14-15 (JPM, C, WFC, MS, BAC)."
+      "No engine research names report tonight. The engine's earnings calendar is empty until Constellation Brands (STZ) on Jan 5, before the open.",
+      "Overnight: China's official December factory and services PMIs (purchasing-manager surveys) come out at 8:30 PM ET. They are a read on global demand for materials and energy, the two sectors at opposite ends of today's tape."
      ]
     },
     {
      "title": "Tomorrow",
      "bullets": [
-      "Wed Dec 30: minutes of the Fed's December meeting, where it raised rates unanimously and signaled more could come. Investors will read them for how many more hikes officials expect. With the 10-yr above 5% and January hike odds near 82%, this is the week's main macro test.",
-      "History says: the minutes are not a rate decision, so the engine's Fed-hike study does not apply. The Dec 10 hike itself fits that study, which found the S&P 500 median 30 days after a hike was +0.52% (58% of 53 cases rose), with energy and utilities the best sectors. That is a historical tendency, not a forecast, and it mixes very different hiking cycles.",
-      "Thu Dec 31: weekly jobless claims and the last session of 2026. US markets are closed Fri Jan 1 for New Year's Day. Also watch for any Chinese response to the chip-export law (rare earths are the likely lever)."
+      "Thu Dec 31 is the last session of 2026. Stocks trade a full day, but the bond market closes early at 2 PM ET (SIFMA recommendation). Weekly jobless claims are due.",
+      "Fri Jan 1: markets closed for New Year's Day.",
+      "Next week: ISM manufacturing Tue Jan 5, ADP jobs Wed Jan 6, ISM services Thu Jan 7, and the December jobs report Fri Jan 8. Then CPI Jan 13 and the Fed decision Jan 27.",
+      "History says: across 53 past Fed hikes, the S&P 500's median move 30 days later was +0.5% (higher 58% of the time). Energy (+2.4 pts) and utilities (+1.3 pts) led. Markets were pricing about an 85% chance of a January hike before the minutes. This is a historical tendency, not a forecast, and each case had a different backdrop."
      ]
     }
    ],
    "sources": [
     {
-     "title": "AP via Yahoo Finance: How major US stock indexes fared Tuesday 12/29/2026",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+     "title": "Yahoo Finance: Stock market today, Dec 30, 2026 (live)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
     },
     {
-     "title": "Motley Fool: Nasdaq slides as Micron leads tech sell-off and Treasury yields rise (Dec 29)",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+     "title": "Motley Fool: Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
     },
     {
-     "title": "Yahoo Finance live: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+     "title": "investingLive: Hawkish Fed minutes add to stock market woes",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
     },
     {
-     "title": "Motley Fool: IonQ jumps on S&P MidCap 400 inclusion (Dec 29)",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-ionq-jumps-on-s-and-p-midcap-400-inclusion/"
+     "title": "Quartz: Fed minutes show nearly all officials see more rate hikes ahead",
+     "url": "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026"
     },
     {
-     "title": "TheStreet Pro: Doug's Daily Diary, Dec 29, 2026 (closing stats)",
-     "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29"
+     "title": "CEO Economy: Stocks slide for third straight day as Fed minutes confirm 2027 rate-hike path",
+     "url": "https://ceoeconomy.com/article/stocks-slide-for-third-straight-day-as-fed-minutes-confirm-2027-rate-h"
     },
     {
-     "title": "AP via ABC News: Federal Reserve minutes dominate a holiday-shortened week",
-     "url": "https://abcnews.com/Business/wireStory/federal-reserve-minutes-dominate-holiday-shortened-week-providing-139184244"
+     "title": "investingLive: Asia calendar Dec 31, 2026 (China PMIs)",
+     "url": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes"
+    },
+    {
+     "title": "FinanceFeeds: Stock market hours for New Year 2027",
+     "url": "https://financefeeds.com/stock-market-hours-new-year-2027/"
+    },
+    {
+     "title": "Scotiabank: Calendar of economic release dates, January 2027",
+     "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--january-2027-.html"
+    },
+    {
+     "title": "Newsquawk: Weekly economic calendar Dec 28 - Jan 1",
+     "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
     }
    ],
-   "generated_at": "2026-12-29T23:34:42+00:00"
+   "generated_at": "2026-12-30T23:32:57+00:00"
   },
   "monthly": {
    "type": "monthly",
@@ -750,6 +767,13 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-30",
+   "type": "close",
+   "title": "Close \u00b7 Wed Dec 30",
+   "headline": "Hawkish Fed minutes stretched the slide to a third day (S&P 500 -0.84% to 7,331, Dow -0.98% to 49,961, Nasdaq -0.83% to 24,730). Cybersecurity bucked it: four names on the engine's lists (Okta, CrowdStrike, Palo Alto, Fortinet) rose on AI-hacking fears.",
+   "file": "2026-12-30-close.json"
+  },
   {
    "date": "2026-12-30",
    "type": "premarket",
@@ -1122,5 +1146,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-30T13:53:52+00:00"
+ "generated_at": "2026-12-30T23:32:57+00:00"
 }
