@@ -195,50 +195,74 @@
   },
   "premarket": {
    "type": "premarket",
-   "title": "Premarket \u00b7 Wed Dec 30",
-   "date": "2026-12-30",
-   "headline": "Futures are modestly higher (S&P 500 about +0.2%, Nasdaq-100 about +0.5%) after two down days, with cybersecurity stocks jumping on Google's Gemini code theft and the Fed's December minutes at 2 PM as the day's real test for a market the engine still calls 'uptrend under pressure'.",
+   "title": "Premarket \u00b7 Thu Dec 31",
+   "date": "2026-12-31",
+   "headline": "The last session of 2026 opens under pressure: futures are down about 0.4% after hawkish Fed minutes, oil is up roughly 5% on a report of possible new US strikes on Iran, and a surprise copper tariff is lifting miners. That leaves the engine's energy names, newly 'Leading', as the day's main research theme.",
    "bullets": [
-    "Futures at 8:20 AM ET (TheStreet): S&P 500 +0.2%, Nasdaq-100 +0.5%, Dow +0.1%, Russell 2000 +0.2%. The 10-yr yield is up again to about 5.09%, which would be a 10th straight daily rise, and WTI crude is down 2.6% to about $77 after an industry report showed a surprise 8.5M-barrel build.",
-    "Overnight: Google said hackers copied code for two Gemini models over Christmas (no customer data taken, FBI investigating). Cybersecurity names are up premarket: CrowdStrike and Palo Alto about +3.7%, Fortinet about +3.8% (Reuters). Micron is up about 1% after Tuesday's 4.5% drop.",
-    "Calendar (ET): Chicago PMI 9:45 AM (forecast 56.6 vs 57.4), EIA oil inventories 10:30 AM (forecast 2.1M-barrel draw), Fed minutes of the Dec 8-9 hike at 2 PM. No Treasury coupon auctions today; jobless claims move to Thursday, and markets are closed Friday, Jan 1.",
-    "M read (engine): 'uptrend under pressure' with 6 distribution days (heavy-volume down days) in 25 sessions. Tuesday's close left the S&P 500 with a 'death cross' (50-day average below the 200-day), per TechFlow. O'Neil's lean here is to be very selective with new buys.",
-    "Engine: all evening steps ran OK, but the model lists still reflect the Dec 28 close, so Tuesday's chip selloff isn't in them yet. Six names sit on two lists (Momentum + CAN SLIM): FTNT, LNG, OKTA, PANW, SN, TRGP; newest signals are GNRC and MPWR (CAN SLIM), LNG and TRGP (Momentum) and XLRE (Sector rotation)."
+    "Futures: S&P 500 about -0.4%, Nasdaq-100 about -0.4%, Dow about -200 to -250 points, after a third straight loss on Wednesday (S&P 500 -0.84% to 7,331). Brent is near $88-89 after reports that Trump is seriously weighing new strikes on Iran. COMEX copper spiked as much as 16% after a 15% tariff on imported refined copper (effective Jan 1).",
+    "Calendar: stocks trade a full session to 4 PM ET; the bond market closes early (2 PM ET, per SIFMA's recommendation); markets are closed Friday for New Year's Day. Jobless claims came in at 188,000 (up from a revised 182,000), still very low, which fits a Fed that keeps hiking.",
+    "M read: the engine says 'uptrend under pressure', with 5 distribution days (heavy-volume down days) in the last 25 sessions. It is day 9 of a rally attempt off the Dec 15 low with no follow-through day yet. Several outlets also note the S&P 500 has formed a 'death cross' (50-day average below the 200-day). O'Neil's lean in this setup: small and selective on new buys.",
+    "Overnight engine: Energy (XLE) moved into 'Leading' on the sector map. New signals: ConocoPhillips and Phillips 66 (CAN SLIM), Moderna (Momentum), XLE and XLP (Sector rotation). Six names sit on two lists (Momentum + CAN SLIM): Fortinet, Cheniere, Moderna, Okta, Palo Alto and SharkNinja.",
+    "Data note: the engine's model lists and breadth use prices through Tuesday's (Dec 29) close, so Wednesday's selloff and today's oil and copper moves are not yet in the screens."
    ],
    "sections": [
     {
      "title": "Today's catalysts",
      "bullets": [
-      "Fed minutes (2 PM): the Fed raised rates 25 bp to 4.00-4.25% on Dec 9, 12-0, its second hike of 2026, and the dots split between two and three more hikes in 2027. Futures price about 85% odds of another hike on Jan 27 (CME FedWatch via Reuters). Language that firms up a January move would push yields higher.",
-      "Who it hits: 5%+ 10-yr yields weigh most on high-multiple software (FTNT, PANW, OKTA, Everpure) and on real estate, the sector the rotation model just added (XLRE). Banks and brokers with rate-sensitive income (the January earnings list starts with BNY on Jan 11) tend to fare better.",
-      "Gemini code theft, second-order effects: a breach at one of the best-defended AI labs strengthens the case for security spending, which is why the cybersecurity names on two engine lists are up premarket. The loser is Alphabet (-1.6% Tuesday, -0.5% premarket), and the episode adds pressure for tighter export and security rules on AI models.",
-      "Oil and energy: energy led Tuesday as fears of Cuban retaliation eased, and it is one of only two 'improving' sectors on the engine map. Today's 10:30 AM inventory data matters for LNG and TRGP; speculators in WTI futures are near a 3-year extreme short (CFTC, as of Dec 21), which can fuel sharp rallies on supply news.",
-      "China chip law: it becomes law without Trump's signature and takes effect on New Year's Day, per TechFlow. Watch for a Chinese response on rare-earth exports; MPWR (new CAN SLIM signal) is the engine name most exposed through its China manufacturing.",
-      "History says: no engine event study matches today. Fed minutes are not a rate decision, so the rate-hike study does not apply; the next study-relevant events are the January jobs report and the Jan 27 Fed decision."
-     ]
-    },
-    {
-     "title": "Setups and ledger (engine, Dec 28 close)",
-     "bullets": [
-      "In O'Neil buy zones (within about 2% of a base's pivot, the buy point): EXPD (flat base, pivot 203.68), TRGP (315.30), NUE (277.93), CTAS (228.74), TMO (721.85), WAT (480.55), ICE (180.23), MA (673.35), CPAY, A, WTW and CSCO (129.14).",
-      "Breadth (Dec 28): 53.8% of S&P 500 stocks above their 50-day average, up from 43.2% five days earlier, with 11 new highs and 0 new lows.",
-      "Leading industry groups: Communications is #1 (RS 93, up 21 places in 4 weeks; leaders ANET, CSCO, MSI), then Life Sciences Tools and Biotechnology.",
-      "Track records are still thin: CAN SLIM's 23 scored 20-day signals trail the S&P 500 by 1.85 points on average and Value's 11 trail by 4.89; Momentum has one. Treat every list as research leads, not a proven edge."
+      "Oil: a roughly 5% jump in Brent after the Iran report, with Iran's military saying more tankers hit mines near the Strait of Hormuz. Who benefits: producers (ConocoPhillips) and LNG exporters (Cheniere). Who loses: airlines, chemicals and anyone paying for fuel. It also adds to the inflation worry already in the Fed minutes.",
+      "History says: the engine's 'oil price shock' study (WTI up 15%+ in 10 trading days, n=47) found the S&P 500's median move 30 days later was +1.45%, up in 66% of cases, with tech and health care the best sectors relative to the index. Today's one-day jump does not meet that definition yet. Past eras differ, so this is a historical tendency, not a forecast.",
+      "Copper tariff: 15% on imported refined copper from Jan 1, 2027, rising to 30% in 2028. Freeport-McMoRan was up nearly 13% premarket and other copper miners 6-11%. Second-order: higher input costs for electrical equipment, wiring, homebuilders and data-center construction.",
+      "Fed: December minutes showed a solid majority saw a need for more rate hikes in 2027. The 10-yr Treasury yield was 5.07% on Dec 29 (engine/FRED), and the engine's macro regime reads 'Stagflation' (slowing growth, rising inflation).",
+      "No earnings today for engine research names. The next engine-tracked reports start Jan 5 (Constellation Brands), and the big banks report Jan 14-15."
      ]
     }
    ],
    "candidates": [
+    {
+     "ticker": "LNG",
+     "models": [
+      "Momentum",
+      "CAN SLIM"
+     ],
+     "why": "Cheniere is on two lists, in the leading Energy sector, with a direct tie to today's oil and Gulf shipping news.",
+     "case_for": "Latest quarter revenue +39% and EPS +19% y/y (engine). RS 90, 3.5% off its high. Signal since Dec 28 entry is ahead of the S&P 500 by about 1.6 points. Gulf supply disruptions raise the value of US LNG export capacity.",
+     "case_against": "The 'C' letter fails: quarterly EPS growth of 19% is below O'Neil's 25% bar. Much of the move is geopolitical, and a de-escalation headline could take it back fast. The engine's analyst trend is net -2.",
+     "catalyst": "Iran headlines today; Q4 report not yet scheduled in the engine.",
+     "risk": "Headline-driven energy reversal; market in 'uptrend under pressure'."
+    },
+    {
+     "ticker": "COP",
+     "models": [
+      "CAN SLIM"
+     ],
+     "why": "New CAN SLIM signal on Dec 29; the purest oil-price name on the engine's lists.",
+     "case_for": "Latest quarter EPS +142% y/y and revenue +29% (engine). Energy sector moved to 'Leading'. Brent is up about 5% this morning.",
+     "case_against": "Three-year EPS growth is -24% (the 'A' letter fails), so this is a commodity-cycle bounce, not steady growth. It is 8.8% off its high with an up/down volume ratio below 1 (0.85), meaning more selling than buying volume lately. If the Iran strikes don't happen, oil could give back the jump.",
+     "catalyst": "Oil move today.",
+     "risk": "Oil-price reversal."
+    },
+    {
+     "ticker": "PSX",
+     "models": [
+      "CAN SLIM"
+     ],
+     "why": "New CAN SLIM signal; the refiner has been riding tight global refining capacity.",
+     "case_for": "Latest quarter revenue +46% y/y with a huge EPS jump off a weak year-ago quarter (engine). RS 95. Commentary points to refining capacity limits widening margins.",
+     "case_against": "11.5% off its high with an up/down volume ratio of 0.77, so selling has outweighed buying. Three-year EPS is -23%. Higher crude prices can squeeze refiners if fuel prices don't keep pace.",
+     "catalyst": "Crude and fuel price moves today.",
+     "risk": "Margin squeeze from costlier crude."
+    },
     {
      "ticker": "FTNT",
      "models": [
       "Momentum",
       "CAN SLIM"
      ],
-     "why": "On two lists; CAN SLIM A (RS 98, at its high); up about 3.8% premarket on the Gemini breach news.",
-     "case_for": "Q3 revenue rose 20% to $2.08B, product revenue rose 37% and billings 29%, with full-year guidance raised a third time. A high-profile AI breach is a fresh reason for customers to spend on network security.",
-     "case_against": "The engine has it 30% above its 50-day average (risk/reward score 12 of 100), very extended by O'Neil standards, and a premarket pop adds to that. Most analysts rate it Hold (12 Buy, 33 Hold, 6 Sell), and the product surge may be a firewall refresh cycle that fades.",
-     "catalyst": "Fed minutes today (rates); Q4 results in early February.",
-     "risk": "Headline-driven gaps often fade; a hawkish Fed and 5%+ yields hit stretched software first."
+     "why": "On two lists, at a new high, and part of the cyber rally after the Gemini code-theft news.",
+     "case_for": "Latest quarter EPS +37% and revenue +20% y/y (engine). RS 98. Up 49% in a month. The engine's analyst trend is net +9, the strongest in the group.",
+     "case_against": "Up 49% in a month is extended by O'Neil standards, far from a proper base. Most analysts rate it Hold (33 holds vs 12 buys). The rally rests on a news event, and those fade.",
+     "catalyst": "None dated.",
+     "risk": "A sharp pullback after a news-driven spike."
     },
     {
      "ticker": "PANW",
@@ -246,11 +270,11 @@
       "Momentum",
       "CAN SLIM"
      ],
-     "why": "On two lists; CAN SLIM entry Dec 23 is +0.71% (+0.14 pts vs SPY); up about 3.7% premarket.",
-     "case_for": "Fiscal Q1 revenue rose 39% to $3.45B and next-gen security ARR (annual recurring revenue) rose 66% to $9.73B, with full-year guidance raised. It is the broadest platform play on rising security budgets.",
-     "case_against": "Much of the growth is bought: amortization of acquired assets jumped to $282M from $39M and GAAP operating margin fell to about 3%. Integration of several deals at once is a real execution risk.",
-     "catalyst": "Gemini breach follow-up; fiscal Q2 results in February.",
-     "risk": "A failed integration or slower organic growth would expose the valuation."
+     "why": "On two lists and at a 52-week high; rose about 3% on Wednesday while the market fell.",
+     "case_for": "Latest quarter revenue +39% and EPS +22% y/y (engine). RS 99. The CAN SLIM signal since Dec 23 is ahead of the S&P 500 by about 2 points.",
+     "case_against": "Both 'C' and 'A' fail: 22% EPS growth is below the 25% bar and three-year EPS is negative. ROE of about 2% is thin. Up 38% in a month and extended.",
+     "catalyst": "None dated.",
+     "risk": "Extended after a news-driven run."
     },
     {
      "ticker": "OKTA",
@@ -258,11 +282,11 @@
       "Momentum",
       "CAN SLIM"
      ],
-     "why": "On two lists; identity security, the category most directly tied to code-theft incidents.",
-     "case_for": "Q3 revenue rose 12% to $834M, contracted backlog (RPO) rose 17% to $5.02B and $1M+ customers rose 21% to 630.",
-     "case_against": "Growth is guided down to 10-11% next quarter and the Q4 EPS guide was below estimates; about 10% growth is slow for a momentum leader, and Okta has been a breach victim itself in the past.",
-     "catalyst": "Q4 results in early March.",
-     "risk": "A slowing grower priced as a leader is vulnerable if rates keep rising."
+     "why": "On two lists and at a 52-week high; the engine flagged a 5.2% gain on Wednesday.",
+     "case_for": "Latest quarter EPS +177% y/y (engine). RS 99. Up 17% in a month. Identity security is central to the AI-hacking worries behind the rally.",
+     "case_against": "Revenue growth is only 12%, which is slow for a high-multiple software name. There's no three-year EPS record ('A' missing), and the 'I' letter fails. ROE is 5%.",
+     "catalyst": "None dated.",
+     "risk": "Fading news-driven momentum."
     },
     {
      "ticker": "SN",
@@ -270,117 +294,71 @@
       "Momentum",
       "CAN SLIM"
      ],
-     "why": "On two lists; CAN SLIM A (RS 98, 5.9% off its high); Momentum entry Dec 23 is +1.58% (+1.02 pts vs SPY); opportunity score 70.6, second highest.",
-     "case_for": "Q3 net sales rose 21% to $1.98B and adjusted EPS rose 56% to $2.34, with guidance raised; big 13F holders were adding (8 adding vs 2 trimming, engine).",
-     "case_against": "On Dec 22 the FDA said it is evaluating reports of eye damage and skin burns tied to Shark CryoGlow LED face masks (no recall, cause unknown), and the stock fell about 7% that day. Q3 margins were flattered by about $244M of one-time tariff refunds, and short interest is high at 9.7% of float.",
-     "catalyst": "FDA review of the CryoGlow masks (no date); Q4 results in February.",
-     "risk": "A recall or wider product-safety scrutiny would hit both the brand and a beauty line that has been a growth driver."
+     "why": "The engine's top opportunity score (72.1) and a full 7-for-7 CAN SLIM pass.",
+     "case_for": "Latest quarter EPS +80% and revenue +21% y/y, ROE 30% (engine). RS 98. Big holders are adding (8 adding vs 2 trimming), and short interest fell 19% in a month.",
+     "case_against": "Its group (Consumer products) is down 6% in a month. Short interest is still high at about 9.7% of float. A consumer-gadget maker is exposed to tariffs and a slowing economy in a 'Stagflation' regime.",
+     "catalyst": "None dated.",
+     "risk": "Consumer slowdown and tariff costs."
     },
     {
-     "ticker": "LNG",
+     "ticker": "MRNA",
      "models": [
       "Momentum",
       "CAN SLIM"
      ],
-     "why": "New Momentum signal Dec 28 (entry 314.16); CAN SLIM B with RS 87 in the 'improving' energy sector.",
-     "case_for": "Q3 revenue rose 39% to $6.17B, 2026 EBITDA guidance was raised to $8.75-9.25B and it keeps buying back stock. LNG exports are less tied to day-to-day crude swings than oil producers.",
-     "case_against": "Reported profit swings with derivative marks, growth beyond the current build waits on expansion decisions and approvals, and analysts' net revisions are negative (net -2, engine). Oil is down 2.6% premarket on a surprise inventory build.",
-     "catalyst": "EIA inventories 10:30 AM today; Q4 results and 2027 guidance in February.",
-     "risk": "An energy pullback after Tuesday's lead would hit a fresh momentum entry first."
+     "why": "New Momentum signal; up about 700% in 2026 on its melanoma vaccine.",
+     "case_for": "The FDA granted priority review for intismeran plus Keytruda in melanoma (decision target June 28, 2027). In the Phase 3 trial the combination cut recurrence or death risk by 42%. Q3 revenue rose 29% to $1.3B. RS 99.",
+     "case_against": "The stock trades at about 50x sales, and the average analyst target is roughly 30% below the price. Most of the value rests on one product. Losses are expected again in 2027, and Q4 consensus is a loss. The company president sold about $220M of stock in a planned sale on Dec 3. CAN SLIM 'C' and 'A' are blank (no earnings).",
+     "catalyst": "Q4 report around Feb 25, 2027; FDA decision June 28, 2027.",
+     "risk": "A binary FDA outcome and very high volatility (it fell 6% in one day on Dec 28)."
     },
     {
-     "ticker": "TRGP",
-     "models": [
-      "Momentum",
-      "CAN SLIM"
-     ],
-     "why": "New Momentum signal Dec 28 (entry 315.61); sitting at the pivot of an 8-week consolidation (315.30, engine).",
-     "case_for": "Q3 adjusted EBITDA rose 18% to $1.50B on record Permian volumes, and management plans a 20% dividend increase for 2027.",
-     "case_against": "Free cash flow is thin while capex runs near $5B a year, debt is about $19.8B before the Kinetik deal adds more, and net analyst revisions are negative (net -2, engine).",
-     "catalyst": "Kinetik deal approvals; Q4 results in February.",
-     "risk": "A breakout right at the pivot that fails on low volume would be an early warning by O'Neil rules."
-    },
-    {
-     "ticker": "P",
+     "ticker": "CBOE",
      "models": [
       "CAN SLIM"
      ],
-     "why": "CAN SLIM A with a perfect 100 score and RS 98; 12.2% off its high (Everpure, formerly Pure Storage, ticker changed in April).",
-     "case_for": "Fiscal Q3 revenue rose 51% to $1.46B, product revenue rose 77%, RPO (contracted future revenue) rose 44% to $4.2B and full-year guidance was raised to $5.20-5.21B. It won a second top-five hyperscaler (cloud giant) design.",
-     "case_against": "Non-GAAP gross margin fell to 69.2% from 74.1% as lower-margin product sales drove growth, and memory (NAND) cost swings have been flagged as a margin risk. Short interest rose 17% in a month and 13F holders were mixed (4 adding, 5 trimming).",
-     "catalyst": "Fiscal Q4 results in late February (guide $1.50-1.52B).",
-     "risk": "Twelve percent off its high in a pressured market; further margin slippage would undercut the growth story."
-    },
-    {
-     "ticker": "EXPD",
-     "models": [
-      "CAN SLIM"
-     ],
-     "why": "In the buy zone of an 8-week flat base (pivot 203.68, engine); analysts' net revisions +10, the strongest on the research list; leading group (Logistics).",
-     "case_for": "Q3 revenue rose 42% to $4.1B and EPS rose 62% to $2.65, with airfreight tonnage +13% and ocean volume +7%. It returned $946M through buybacks and dividends in nine months.",
-     "case_against": "Much of the surge came from tight air capacity, port congestion and tariff-related brokerage fees, which can reverse quickly when supply chains normalize. Most analysts still rate it Hold or Sell (9 Buy, 12 Hold, 3 Sell).",
-     "catalyst": "Q4 results in February; any change in tariffs or de minimis rules.",
-     "risk": "Freight is cyclical: easing congestion would compress rates and margins."
-    },
-    {
-     "ticker": "CSCO",
-     "models": [
-      "CAN SLIM"
-     ],
-     "why": "CAN SLIM A (RS 95), set a record Tuesday; in the buy zone of a 29-week consolidation (pivot 129.14, engine); in the #1 industry group.",
-     "case_for": "Fiscal Q1 revenue rose 24% to $18.5B with product revenue +32% and non-GAAP EPS +40% to $1.40. It raised its FY27 AI infrastructure revenue expectation from hyperscalers to about $9B, more than double last year.",
-     "case_against": "Its 3-year EPS growth is weak (the 'A' letter fails), product margins fell about 2.7 points, and the stock is up roughly 73% this year, so expectations are high. AI revenue is concentrated in a few hyperscaler customers.",
-     "catalyst": "Fiscal Q2 results in mid-February (guide $18.0-18.2B).",
-     "risk": "Any pause in hyperscaler spending would hit a stock now priced for an AI story rather than a slow-growth incumbent."
+     "why": "7-for-7 CAN SLIM pass and in the buy zone of a 6-week flat base.",
+     "case_for": "Latest quarter EPS +43% and revenue +19% y/y, three-year EPS +68% (engine). RS 97. Pivot 376.95, about 0.8% away. Volatility from oil and the Fed tends to lift options volumes.",
+     "case_against": "13F holders are mostly trimming (1 adding vs 8 trimming). Analysts are split (12 buys vs 12 holds). Recent headlines about a crackdown on crypto perpetual futures could limit a growth line.",
+     "catalyst": "None dated.",
+     "risk": "A breakout that fails in a weak tape."
     }
    ],
    "sources": [
     {
-     "title": "TheStreet Pro: The US day ahead, Dec 30, 2026",
-     "url": "https://pro.thestreet.com/stock-market-today/the-us-day-ahead-the-fomc-minutes-headline-another-light-day"
+     "title": "TradingKey: US stock futures fall as copper tariffs drive surge in copper stocks",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262366644-us-equity-futures-slide-copper-tariffs-effect-domestic-miners-surge-tradingkey"
     },
     {
-     "title": "Reuters via Yahoo Finance: Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+     "title": "PrimeXBT: S&P 500 futures slip into final trading day of 2026",
+     "url": "https://primexbt.com/news/sp-500-futures-slip-into-final-trading-day-of-2026-after-third-straight-losing-session"
     },
     {
-     "title": "TechFlow: US stocks Dec 30 recap (Gemini code theft, yields)",
-     "url": "https://www.techflowpost.com/en-US/article/36473/us-stocks-dec-30-gemini-code-theft-yields-rise-stocks-fall-micron-down-4-ionq-up-8"
+     "title": "Yahoo Finance: US stock futures after hawkish Fed minutes",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-010219634.html"
     },
     {
-     "title": "Kalkine: What will the Fed minutes show",
-     "url": "https://kalkine.com/news/economic-news/what-will-the-fed-minutes-show-on-wednesday-as-markets-price-about-85-odds-of-a-january-rate-hike"
+     "title": "Al Jazeera: Oil prices spike after reports Trump considering new strikes on Iran",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
     },
     {
-     "title": "FDA: Safety concerns with Shark CryoGlow LED face masks",
-     "url": "https://www.fda.gov/medical-devices/safety-communications/evaluation-safety-concerns-shark-cryoglow-and-shark-cryoglow-plus-led-face-masks-fda-safety"
+     "title": "Jobless claims rise to 188,000",
+     "url": "https://thecompanychronicle.com/story/jobless-claims-188000-continuing-1637000-december-31-2026"
     },
     {
-     "title": "24/7 Wall St: SharkNinja's worst day since September on FDA notice",
-     "url": "https://247wallst.com/investing/2026/12/23/sharkninja-stock-just-had-its-worst-day-since-september-on-fda-notice/"
+     "title": "FinanceFeeds: Stock market hours for New Year 2027",
+     "url": "https://financefeeds.com/stock-market-hours-new-year-2027/"
     },
     {
-     "title": "Everpure Q3 fiscal 2027 results (PR Newswire)",
-     "url": "https://www.morningstar.com/news/pr-newswire/20261118sf00932/everpure-announces-third-quarter-fiscal-2027-financial-results"
+     "title": "FinanceFeeds: Moderna up 751% in 2026",
+     "url": "https://financefeeds.com/moderna-stock-up-751-percent-2026-melanoma/"
     },
     {
-     "title": "Everpure ticker change to P",
-     "url": "https://www.nasdaq.com/press-release/everpure-change-ticker-symbol-p-2026-04-07"
-    },
-    {
-     "title": "Expeditors Q3 2026 results (SEC 8-K exhibit)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000746515/000119312526444872/expd-ex99_1.htm"
-    },
-    {
-     "title": "Cisco Q1 FY27 results",
-     "url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx"
-    },
-    {
-     "title": "GuruFocus: Cisco hits a record as AI sales head toward $9B",
-     "url": "https://www.gurufocus.com/news/9274428/cisco-stock-hits-a-record-as-ai-sales-head-toward-9-billion"
+     "title": "FinanceFeeds: Moderna falls 6% in a day",
+     "url": "https://financefeeds.com/moderna-stock-falls-still-up-700-percent-2026/"
     }
    ],
-   "generated_at": "2026-12-30T13:53:52+00:00"
+   "generated_at": "2026-12-31T13:52:20+00:00"
   },
   "close": {
    "type": "close",
@@ -768,6 +746,13 @@
  },
  "history": [
   {
+   "date": "2026-12-31",
+   "type": "premarket",
+   "title": "Premarket \u00b7 Thu Dec 31",
+   "headline": "The last session of 2026 opens under pressure: futures are down about 0.4% after hawkish Fed minutes, oil is up roughly 5% on a report of possible new US strikes on Iran, and a surprise copper tariff is lifting miners. That leaves the engine's energy names, newly 'Leading', as the day's main research theme.",
+   "file": "2026-12-31-premarket.json"
+  },
+  {
    "date": "2026-12-30",
    "type": "close",
    "title": "Close \u00b7 Wed Dec 30",
@@ -1146,5 +1131,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-30T23:32:57+00:00"
+ "generated_at": "2026-12-31T13:52:20+00:00"
 }
