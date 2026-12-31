@@ -1,0 +1,80 @@
+{
+ "type": "close",
+ "title": "Close \u00b7 Thu Dec 31",
+ "date": "2026-12-31",
+ "headline": "2026 ended on a fourth straight loss (S&P 500 -0.9% to 7,265.61, Dow -0.9% to 49,520.78, Nasdaq -1.0% to 24,493.17) as Brent oil jumped about 7% on Iran strike reports and a new copper tariff hit costs. The S&P 500 finished the year up about 6.1%, its weakest gain since 2022.",
+ "bullets": [
+  "Drivers: Brent rose about 6.9% to roughly $90 after a report that US officials discussed military options against Iran. A 15% tariff on refined copper imports starts Jan 1 (30% in 2028), and copper jumped about 10%. Hawkish Fed minutes from Wednesday still hung over stocks.",
+  "Scorecard: the S&P 500 lost 2.2% this week and fell for a fourth straight month, its longest monthly losing streak since 2011, so no Santa Claus rally. For the year: S&P 500 +6.1%, Nasdaq +5.4%, Russell 2000 +5.6%, Dow +3.0%.",
+  "Rates: Treasury yields ended the year above 5%. AP reported the 10-yr jumping to about 5.21% and the 2-yr to about 4.99%, though another outlet showed the 10-yr flat near 5.06%. Either way, it fits the engine's 'stagflation' regime and a Fed expected to hike again.",
+  "Sectors: energy and copper miners gained (Freeport-McMoRan about +12.6%) and financials held up best. Industrials and tech led the decline, and airlines sank on fuel costs (JetBlue about -13%).",
+  "Distribution day? Probably not. The drop was large enough, but sources describe lighter-than-usual holiday volume, and O'Neil's rule needs higher volume than the prior day. The engine's last count is 5 in 25 sessions ('uptrend under pressure'). The engine's evening run had not posted by writing time, so the lists below come from its overnight run."
+ ],
+ "sections": [
+  {
+   "title": "New signals today",
+   "bullets": [
+    "There are no new entries yet because today's evening run is late. The latest adds, from the overnight run, were already covered in this morning's briefing: ConocoPhillips and Phillips 66 (CAN SLIM), Moderna (Momentum), and energy (XLE) and staples (XLP) in Sector rotation.",
+    "Today's tape fit the engine's energy tilt. XLE is the only sector rated 'Leading' on its sector map, and Cheniere (LNG) and Targa (TRGP) sit on Momentum. Tech is rated 'Improving' but was one of the day's biggest drags.",
+    "Six names are on both the Momentum and CAN SLIM lists: Fortinet, Cheniere, Moderna, Okta, Palo Alto and SharkNinja. The overlap has not changed since the last run.",
+    "Second-order effects of the copper tariff: US miners gain pricing power, while heavy copper users such as electrical gear, autos and homebuilders face higher costs. Nucor (steel) is on the CAN SLIM list and is a metals name worth watching for knock-on moves. The tariff is new, so the effect is uncertain.",
+    "Value, Mean reversion and the Opportunity-score model had no new entries. No stock scores in the engine's top three opportunity bands."
+   ]
+  },
+  {
+   "title": "Signal ledger",
+   "bullets": [
+    "Best since entry vs the S&P 500 (last scoring): Momentum's Humana +2.9 pts, CAN SLIM's CrowdStrike +2.1 pts (Dec 23 entry) and Palo Alto +2.0 pts. These signals are only days old.",
+    "Weakest: CAN SLIM's Generac and Monolithic Power at about -1.0 pt each, and Moderna's Dec 23 CAN SLIM entry at -0.7 pt.",
+    "20-day records so far: Momentum is ahead of the S&P 500 by 7.1 pts on average (8 scored signals, 75% beat it), against +2.4 pts in its backtest. CAN SLIM trails by 1.7 pts (27 signals, 37% beat it). Value trails by 4.9 pts (11 signals, 27%). All are still 'collecting data', and 8 signals is far too few to judge.",
+    "No horizons resolved today, because the evening scoring run is pending."
+   ]
+  },
+  {
+   "title": "After hours",
+   "bullets": [
+    "No engine research names report tonight, and markets are closed tomorrow. The engine's next earnings name is Constellation Brands (STZ) on Tue Jan 5, before the open.",
+    "Airline earnings are now a test of today's oil spike: Delta (Jan 11) and United (Jan 18) are on the engine's calendar. Big bank results start Jan 14 (JPMorgan, Citi, Wells Fargo, Morgan Stanley)."
+   ]
+  },
+  {
+   "title": "Tomorrow",
+   "bullets": [
+    "Fri Jan 1: US stock and bond markets are closed for New Year's Day, and Jan 2 is a Saturday. Trading resumes Mon Jan 4.",
+    "Next week: ISM manufacturing and JOLTS job openings Tue Jan 5, ADP Wed Jan 6, ISM services and jobless claims Thu Jan 7, and the December jobs report Fri Jan 8 (consensus about +70K after November's -6K). CPI follows Jan 13 and the Fed decision Jan 27.",
+    "History says (oil price shock, n=47): the S&P 500's median move 30 days later was +1.45%, and it was higher 66% of the time. Tech (+1.1 pts) and health care (+0.5 pts) did best. This is a historical tendency, not a forecast. Few of those cases came with a Fed that was raising rates, as it is now."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "AP via ABC News: How major US stock indexes fared Thursday 12/31/2026",
+   "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
+  },
+  {
+   "title": "AP via 96.1 BBB: The closing bell, Dec 31, 2026",
+   "url": "https://www.961bbb.com/2026/12/31/20344/"
+  },
+  {
+   "title": "Motley Fool: Stock Market Today, Dec. 31 (oil surges, copper tariffs)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+  },
+  {
+   "title": "Bay Area Brief: Wall Street closes out turbulent 2026",
+   "url": "https://thebayareabrief.com/articles/wall-street-2026-final-close-sp500-7266-dow-49521-longest-monthly-skid-2011-dec-31-2026"
+  },
+  {
+   "title": "BLS: January 2027 release schedule",
+   "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
+  },
+  {
+   "title": "Finviz: Economic calendar, week of Jan 4, 2027",
+   "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
+  },
+  {
+   "title": "Earnings Whispers: US economic calendar, Jan 4, 2027",
+   "url": "https://www.earningswhispers.com/economic-calendar/20270104"
+  }
+ ],
+ "generated_at": "2026-12-31T23:33:30+00:00"
+}

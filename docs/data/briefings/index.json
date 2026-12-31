@@ -362,92 +362,83 @@
   },
   "close": {
    "type": "close",
-   "title": "Close \u00b7 Wed Dec 30",
-   "date": "2026-12-30",
-   "headline": "Hawkish Fed minutes stretched the slide to a third day (S&P 500 -0.84% to 7,331, Dow -0.98% to 49,961, Nasdaq -0.83% to 24,730). Cybersecurity bucked it: four names on the engine's lists (Okta, CrowdStrike, Palo Alto, Fortinet) rose on AI-hacking fears.",
+   "title": "Close \u00b7 Thu Dec 31",
+   "date": "2026-12-31",
+   "headline": "2026 ended on a fourth straight loss (S&P 500 -0.9% to 7,265.61, Dow -0.9% to 49,520.78, Nasdaq -1.0% to 24,493.17) as Brent oil jumped about 7% on Iran strike reports and a new copper tariff hit costs. The S&P 500 finished the year up about 6.1%, its weakest gain since 2022.",
    "bullets": [
-    "Fed minutes: nearly all officials expect more rate hikes after December's quarter-point move to 4.00-4.25%. A couple wanted a half-point hike, and a couple said bigger steps could come if inflation doesn't improve. That fits the engine's 'stagflation' regime (slowing growth, rising inflation).",
-    "Rates and risk: the 10-yr yield ended near 5.06%, little changed. The Dow fell back below 50,000, small caps did worse (Russell 2000 about -1.6%), and the VIX fear gauge rose about 9% to roughly 16.9.",
-    "Sectors: energy was the only sector to gain even though oil fell 2-3%. Materials and communication services lagged, and Nvidia and Meta each lost about 2%.",
-    "Cyber rally: CrowdStrike closed +3.4%, and the engine's intraday scan flagged Okta +5.2%. The trigger was a Google report of code stolen from its Gemini AI models plus Wyoming's emergency over cyberattacks.",
-    "Distribution day? The engine already counts 6 in 25 sessions. Today's drop was big enough to add a 7th only if volume beat Tuesday's, and the sources describe thin holiday trade, so it is not confirmed. The engine's evening data was late, and this briefing uses its overnight run."
+    "Drivers: Brent rose about 6.9% to roughly $90 after a report that US officials discussed military options against Iran. A 15% tariff on refined copper imports starts Jan 1 (30% in 2028), and copper jumped about 10%. Hawkish Fed minutes from Wednesday still hung over stocks.",
+    "Scorecard: the S&P 500 lost 2.2% this week and fell for a fourth straight month, its longest monthly losing streak since 2011, so no Santa Claus rally. For the year: S&P 500 +6.1%, Nasdaq +5.4%, Russell 2000 +5.6%, Dow +3.0%.",
+    "Rates: Treasury yields ended the year above 5%. AP reported the 10-yr jumping to about 5.21% and the 2-yr to about 4.99%, though another outlet showed the 10-yr flat near 5.06%. Either way, it fits the engine's 'stagflation' regime and a Fed expected to hike again.",
+    "Sectors: energy and copper miners gained (Freeport-McMoRan about +12.6%) and financials held up best. Industrials and tech led the decline, and airlines sank on fuel costs (JetBlue about -13%).",
+    "Distribution day? Probably not. The drop was large enough, but sources describe lighter-than-usual holiday volume, and O'Neil's rule needs higher volume than the prior day. The engine's last count is 5 in 25 sessions ('uptrend under pressure'). The engine's evening run had not posted by writing time, so the lists below come from its overnight run."
    ],
    "sections": [
     {
      "title": "New signals today",
      "bullets": [
-      "The engine's evening run had not posted when this was written, so there are no new entries for today yet. The lists below are from its last full run.",
-      "Momentum (strongest 6-12 month price trends) still lists OKTA, PANW, CRWD and FTNT. Those four cyber names did well today. The most recent adds were energy pipeline names LNG and TRGP.",
-      "CAN SLIM (O'Neil growth screen) last added GNRC and MPWR. Six names sit on both the Momentum and CAN SLIM lists: FTNT, LNG, OKTA, PANW, SN, TRGP.",
-      "Sector rotation added real estate (XLRE) alongside communication (XLC) and health care (XLV). The engine's sector map rates every one of those 'weakening'; only energy and tech are 'improving'.",
-      "Value and Mean reversion had no new entries."
+      "There are no new entries yet because today's evening run is late. The latest adds, from the overnight run, were already covered in this morning's briefing: ConocoPhillips and Phillips 66 (CAN SLIM), Moderna (Momentum), and energy (XLE) and staples (XLP) in Sector rotation.",
+      "Today's tape fit the engine's energy tilt. XLE is the only sector rated 'Leading' on its sector map, and Cheniere (LNG) and Targa (TRGP) sit on Momentum. Tech is rated 'Improving' but was one of the day's biggest drags.",
+      "Six names are on both the Momentum and CAN SLIM lists: Fortinet, Cheniere, Moderna, Okta, Palo Alto and SharkNinja. The overlap has not changed since the last run.",
+      "Second-order effects of the copper tariff: US miners gain pricing power, while heavy copper users such as electrical gear, autos and homebuilders face higher costs. Nucor (steel) is on the CAN SLIM list and is a metals name worth watching for knock-on moves. The tariff is new, so the effect is uncertain.",
+      "Value, Mean reversion and the Opportunity-score model had no new entries. No stock scores in the engine's top three opportunity bands."
      ]
     },
     {
      "title": "Signal ledger",
      "bullets": [
-      "Best since entry (vs the S&P 500, at the last scoring): Momentum's HUM +1.3 pts, SN +1.0, ROIV +0.9. These are tiny moves only days old.",
-      "Worst: CAN SLIM's MRNA at -7.4 pts. Tuesday's roughly 7% bounce in Moderna is not in the ledger yet.",
-      "20-day record so far: CAN SLIM trails the S&P 500 by 1.9 pts (23 signals, 35% beat it). Value trails by 4.9 pts (11 signals, 27% beat it). Momentum has only one scored signal. Every model is still 'collecting data'.",
-      "No horizons resolved today because the evening scoring run is still pending."
+      "Best since entry vs the S&P 500 (last scoring): Momentum's Humana +2.9 pts, CAN SLIM's CrowdStrike +2.1 pts (Dec 23 entry) and Palo Alto +2.0 pts. These signals are only days old.",
+      "Weakest: CAN SLIM's Generac and Monolithic Power at about -1.0 pt each, and Moderna's Dec 23 CAN SLIM entry at -0.7 pt.",
+      "20-day records so far: Momentum is ahead of the S&P 500 by 7.1 pts on average (8 scored signals, 75% beat it), against +2.4 pts in its backtest. CAN SLIM trails by 1.7 pts (27 signals, 37% beat it). Value trails by 4.9 pts (11 signals, 27%). All are still 'collecting data', and 8 signals is far too few to judge.",
+      "No horizons resolved today, because the evening scoring run is pending."
      ]
     },
     {
      "title": "After hours",
      "bullets": [
-      "No engine research names report tonight. The engine's earnings calendar is empty until Constellation Brands (STZ) on Jan 5, before the open.",
-      "Overnight: China's official December factory and services PMIs (purchasing-manager surveys) come out at 8:30 PM ET. They are a read on global demand for materials and energy, the two sectors at opposite ends of today's tape."
+      "No engine research names report tonight, and markets are closed tomorrow. The engine's next earnings name is Constellation Brands (STZ) on Tue Jan 5, before the open.",
+      "Airline earnings are now a test of today's oil spike: Delta (Jan 11) and United (Jan 18) are on the engine's calendar. Big bank results start Jan 14 (JPMorgan, Citi, Wells Fargo, Morgan Stanley)."
      ]
     },
     {
      "title": "Tomorrow",
      "bullets": [
-      "Thu Dec 31 is the last session of 2026. Stocks trade a full day, but the bond market closes early at 2 PM ET (SIFMA recommendation). Weekly jobless claims are due.",
-      "Fri Jan 1: markets closed for New Year's Day.",
-      "Next week: ISM manufacturing Tue Jan 5, ADP jobs Wed Jan 6, ISM services Thu Jan 7, and the December jobs report Fri Jan 8. Then CPI Jan 13 and the Fed decision Jan 27.",
-      "History says: across 53 past Fed hikes, the S&P 500's median move 30 days later was +0.5% (higher 58% of the time). Energy (+2.4 pts) and utilities (+1.3 pts) led. Markets were pricing about an 85% chance of a January hike before the minutes. This is a historical tendency, not a forecast, and each case had a different backdrop."
+      "Fri Jan 1: US stock and bond markets are closed for New Year's Day, and Jan 2 is a Saturday. Trading resumes Mon Jan 4.",
+      "Next week: ISM manufacturing and JOLTS job openings Tue Jan 5, ADP Wed Jan 6, ISM services and jobless claims Thu Jan 7, and the December jobs report Fri Jan 8 (consensus about +70K after November's -6K). CPI follows Jan 13 and the Fed decision Jan 27.",
+      "History says (oil price shock, n=47): the S&P 500's median move 30 days later was +1.45%, and it was higher 66% of the time. Tech (+1.1 pts) and health care (+0.5 pts) did best. This is a historical tendency, not a forecast. Few of those cases came with a Fed that was raising rates, as it is now."
      ]
     }
    ],
    "sources": [
     {
-     "title": "Yahoo Finance: Stock market today, Dec 30, 2026 (live)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+     "title": "AP via ABC News: How major US stock indexes fared Thursday 12/31/2026",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967"
     },
     {
-     "title": "Motley Fool: Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/"
+     "title": "AP via 96.1 BBB: The closing bell, Dec 31, 2026",
+     "url": "https://www.961bbb.com/2026/12/31/20344/"
     },
     {
-     "title": "investingLive: Hawkish Fed minutes add to stock market woes",
-     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+     "title": "Motley Fool: Stock Market Today, Dec. 31 (oil surges, copper tariffs)",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
     },
     {
-     "title": "Quartz: Fed minutes show nearly all officials see more rate hikes ahead",
-     "url": "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026"
+     "title": "Bay Area Brief: Wall Street closes out turbulent 2026",
+     "url": "https://thebayareabrief.com/articles/wall-street-2026-final-close-sp500-7266-dow-49521-longest-monthly-skid-2011-dec-31-2026"
     },
     {
-     "title": "CEO Economy: Stocks slide for third straight day as Fed minutes confirm 2027 rate-hike path",
-     "url": "https://ceoeconomy.com/article/stocks-slide-for-third-straight-day-as-fed-minutes-confirm-2027-rate-h"
+     "title": "BLS: January 2027 release schedule",
+     "url": "https://www.bls.gov/schedule/2027/01_sched.htm"
     },
     {
-     "title": "investingLive: Asia calendar Dec 31, 2026 (China PMIs)",
-     "url": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes"
+     "title": "Finviz: Economic calendar, week of Jan 4, 2027",
+     "url": "https://finviz.com/calendar/economic?dateFrom=2027-01-04"
     },
     {
-     "title": "FinanceFeeds: Stock market hours for New Year 2027",
-     "url": "https://financefeeds.com/stock-market-hours-new-year-2027/"
-    },
-    {
-     "title": "Scotiabank: Calendar of economic release dates, January 2027",
-     "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--january-2027-.html"
-    },
-    {
-     "title": "Newsquawk: Weekly economic calendar Dec 28 - Jan 1",
-     "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+     "title": "Earnings Whispers: US economic calendar, Jan 4, 2027",
+     "url": "https://www.earningswhispers.com/economic-calendar/20270104"
     }
    ],
-   "generated_at": "2026-12-30T23:32:57+00:00"
+   "generated_at": "2026-12-31T23:33:30+00:00"
   },
   "monthly": {
    "type": "monthly",
@@ -745,6 +736,13 @@
   }
  },
  "history": [
+  {
+   "date": "2026-12-31",
+   "type": "close",
+   "title": "Close \u00b7 Thu Dec 31",
+   "headline": "2026 ended on a fourth straight loss (S&P 500 -0.9% to 7,265.61, Dow -0.9% to 49,520.78, Nasdaq -1.0% to 24,493.17) as Brent oil jumped about 7% on Iran strike reports and a new copper tariff hit costs. The S&P 500 finished the year up about 6.1%, its weakest gain since 2022.",
+   "file": "2026-12-31-close.json"
+  },
   {
    "date": "2026-12-31",
    "type": "premarket",
@@ -1131,5 +1129,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-31T13:52:20+00:00"
+ "generated_at": "2026-12-31T23:33:30+00:00"
 }
