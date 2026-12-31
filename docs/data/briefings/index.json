@@ -404,7 +404,7 @@
      "bullets": [
       "Fri Jan 1: US stock and bond markets are closed for New Year's Day, and Jan 2 is a Saturday. Trading resumes Mon Jan 4.",
       "Next week: ISM manufacturing and JOLTS job openings Tue Jan 5, ADP Wed Jan 6, ISM services and jobless claims Thu Jan 7, and the December jobs report Fri Jan 8 (consensus about +70K after November's -6K). CPI follows Jan 13 and the Fed decision Jan 27.",
-      "History says (oil price shock, n=47): the S&P 500's median move 30 days later was +1.45%, and it was higher 66% of the time. Tech (+1.1 pts) and health care (+0.5 pts) did best. This is a historical tendency, not a forecast. Few of those cases came with a Fed that was raising rates, as it is now."
+      "History says (oil price shock, n=47): the S&P 500's median move 30 days later was +1.45%, and it was higher 66% of the time. Tech (+1.1 pts) and health care (+0.5 pts) did best. This is a historical tendency, not a forecast. Each case had a different backdrop, and today's comes with 5% yields and a Fed that is still hiking."
      ]
     }
    ],
@@ -438,7 +438,7 @@
      "url": "https://www.earningswhispers.com/economic-calendar/20270104"
     }
    ],
-   "generated_at": "2026-12-31T23:33:30+00:00"
+   "generated_at": "2026-12-31T23:33:40+00:00"
   },
   "monthly": {
    "type": "monthly",
@@ -1129,5 +1129,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-31T23:33:30+00:00"
+ "generated_at": "2026-12-31T23:33:40+00:00"
 }
