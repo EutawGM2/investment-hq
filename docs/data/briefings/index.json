@@ -442,192 +442,167 @@
   },
   "monthly": {
    "type": "monthly",
-   "title": "Monthly research \u00b7 Dec 2026",
-   "date": "2026-12-01",
-   "headline": "November pushed the S&P 500 into a correction before a sharp rebound, leaving a Reflation regime, a Fed hike nearly fully priced for Dec 9, and three long-term themes whose spending is real but whose risks are getting louder.",
+   "title": "Monthly research \u00b7 Jan 2027",
+   "date": "2027-01-01",
+   "headline": "The S&P 500 finished 2026 up 6.1% despite four straight monthly losses. The engine's regime has shifted to Stagflation, the Fed expects more hikes in 2027, and the market is on day 10 of a rally attempt with no follow-through day.",
    "bullets": [
-    "November: the S&P 500 fell about 3.1%, the Nasdaq about 3.8% and the Dow about 1.8%. The S&P entered a correction (down 10% from its high) on Nov 20, then jumped about 4.7% on Nov 23 as part of a sharp rebound.",
-    "Market direction (O'Neil's M): a day-5 rally attempt with no follow-through day yet and 9 distribution days in the last 25 sessions. O'Neil's lean is to wait for a follow-through day before new stock buys.",
-    "Fed: one hike so far this cycle (September), rates at 3.75-4.00%, and markets price roughly a 95% chance of another quarter-point hike on Dec 9.",
-    "Engine regime: Reflation. Jobs are steady (about 137,000 a month over 3 months), CPI is 4.1% a year and core PCE 3.3%, both well above the Fed's 2% target."
+    "December: the S&P 500 fell about 1.1%, its fourth monthly loss in a row. Reuters notes the index had not fallen in each of a year's last four months since 1941. It closed the year at 7,265.61, about 7% below its October record.",
+    "2026 full year: S&P 500 +6.1% (its weakest year since 2022), Nasdaq +5.4%, Dow +3.0%. Energy was the standout sector, while tech fell 16.5% in Q4 alone.",
+    "Fed: a unanimous quarter-point hike on Dec 9 to 4.00-4.25%. The median official sees two more hikes in 2027, and 8 of 18 see three. Next tests: the December jobs report Fri Jan 8 and the Fed decision Jan 27.",
+    "Engine regime: Stagflation, up from December's Reflation read. Hiring has stalled (about 47,000 jobs a month over 3 months, -6,000 in November) while CPI runs 3.7% and core PCE 3.4%. The 10-yr Treasury yields 5.06%.",
+    "Market direction (O'Neil's M): a day-10 rally attempt, with the S&P 500 ETF below its 50- and 200-day averages and 6 distribution days in 25 sessions. O'Neil's lean is to wait for a follow-through day before new stock buys."
    ],
    "sections": [
     {
      "title": "Regime and what it historically favored",
      "bullets": [
-      "The engine's rule-based regime is Reflation: growth holding up and inflation rising over the last 3 months. Historically this mix has tended to favor cyclicals, industrials and commodities. That is a tendency, not a forecast.",
-      "Partial fit so far: the sector map shows industrials and materials in the 'Leading' quadrant. Energy is 'Lagging', which cuts against the playbook. Oil fell about 20% in November, and OPEC+ put off setting its 2027 output targets.",
-      "Speculators in crude futures are 'crowded short' (2nd percentile of 3 years, CFTC as of Nov 24, a delayed disclosure). Crowded positioning can reverse sharply, in either direction.",
-      "Rates are the headwind. The 10-year Treasury yields 4.94%, and the gap between 10-year and 2-year yields has narrowed to 0.19 points. Higher rates lower what investors will pay today for earnings far in the future, which is one reason technology is lagging.",
-      "History says (Fed rate hikes, n=52): the S&P 500's median move 30 days after a hike was +0.5% (58% of cases rose), and energy and utilities did best. For the first hike of a cycle (n=7, a small sample) the 30-day median was -1.7%.",
-      "After the S&P first enters a correction (n=17, latest Nov 20), the 30-day median has been -1.4% and only 38% of cases were higher, with utilities and staples holding up best. Small sample, and each correction had its own cause."
+      "The engine's rule-based regime is Stagflation: growth slowing and inflation rising over the last 3 months. Its playbook says this mix has historically favored gold, selected commodities and defensive assets. That is a tendency, not a prediction.",
+      "Where it fits: energy is the only 'Leading' sector on the engine's map, and 2026's best sector (about +30% through mid-December, per YCharts data). The sector rotation model's current picks are health care, energy and consumer staples.",
+      "Where it doesn't: the classic defensives (staples, health care, utilities) are all rated 'Weakening', and tech is 'Improving' after its Q4 slide. Regimes are a backdrop, not a sector timer.",
+      "Why this regime is hard for investors: rising rates hurt stocks and bonds at the same time. The 10-yr yield is up 0.92 points in a year and the 30-yr is at 5.47%. Higher yields shrink what investors will pay today for earnings far in the future.",
+      "Calm on the surface: the VIX (the market's 'fear gauge') is 16.8, down 5 points in a month, and the extra yield on junk bonds is 3.56 points, not a stress level. Credit markets are not signaling a recession yet.",
+      "Positioning (CFTC, as of Dec 28, a delayed disclosure): speculators are 'crowded short' crude oil (1st percentile of 3 years), while Nasdaq-100 futures positioning is near a 3-year high (91st percentile). Crowded bets can unwind sharply in either direction.",
+      "History says (Fed rate hikes, n=53): 30 days after a hike, the S&P 500's median move was +0.5% and 58% of cases rose, with energy and utilities best. Each case had its own backdrop, and that is worth keeping in mind for Jan 27.",
+      "History says (hot core CPI print, n=21): 30 days later the median S&P 500 move was +0.4%, about a coin flip (52% rose), with health care and utilities best. December CPI comes Jan 13. The sample is small."
      ]
     },
     {
      "title": "Long-term themes",
      "bullets": [
-      "1) AI infrastructure. Evidence: Amazon spent about $76B on capex (plant and equipment) in Q3 alone and plans about $220B for 2026. Meta narrowed its 2026 capex guide to $135-145B. Google Cloud revenue roughly doubled year over year in Q3.",
-      "AI infrastructure, case against: the spending now runs ahead of the cash it produces. Alphabet's and Meta's Q3 free cash flow was negative, and Microsoft trimmed its 2026 capex plan. In mid-November Fed Chair Warsh warned that stock valuations could fall if AI returns disappoint. In the engine, technology is 'Lagging'.",
-      "2) Power demand and the grid. Evidence: S&P Global tallies a record ~$1.3 trillion of US utility capex planned for 2026-30, up about 29% in 2026 alone, driven by data-center load. Utilities are in the 'Leading' quadrant of the engine's sector map.",
-      "Power and grid, case against: an affordability backlash. Grid operator PJM's latest capacity auction cleared at its price cap, and several states have paused or restricted data-center projects. Regulators may not let utilities pass every dollar on to customers, and some announced data-center demand may never get built.",
-      "3) Obesity drugs (GLP-1s). Evidence: Lilly's Q3 revenue rose 39% to $24.4B. Mounjaro reached $10.7B (+65%) and Zepbound $5.35B (+49%), and Lilly raised its 2026 sales guidance to $91-92B. Its pill, Foundayo (orforglipron), is now selling. LLY tops the engine's opportunity scores (66.9, 'continue monitoring').",
-      "Obesity drugs, case against: price, not demand. Lilly's US realized prices fell 7%, Novo plans deep list-price cuts for Wegovy and Ozempic in January, and Medicare's $50-a-month bridge program adds pressure. Lilly nudged its EPS guidance down even as sales guidance rose."
+      "1) AI networking. Evidence: Arista's Q3 revenue rose 58.5% to $3.66B, its fastest growth since its IPO, and it guided Q4 to $3.9-4.0B. Communications is the engine's #1 industry group (up 21 places in 4 weeks), led by Cisco, Arista and Motorola Solutions.",
+      "AI networking, case against: it depends on a handful of giant cloud buyers. Arista's own filings flag that concentration. Gross margin slipped to 64.0% from 65.2%, inventory rose about 43% this year, and the stock sits 21% above its 50-day average. Doubts about AI spending hit tech twice in 2026.",
+      "2) Cybersecurity. Evidence: Gartner sees global security spending rising 11.6% to $276B in 2027, and spending on securing AI systems jumping about 69% to $4.8B. Palo Alto's latest quarter showed revenue up 39% and next-gen security recurring revenue up 66% to $9.7B.",
+      "Cyber in the engine: Okta, Palo Alto, CrowdStrike and Fortinet are all on the Momentum list, and the technology group has 6 new highs. Fortinet and Okta are also on CAN SLIM, so they show up on two model lists.",
+      "Cybersecurity, case against: the stocks have run ahead of the spending. Fortinet is 36% above its 50-day average, and Palo Alto's full-year guidance (+26-27% revenue) implies growth slowing from Q1's 39%. Its GAAP operating income fell to $96M from $309M. Breaches at security vendors can hit the whole group.",
+      "3) US LNG exports (liquefied natural gas shipped overseas). Evidence: the EIA expects US exports of about 130 Mt in 2026 and another 9% in 2027. The EU's phase-out of Russian LNG starts Jan 1, 2027. Cheniere raised its 2026 EBITDA (cash profit) guidance to $8.75-9.25B from $7.90-8.40B.",
+      "LNG in the engine: Cheniere is on both Momentum and CAN SLIM, scores 66.5 ('continue monitoring'), and energy is 'Leading'. Its Corpus Christi Stage 3 expansion finished ahead of schedule, and it lifted its dividend over 12%.",
+      "LNG, case against: a supply wave. Five big US projects are due to start or ramp by end-2027 (Port Arthur, Rio Grande, Golden Pass), and a Rabobank analyst expects Asia to absorb Russian cargoes that Europe turns away. Today's tightness partly reflects Middle East disruption, which could ease. Cheniere's reported profits also swing on derivative accounting (nine-month net income of $736M vs $3.0B a year earlier)."
      ]
     },
     {
      "title": "Value and quality names (from the value model)",
      "bullets": [
-      "How to read this list: the Value model ranks profitable companies by how cheap their earnings and cash flow are. A low P/E (share price divided by annual earnings per share) can mean a bargain, or that the market expects those earnings to shrink. Each name below has its bear case.",
-      "SYF (Synchrony, store credit cards; P/E 6.5): in Q3, net interest income rose 2%, the share of loans written off as losses (charge-offs) improved to 4.79% from 5.16%, and loans grew 3%. Bear case: EPS fell about 6%. A consumer-credit downturn would hit it fast, and regulators are revisiting caps on credit-card late fees.",
-      "TRV (Travelers; P/E 10.0, return on equity 26%): Q3 core EPS rose 13% and the combined ratio was 86.8% (claims plus expenses per premium dollar; under 100% means an underwriting profit). Bear case: pricing is cooling fast. Business-insurance renewal rates rose just 0.9%, down from 4.3% a year ago.",
-      "ALL (Allstate; P/E 5.8): Q3 adjusted EPS of $9.76 (-12.6%) and a combined ratio of 86.6, still profitable underwriting. Bear case: catastrophe losses tripled to $1.65B, and auto rate cuts left premiums flat while loss costs are rising.",
-      "CMCSA (Comcast; P/E 8.2): Q3 adjusted EPS of $1.07 (-4%), revenue roughly flat after its spin-off and asset sale, and 368,000 wireless lines added. Bear case: it lost 144,000 broadband customers to fiber and fixed-wireless rivals, and a restructuring charge of over $1B is expected in Q4.",
-      "FSLR (First Solar; P/E 8.6): GAAP EPS of $5.30 (+25%) and a 44 GW order backlog. Bear case: sales fell 23%, 2026 guidance was cut, and customers are holding orders while US solar trade and tax rules remain unclear.",
-      "SNDK (Sandisk; P/E 5.0, return on equity 134%): revenue rose 378% year over year, to $11.0B, on surging memory prices. Bear case: this is a classic cyclical trap, where the P/E looks lowest near the peak of the cycle. Price gains are slowing and the stock sits about 60% below its June high.",
-      "Also on the list: HIG, FIS, ACGL, PRU. Insurers dominate the list, consistent with the engine's emerging-theme alert of 7 insurance stocks at 52-week highs. The model has no backtest, and its first 11 live signals trail the S&P 500 by 1.7% after one day, far too early to judge."
+      "How to read this list: the Value model ranks profitable companies by how cheap their earnings and cash flow are. This month's lesson is that a cheap headline P/E (price divided by earnings per share) often hides a one-time gain or a cyclical peak. At least three of the ten names show it.",
+      "FIS (bank and trading software; engine P/E 3.7): Q3 adjusted EPS of $1.61 rose 6.6%. Reported revenue rose 27%, but only about 3.7% on a like-for-like basis after its card-processing acquisition.",
+      "FIS, bear case: the 3.7 P/E is flattered by about $2.2B of one-time equity earnings tied to its Worldpay stake, not recurring profit. It cut 2026 EPS guidance, debt is about $20.8B, buybacks are paused to pay it down, and its early 2027 outlook points to lower adjusted EPS.",
+      "HIG (The Hartford, insurer; P/E 7.5): Q3 net income per share rose to $4.82 from $3.77, business-insurance premiums grew 6%, and the dividend was raised 12%. Bear case: core earnings per share, which strip out one-offs, fell 3% to $3.50. The CEO calls the market 'increasingly competitive', and catastrophe losses nearly tripled.",
+      "ACGL (Arch Capital, insurer and reinsurer; P/E 7.7): Q3 operating EPS was $2.67 (vs $2.77), the combined ratio was 82.5% (under 100% means an underwriting profit), and it bought back $1.4B of stock. Bear case: reinsurance premiums fell 9%. The CEO cites abundant capacity and falling property-reinsurance rates, a sign the pricing cycle is turning. Book value per share is flat.",
+      "PRU (Prudential Financial; P/E 9.9): Q3 adjusted operating EPS was $3.77 (vs $4.05), and its PGIM asset manager had its best outside inflows in 10 quarters ($9.0B). Bear case: Japan profits fell about 25% and Japan sales about 36% during a sales suspension at Prudential of Japan, with no end date given. Its return on equity is only 12%.",
+      "Also on the list (covered in December's monthly): SYF, ALL, SNDK, CMCSA, FSLR and TRV. Sandisk's 5.1 P/E is the classic cyclical trap, because memory-chip earnings look biggest near the peak. Travelers reports Jan 19, the first Q4 test for the insurers.",
+      "Concentration check: five of the ten are insurers, and financials are 'Weakening' on the sector map. That is a crowded bet on one industry's pricing cycle, and several of them say pricing is softening."
      ]
     },
     {
-     "title": "Core investing note: stay the course",
+     "title": "Core investing note: balance (stocks for growth, bonds for stability)",
      "bullets": [
-      "Bogle's most repeated advice: pick a sensible mix of low-cost index funds and hold it through the scary stretches, because nobody times the exits and re-entries reliably.",
-      "November is a live example. The S&P 500 lost about 8.6% in the week of Nov 16-20, the kind of drop that makes selling feel urgent. On Nov 23 it gained about 4.7% in a single day, and the Nasdaq about 6.5%.",
-      "An investor who sold after Nov 20 locked in the drop and missed one of the strongest days of the year. Big up days tend to cluster right next to big down days, so stepping aside usually means missing both.",
-      "The honest caveat: the engine's correction study shows the market was lower 30 days later in most past cases (38% higher, n=17). Staying the course is not a bet that the bounce lasts. It is a choice not to make a decision nobody can make reliably.",
-      "Bogle's approach keeps regular contributions to an index core on schedule through moments like this. The O'Neil caution about waiting for a follow-through day applies to new individual stock buys, not to the index core."
+      "Bogle's core idea is a deliberate mix of stock and bond index funds, set by your timeline and nerves and then rebalanced, rather than an all-stock bet. His rough rule of thumb was to hold something like your age in bonds, adjusted to taste.",
+      "2026 is a concrete example of why bonds matter again. The 10-yr Treasury now yields about 5.06% (it touched about 5.3% in October, its highest since 2002), close to the S&P 500's 6.1% price gain in a year with an 11.8% fall from October to mid-December.",
+      "The caveat: bond prices fall when yields rise, and the 10-yr yield rose 0.92 points this year, so longer-term bond funds lost value along the way. In stagflation, stocks and bonds can fall together, as they did in 2022. Shorter-term bond funds move less when rates change.",
+      "The Bogle habit that follows is rebalancing. Once a year, or when the mix drifts well off target, trim what ran up and add to what lagged. It forces 'buy low, sell high' without any forecast. The O'Neil M signal is for timing individual stocks, not for this core."
      ]
     },
     {
      "title": "Model scorecard so far",
      "bullets": [
-      "The live ledger started Nov 27, so no model has a single scored 20-day signal yet; every verdict is 'too early to judge' (30+ needed).",
-      "First 1-day reads (noise, not evidence): CAN SLIM is 23 signals, 0.6% behind the S&P, with 30% beating it; Value is 11 signals, 1.7% behind; Momentum is 1 signal, 0.2% ahead.",
-      "Momentum backtest (2 years, 854 signals): +2.2% vs the S&P at 20 days, but only 52% of picks beat it; the edge comes from big winners (avg win 13.4% vs avg loss 9.5%). Its portfolio drew down 29.5% vs 18.8% for the S&P. In past 'downtrend, volatile' markets it trailed by 2.7%.",
-      "Mean reversion backtest: -0.7% vs the S&P at 20 days with a 44% hit rate. It is the first candidate to watch for retirement once live data accumulates.",
-      "Sector rotation backtest: -0.3% at 20 days and -1.0% at 60 days; its 2-year portfolio returned 8.5% vs 25.8% for the S&P. Use its map as context, not a signal.",
-      "Opportunity score 85+: no stock currently qualifies (top is LLY at 66.9), so this model has produced no signals. Biases to keep in mind: the backtests use today's index members (survivorship bias flatters them) and ignore trading costs."
+      "The live ledger started Nov 27. No model yet has the 30 scored 20-day signals needed to judge it, so every verdict is 'too early to judge'.",
+      "Momentum: 41 live signals. Its 8 scored 20-day signals beat the S&P 500 by 7.1 points on average (75% won), well above its backtest (+2.4 points, 52% won, n=837). The warning: in past 'downtrend, volatile' markets, which is today's label, its backtest trailed the S&P by 2.8 points.",
+      "Momentum's backtest portfolio returned 80.9% over about 2 years vs 24.9% for the S&P 500, but with a deeper worst drop (-29.2% vs -18.8%). The high returns came with a bumpier ride.",
+      "CAN SLIM: 85 live signals. At 20 days (27 scored) it trails the S&P by 1.7 points with 37% winning, while at 5 days (71 scored) it is ahead by 0.4 points. That fits O'Neil's warning that new buys struggle when the market's trend is weak.",
+      "Value: 15 live signals. Its 11 scored 20-day signals trail the S&P by 4.9 points (27% won), and it has no backtest. The one-off-inflated P/Es above are one likely reason, and the model should be watched.",
+      "Sector rotation: 1 scored 20-day signal (-2.1 points). Its backtest portfolio returned 6.1% vs 25.6% for the S&P. Use its map as context, not a signal.",
+      "Mean reversion: 5 live signals, 2.7 points behind the S&P at 5 days with 1 of 5 winning. Its backtest is also negative (-0.9 points at 20 days, 43% won), so it is the first candidate to review for retirement once data builds.",
+      "Opportunity score 85+: no stock has qualified yet (the top is SharkNinja at 68.4). Confluence: Fortinet, Cheniere, Okta and SharkNinja are on two lists, but there is no scored confluence data yet.",
+      "Biases to keep in mind: backtests use today's index members (survivorship bias flatters them) and ignore trading costs. Eight signals is a tiny sample, and all live data comes from one choppy five-week stretch."
      ]
     }
    ],
    "sources": [
     {
-     "title": "Boston Report: Nasdaq ends November down 3.8%, S&P 500 down 3.1%",
-     "url": "https://thebostonreport.com/2026/12/01/nasdaq-gains-1-45-on-nov-30-but-ends-november-down-3-8-as-the-sp-500-falls-3-1-for-the-month"
+     "title": "StockAnalysis: S&P 500 ends 2026 up 6.1%, weakest year since 2022",
+     "url": "https://stockanalysis.com/news/sp-500-ends-2026-weakest-year-since-2022/"
     },
     {
-     "title": "Fox Business: stocks Nov 30, 2026",
-     "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+     "title": "Wall Street Republic: S&P 500 closes 2026 at 7,265.61",
+     "url": "https://thewallstreetrepublic.substack.com/p/oil-jumps-590-on-iran-strike-fears"
     },
     {
-     "title": "Yahoo Finance: stock market today, Nov 20",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-20-223513707.html"
+     "title": "Le Private Banker: S&P 500 finishes 7% below its October record",
+     "url": "https://leprivatebanker.com/2026/12/31/wall-street-ends-2026-with-a-fourth-straight-loss-as-the-sp-500-finishes-7-below-its-october-record/"
     },
     {
-     "title": "Gaining Green: November 2026 correction",
-     "url": "https://gaininggreen.com/article/stock-market-correction-november-2026"
+     "title": "Heygotrade: S&P 500 2026 return vs average",
+     "url": "https://www.heygotrade.com/en/news/sp-500-2026-return-vs-average/"
     },
     {
-     "title": "Admiral Markets: Fed rate decision December 2026 preview",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
+     "title": "Babypips: S&P 500 2026 year-end review",
+     "url": "https://www.babypips.com/analysis/sp-500-2026-year-end-review"
     },
     {
-     "title": "Capp Notes: closing look Nov 30, 2026",
-     "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026"
+     "title": "Central Banking: Fed delivers 25bp hike at final meeting of 2026",
+     "url": "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978186/fed-delivers-25bp-hike-at-final-meeting-of-2026"
     },
     {
-     "title": "WSB-TV/AP: Warsh on AI and valuations",
-     "url": "https://www.wsbtv.com/news/business/warsh-grapples-with/6ILLBESOWI76PH3WXILUAK5AS4/?outputType=amp"
+     "title": "Reuters via The Daily Record: Fed raises rates, sees multiple hikes in 2027",
+     "url": "https://thedailyrecord.com/2026/12/09/federal-reserve-raises-rates-quarter-point-2027-hikes/"
     },
     {
-     "title": "Oil & Gas Journal: OPEC+ defers 2027 output decision",
-     "url": "https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes"
+     "title": "December jobs report date (Jan 8) and Fed Jan 27",
+     "url": "https://www.regardsofwallstreet.com/news/december-jobs-report-2026-january-8-date-forecast"
     },
     {
-     "title": "Alphabet Q3 2026 release (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm"
+     "title": "Arista Networks Q3 2026 results",
+     "url": "https://www.morningstar.com/news/business-wire/20261103862513/arista-networks-inc-reports-third-quarter-2026-financial-results"
     },
     {
-     "title": "Meta Q3 2026 release",
-     "url": "https://seekingalpha.com/pr/20695263"
+     "title": "Palo Alto Networks fiscal Q1 2027 results",
+     "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results"
     },
     {
-     "title": "Zacks: Microsoft fiscal Q1 earnings",
-     "url": "https://www.zacks.com/stock/news/3018768/microsoft-q1-earnings-beat-estimates-as-cloud-accelerates"
+     "title": "Gartner: securing-AI market to reach $4.8B in 2027",
+     "url": "https://www.gartner.com/en/newsroom/press-releases/2026-08-26-gartner-forecasts-the-market-for-securing-ai-will-reach-almost-5-billion-in-2027"
     },
     {
-     "title": "HL: hyperscaler 2026 capex",
-     "url": "https://www.hl.co.uk/news/ai-hyperscalers-are-expected-to-finish-the-year-spending-a-whopping-828-billion-on-capex"
+     "title": "Anadolu: global security spending forecasts (Gartner, IDC)",
+     "url": "https://aa.com.tr/en/world/global-information-security-spending-projected-to-hit-2475b-in-2026-amid-ai-driven-cyber-threats/4174794"
     },
     {
-     "title": "S&P Global: US utility capex near $1.3T in 2026-30",
-     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/04/surging-energy-demand-puts-us-utility-capex-forecast-near-1-3t-in-2026-30"
+     "title": "Enerdata: EIA forecasts US LNG exports to surge in 2027",
+     "url": "https://www.enerdata.net/publications/daily-energy-news/us-eia-forecasts-us-lng-exports-will-surge-strongly-2027.html"
     },
     {
-     "title": "S&P Global: data-center opposition mounts",
-     "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/utilities-feeling-election-season-heat-as-data-center-opposition-mounts-106022959"
+     "title": "S&P Global: staggered Russian gas and LNG bans pose risks for EU",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/121726-commodities-2027-staggered-russian-gas-lng-bans-pose-varied-risks-for-eu"
     },
     {
-     "title": "ITIF: data centers and electricity costs",
-     "url": "https://itif.org/publications/2026/11/18/data-centers-and-electricity-costs-assessment-leads-to-bad-policy/"
+     "title": "Cheniere Energy Q3 2026 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000003570/000000357026000040/cei20263rdqtrerex991.htm"
     },
     {
-     "title": "Eli Lilly Q3 2026 release (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm"
+     "title": "FIS Q3 2026 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001136893/000113689326000061/q32026ex991.htm"
     },
     {
-     "title": "Medical Daily: Zepbound sales and GLP-1 pricing",
-     "url": "https://www.medicaldaily.com/zepbound-sales-49-percent-glp1-demand-lower-prices-480676"
+     "title": "Zacks: FIS Q3 earnings and outlook",
+     "url": "https://www.zacks.com/stock/news/3023347/fis-q3-earnings-meet-estimates,-revenues-beat-on-banking-strength"
     },
     {
-     "title": "Synchrony Q3 2026 release (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001601712/000160171226000040/earningsrelease3q26.htm"
+     "title": "The Hartford Q3 2026 results",
+     "url": "https://insurancenewsnet.com/oarticle/the-hartford-reports-strong-third-quarter-2026-financial-results"
     },
     {
-     "title": "Consumer Finance Monitor: CFPB and late fees",
-     "url": "https://www.consumerfinancemonitor.com/2026/07/08/cfpb-signals-it-may-revisit-credit-card-late-fee-regulation/"
+     "title": "Arch Capital Q3 2026 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000947484/000094748426000128/ex-991release93026.htm"
     },
     {
-     "title": "Travelers Q3 2026 release (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000086312/000008631226000180/a991pressrelease93026.htm"
+     "title": "Business Insurance: Arch profits fall as Iran war adds to catastrophe losses",
+     "url": "https://www.businessinsurance.com/arch-profits-fall-as-iran-war-adds-to-catastrophe-losses/"
     },
     {
-     "title": "Insurance Business: Travelers commercial pricing cools",
-     "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/travelers-q3-2026-record-investment-income-masks-cooling-commercial-pricing-593915.aspx"
-    },
-    {
-     "title": "Allstate Q3 2026 release (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000156/allcorp93026earningsreleas.htm"
-    },
-    {
-     "title": "Insurance Business: Allstate auto loss costs",
-     "url": "https://www.insurancebusinessmag.com/us/news/breaking-news/allstate-grows-auto-policies-3-4-but-underlying-loss-costs-are-rising-as-average-premiums-fall-596309.aspx"
-    },
-    {
-     "title": "Zacks: Comcast Q3 2026",
-     "url": "https://www.zacks.com/stock/news/3013000/comcasts-q3-earnings-beat-estimates-revenues-decline-yy"
-    },
-    {
-     "title": "Light Reading: Comcast broadband losses",
-     "url": "https://lightreading.com/cable-technology/comcast-drops-more-broadband-subs-as-restructuring-and-layoffs-loom"
-    },
-    {
-     "title": "First Solar Q3 2026 release (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001274494/000127449426000211/ex991pressreleaseq3-2026.htm"
-    },
-    {
-     "title": "StockStory: First Solar Q3 call, policy uncertainty",
-     "url": "https://stockstory.org/us/stocks/nasdaq/fslr/news/earnings-call/fslr-q3-deep-dive-bookings-slowdown-and-pricing-strength-amid-policy-uncertainty"
-    },
-    {
-     "title": "Sandisk fiscal Q1 2027 results",
-     "url": "https://finviz.com/news/412099/sandisk-reports-fiscal-first-quarter-2027-financial-results"
-    },
-    {
-     "title": "TIKR: Sandisk after its June high",
-     "url": "https://www.tikr.com/blog/sandisk-is-up-273-in-2026-but-down-62-from-its-june-high-take-profits-or-buy-more"
+     "title": "Prudential Financial Q3 2026 release (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001137774/000113777426000219/exhibit991-3q26earningspre.htm"
     }
    ],
-   "generated_at": "2026-12-01T12:24:55+00:00"
+   "generated_at": "2027-01-01T12:18:12+00:00"
   },
   "weekly": {
    "type": "weekly",
@@ -736,6 +711,13 @@
   }
  },
  "history": [
+  {
+   "date": "2027-01-01",
+   "type": "monthly",
+   "title": "Monthly research \u00b7 Jan 2027",
+   "headline": "The S&P 500 finished 2026 up 6.1% despite four straight monthly losses. The engine's regime has shifted to Stagflation, the Fed expects more hikes in 2027, and the market is on day 10 of a rally attempt with no follow-through day.",
+   "file": "2027-01-01-monthly.json"
+  },
   {
    "date": "2026-12-31",
    "type": "close",
@@ -1129,5 +1111,5 @@
    "file": "2026-11-29-outlook.json"
   }
  ],
- "generated_at": "2026-12-31T23:33:40+00:00"
+ "generated_at": "2027-01-01T12:18:12+00:00"
 }
